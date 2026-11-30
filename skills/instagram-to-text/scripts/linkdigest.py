@@ -138,7 +138,7 @@ def free_look(text: str, body: dict, fmt: str, timeout: int) -> int:
     id that the same keyless caller may collect.
     """
     log("没有设置 LINKDIGEST_API_KEY，先用免费看一条（每个地址每天 2 条，只给摘要）。")
-    log(f"要完整逐字稿和逐图文字：在 {KEYS_URL} 创建 Key（注册送 10 积分，不用卡），或 POST {API.rsplit('/', 1)[0]}/keys/request 发邮件拿 Key；然后 export LINKDIGEST_API_KEY=ld_live_...")
+    log(f"要完整逐字稿和逐图文字：在 {KEYS_URL} 创建 Key（注册送 5 积分，不用卡），或 POST {API.rsplit('/', 1)[0]}/keys/request 发邮件拿 Key；然后 export LINKDIGEST_API_KEY=ld_live_...")
     try:
         status, headers, payload = call("POST", API, "", {k: v for k, v in body.items() if k in ("url", "depth")}, timeout=90)
     except (urllib.error.URLError, OSError) as err:
@@ -248,7 +248,7 @@ def emit(payload, fmt: str) -> int:
         if st:
             print(f"\n点赞 {st.get('likes')} · 收藏 {st.get('collects')} · 评论 {st.get('comments')} · 分享 {st.get('shares')}")
         print(f"\n已读图片 {payload.get('images_read')}/{payload.get('images_total')}，画面/图片文字 {payload.get('ocr_count')} 段，逐字稿 {payload.get('transcript_count')} 句。")
-        print(f"\n完整逐字稿、逐图文字和回执需要 API Key（{KEYS_URL}，注册送 10 积分）。")
+        print(f"\n完整逐字稿、逐图文字和回执需要 API Key（{KEYS_URL}，注册送 5 积分）。")
     else:
         slim = {k: v for k, v in payload.items() if k != "raw_markdown"}
         print(json.dumps(slim, ensure_ascii=False, indent=2))
@@ -279,7 +279,7 @@ def main(argv: list[str] | None = None) -> int:
 
     key = os.environ.get("LINKDIGEST_API_KEY", "").strip()
     if not key and args.job_id:
-        log(f"--job-id 需要 LINKDIGEST_API_KEY。在 {KEYS_URL} 创建 Key（注册送 10 积分），然后 export LINKDIGEST_API_KEY=ld_live_...")
+        log(f"--job-id 需要 LINKDIGEST_API_KEY。在 {KEYS_URL} 创建 Key（注册送 5 积分），然后 export LINKDIGEST_API_KEY=ld_live_...")
         return EXIT_USAGE
 
     job_id = (args.job_id or "").strip()

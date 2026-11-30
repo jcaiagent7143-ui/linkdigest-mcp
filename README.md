@@ -221,13 +221,13 @@ or through the Python server, published on PyPI as [`linkdigest-mcp`](https://py
 ```
 
 A key is issued at [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp&next=/app/keys).
-10 free credits to start, once per account, no card. A post is one credit; video adds one per
+5 free credits to start, once per account, no card. A post is one credit; video adds one per
 started minute; a viral breakdown or a translation adds one each. Then $5 once for 250 credits
 (Alipay accepted, settled as ¥36) or $9 a month for 500 (card).
 
 ## Agent skills (OpenClaw, Hermes, Claude Code, Cursor and others)
 
-41 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (10 free credits on sign-up, no card) they return the full transcript and per-image text.
+41 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
 
 | Skill | Job |
 | --- | --- |

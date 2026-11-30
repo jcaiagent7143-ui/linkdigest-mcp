@@ -101,7 +101,7 @@ def fail(status: int, payload) -> int:
         log(f"请求有误 (400): {message}")
         return EXIT_USAGE
     if status == 401:
-        log(f"API Key 无效或缺失 (401): {message}\n在 {KEYS_URL} 创建 Key（注册送 10 积分，不用卡），然后 export LINKDIGEST_API_KEY=ld_live_...")
+        log(f"API Key 无效或缺失 (401): {message}\n在 {KEYS_URL} 创建 Key（注册送 5 积分，不用卡），然后 export LINKDIGEST_API_KEY=ld_live_...")
         return EXIT_AUTH
     if status == 402:
         log(f"积分不够 (402 {field(payload, 'error_code', '')})，本次没有扣费: {message}")
@@ -223,7 +223,7 @@ def main(argv: list[str] | None = None) -> int:
 
     key = os.environ.get("LINKDIGEST_API_KEY", "").strip()
     if not key:
-        log(f"没有设置 LINKDIGEST_API_KEY。在 {KEYS_URL} 创建 Key（注册送 10 积分，不用卡），然后 export LINKDIGEST_API_KEY=ld_live_...")
+        log(f"没有设置 LINKDIGEST_API_KEY。在 {KEYS_URL} 创建 Key（注册送 5 积分，不用卡），然后 export LINKDIGEST_API_KEY=ld_live_...")
         return EXIT_USAGE
     if a.radar_id:
         return wait(key, a.radar_id, a.format, a.timeout)

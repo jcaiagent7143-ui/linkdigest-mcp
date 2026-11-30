@@ -162,7 +162,7 @@ class StdioProxy:
                 id_,
                 _tool_error(
                     f"{API_KEY_ENV} is not set, so LinkDigest cannot read the link. "
-                    f"Issue a key at {KEYS_URL} (10 free credits on sign-up) and add it to "
+                    f"Issue a key at {KEYS_URL} (5 free credits on sign-up) and add it to "
                     f"this MCP server's env as {API_KEY_ENV}."
                 ),
             )

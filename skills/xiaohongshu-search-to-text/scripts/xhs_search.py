@@ -33,7 +33,7 @@ def main(argv: list[str] | None = None) -> int:
 
     key = os.environ.get("LINKDIGEST_API_KEY", "").strip()
     if not key:
-        ld.log(f"搜索需要 LINKDIGEST_API_KEY：在 {ld.KEYS_URL} 创建（注册送 10 积分，不用卡），然后 export LINKDIGEST_API_KEY=ld_live_...")
+        ld.log(f"搜索需要 LINKDIGEST_API_KEY：在 {ld.KEYS_URL} 创建（注册送 5 积分，不用卡），然后 export LINKDIGEST_API_KEY=ld_live_...")
         return ld.EXIT_USAGE
     if not 1 <= args.limit <= 10 or args.read < 0:
         ld.log("--limit 是 1 到 10；--read 不能是负数")

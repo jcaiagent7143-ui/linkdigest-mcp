@@ -40,7 +40,7 @@ The last line on stderr says how many credits the read used and whether it came 
 ## Cost
 
 - **No key:** a short free summary, two links a day per address.
-- **With a key:** a text or photo post is about 1 credit; a video is priced by its length (with `--depth transcript`, 1 credit per started 2 minutes). New accounts get 10 free credits, no card: https://linkdigest.dev/signin?ref=skill-twitter-to-text&next=/app/keys
+- **With a key:** a text or photo post is about 1 credit; a video is priced by its length (with `--depth transcript`, 1 credit per started 2 minutes). New accounts get 5 free credits, no card: https://linkdigest.dev/signin?ref=skill-twitter-to-text&next=/app/keys
 - A post that can't be read costs nothing.
 
 ## Limits, stated up front

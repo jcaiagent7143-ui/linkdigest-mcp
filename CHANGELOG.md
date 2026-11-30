@@ -147,7 +147,7 @@ linkdigest.dev changes independently; its prices are in the README.
 
 ## 2026-10-03
 
-- Current pricing: 10 free credits once per account, 1 credit per started video minute.
+- Current pricing: 5 free credits once per account, 1 credit per started video minute.
 - `breakdown` (viral breakdown, 爆款拆解), `translate_to` and `partial_ok` in the tool table.
 - `server.json` 1.0.3 in the official MCP registry; Dify plugin source 0.1.3.
 

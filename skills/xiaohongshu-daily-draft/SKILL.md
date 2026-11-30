@@ -1,9 +1,9 @@
 ---
 name: xiaohongshu-daily-draft
-description: "小红书 / 抖音赛道日报 + 照着就能发的稿：告诉它一个赛道，每天固定时间读赛道里最火的新帖、排热榜、写对比，再按你的口吻写一篇稿（标题三选一、正文、话题、封面文字，每个数字都来自笔记），发到邮箱并附可分享的链接。用户说「每天帮我看 XX 赛道」「帮我写今天的小红书稿」「订阅赛道日报」「下一篇发什么」时使用。每次约 7–12 积分，没有新帖那天不扣费；注册送 10 积分，先免费体检一次自己的账号。不碰用户账号，不替用户发。"
+description: "小红书 / 抖音赛道日报 + 照着就能发的稿：告诉它一个赛道，每天固定时间读赛道里最火的新帖、排热榜、写对比，再按你的口吻写一篇稿（标题三选一、正文、话题、封面文字，每个数字都来自笔记），发到邮箱并附可分享的链接。用户说「每天帮我看 XX 赛道」「帮我写今天的小红书稿」「订阅赛道日报」「下一篇发什么」时使用。每次约 7–12 积分，没有新帖那天不扣费；注册送 5 积分，先免费体检一次自己的账号。不碰用户账号，不替用户发。"
 version: 1.0.1
 homepage: https://linkdigest.dev/zh/docs?ref=skill-xiaohongshu-daily-draft
-metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-xiaohongshu-daily-draft&next=/app/keys 创建，注册送 10 积分"}],"homepage":"https://linkdigest.dev/zh/docs?ref=skill-xiaohongshu-daily-draft"}}
+metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-xiaohongshu-daily-draft&next=/app/keys 创建，注册送 5 积分"}],"homepage":"https://linkdigest.dev/zh/docs?ref=skill-xiaohongshu-daily-draft"}}
 required_environment_variables:
   - name: LINKDIGEST_API_KEY
     prompt: "LinkDigest API key (starts with ld_live_)"
@@ -28,7 +28,7 @@ required_environment_variables:
 
 ## 准备（一次）
 
-1. 打开 https://linkdigest.dev/signin?ref=skill-xiaohongshu-daily-draft&next=/app/keys ，登录并创建 API Key（`ld_live_` 开头）。注册送 10 积分，不用绑卡。
+1. 打开 https://linkdigest.dev/signin?ref=skill-xiaohongshu-daily-draft&next=/app/keys ，登录并创建 API Key（`ld_live_` 开头）。注册送 5 积分，不用绑卡。
 2. `export LINKDIGEST_API_KEY=ld_live_...`（或写进 OpenClaw 配置里这个技能的 `env`）。Key 只放在环境变量或配置里，不要贴进对话。
 
 ## 用法

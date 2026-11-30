@@ -34,7 +34,7 @@ An article written from a video is only as good as what the writer actually hear
 
 ## Cost
 
-No key: a short free summary only (two links a day per address), which is enough for a short post but not a full article. With a key: a typical short video is a few credits; new accounts get 10 free credits: https://linkdigest.dev/signin?ref=skill-video-to-article&next=/app/keys
+No key: a short free summary only (two links a day per address), which is enough for a short post but not a full article. With a key: a typical short video is a few credits; new accounts get 5 free credits: https://linkdigest.dev/signin?ref=skill-video-to-article&next=/app/keys
 
 ## Limits
 

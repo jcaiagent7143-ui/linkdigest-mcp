@@ -1,14 +1,14 @@
 ---
 name: xiaohongshu-douyin-last-30-days
-description: "近30天小红书 / 抖音在说什么 (Last 30 days on Xiaohongshu & Douyin). 给一个话题、产品、品牌或人名，搜小红书和抖音最近 30 天（可调）发的帖子，读出每条里说的话（视频口播、图上的字）和点赞、评论、收藏数，按互动排序，交给 agent 写一份带出处的简报：大家在说什么、谁说的、哪天、多少人赞。用于做选题、看产品口碑、会前查一个话题。英文社区（Reddit、X、YouTube）有开源技能 last30days 在做；这个只做小红书和抖音。搜索找到的是网页已收录的帖子，通常只有几条，不是全量。不登录平台、不要 Cookie。需要 LinkDigest API Key（注册送 10 积分）。"
+description: "近30天小红书 / 抖音在说什么 (Last 30 days on Xiaohongshu & Douyin). 给一个话题、产品、品牌或人名，搜小红书和抖音最近 30 天（可调）发的帖子，读出每条里说的话（视频口播、图上的字）和点赞、评论、收藏数，按互动排序，交给 agent 写一份带出处的简报：大家在说什么、谁说的、哪天、多少人赞。用于做选题、看产品口碑、会前查一个话题。英文社区（Reddit、X、YouTube）有开源技能 last30days 在做；这个只做小红书和抖音。搜索找到的是网页已收录的帖子，通常只有几条，不是全量。不登录平台、不要 Cookie。需要 LinkDigest API Key（注册送 5 积分）。"
 version: 1.1.0
 homepage: https://linkdigest.dev/zh/docs?ref=skill-xiaohongshu-douyin-last-30-days
-metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-xiaohongshu-douyin-last-30-days&next=/app/keys 创建，注册送 10 积分"}],"homepage":"https://linkdigest.dev/zh/docs?ref=skill-xiaohongshu-douyin-last-30-days"}}
+metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-xiaohongshu-douyin-last-30-days&next=/app/keys 创建，注册送 5 积分"}],"homepage":"https://linkdigest.dev/zh/docs?ref=skill-xiaohongshu-douyin-last-30-days"}}
 required_environment_variables:
   - name: LINKDIGEST_API_KEY
     prompt: "LinkDigest API key (starts with ld_live_)"
     help: "https://linkdigest.dev/signin?ref=skill-xiaohongshu-douyin-last-30-days&next=/app/keys"
-    required_for: "searching Xiaohongshu and Douyin and reading the posts; sign-up gives 10 free credits, no card"
+    required_for: "searching Xiaohongshu and Douyin and reading the posts; sign-up gives 5 free credits, no card"
 ---
 # 近 30 天，小红书和抖音在说什么 (the last 30 days on Xiaohongshu and Douyin)
 
@@ -85,7 +85,7 @@ The same parts, added up by the server and said before the run starts: 4 credits
 
 ## Price
 
-A search that finds posts is 4 credits per platform; one that finds nothing is free. Each read is priced like any other: an image note from 1 credit, a video 1 credit plus 1 per started minute (speech only on Douyin: 1 per started 2 minutes). A post someone already read is 0. Sign-up gives 10 credits once; top-ups are one-time and never expire: 50 credits ¥9.9 (支付宝) / $1.50, 250 credits ¥36 / $5.
+A search that finds posts is 4 credits per platform; one that finds nothing is free. Each read is priced like any other: an image note from 1 credit, a video 1 credit plus 1 per started minute (speech only on Douyin: 1 per started 2 minutes). A post someone already read is 0. Sign-up gives 5 credits once; top-ups are one-time and never expire: 50 credits ¥9.9 (支付宝) / $1.50, 250 credits ¥36 / $5.
 
 ## Limits
 

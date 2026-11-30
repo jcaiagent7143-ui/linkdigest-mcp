@@ -31,7 +31,7 @@ LinkDigest reads the video from the platform's public player — speech recognit
 
 ## Cost
 
-The read is priced by video length (a short video is a few credits); the translation adds 1 credit. New accounts get 10 free credits, no card: https://linkdigest.dev/signin?ref=skill-video-transcript-translate&next=/app/keys. A video that can't be read (private, deleted) costs nothing.
+The read is priced by video length (a short video is a few credits); the translation adds 1 credit. New accounts get 5 free credits, no card: https://linkdigest.dev/signin?ref=skill-video-transcript-translate&next=/app/keys. A video that can't be read (private, deleted) costs nothing.
 
 ## Notes
 

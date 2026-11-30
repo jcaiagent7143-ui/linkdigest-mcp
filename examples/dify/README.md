@@ -10,7 +10,7 @@ LinkDigest 在 Dify 插件市场上有现成插件，ID 是 **`jcaiagent7143-ui/
 
 ## 安装和授权
 
-1. 在 <https://linkdigest.dev/signin?ref=github-dify-example&next=/app/keys> 创建 API Key（`ld_live_` 开头）。注册送 10 积分（一次性），不用绑卡。
+1. 在 <https://linkdigest.dev/signin?ref=github-dify-example&next=/app/keys> 创建 API Key（`ld_live_` 开头）。注册送 5 积分（一次性），不用绑卡。
 2. Dify → 插件 → 探索 Marketplace，搜索 **LinkDigest**，安装。
 3. 在插件的凭据里填入「API 密钥」。插件会调用 `GET /api/v1/digest/credential-check` 校验，不读链接、不扣积分。
 

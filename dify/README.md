@@ -12,7 +12,7 @@ A workflow node that fetches a Xiaohongshu URL gets an app-download shell, not t
 
 ## Setup
 
-1. Create an API key at https://linkdigest.dev/app/keys — sign in with Google or an email link, then one button. 10 free credits when you sign up (once, not monthly), no card.
+1. Create an API key at https://linkdigest.dev/app/keys — sign in with Google or an email link, then one button. 5 free credits when you sign up (once, not monthly), no card.
 2. Install this plugin and paste the key into the provider credential. The plugin validates it against the API without spending a digest.
 
 ## Tool
@@ -78,7 +78,7 @@ A 17-image Xiaohongshu note: 17 image descriptions, 381 fragments of on-screen t
 
 ## Pricing
 
-10 free credits to start (once, not monthly), no card. Then, once and never expiring: 50 credits for ¥9.9 by Alipay or $1.50 by card, or 250 credits for ¥36 / $5; or $9/month for 500 credits. An image post is 1 credit for up to 6 images, +1 per further 6 (a 12-image note is 2); a video is 1 credit plus 1 per started minute (a 3-minute Douyin is 4). Cached links are always free and never counted. Details: https://linkdigest.dev/pricing
+5 free credits to start (once, not monthly), no card. Then, once and never expiring: 50 credits for ¥9.9 by Alipay or $1.50 by card, or 250 credits for ¥36 / $5; or $9/month for 500 credits. An image post is 1 credit for up to 6 images, +1 per further 6 (a 12-image note is 2); a video is 1 credit plus 1 per started minute (a 3-minute Douyin is 4). Cached links are always free and never counted. Details: https://linkdigest.dev/pricing
 
 ## Network
 

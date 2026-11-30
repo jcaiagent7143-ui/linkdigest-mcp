@@ -1,6 +1,6 @@
 ---
 name: linkdigest-wechat-article-reader
-description: "微信公众号文章提取：把 mp.weixin.qq.com 文章链接读成全文 Markdown，连文章里每张图片上的文字一起 OCR。用户发来公众号文章链接，要全文、要点、图片里的字（长图、截图、表格、海报）、作者和发布日期、文末「阅读原文」和二维码指向的链接时使用。不需要微信登录或 Cookie。通过 LinkDigest API 读取，需要 LINKDIGEST_API_KEY，按量计费：6 张图以内 1 积分（约 ¥0.14），注册送 10 积分。"
+description: "微信公众号文章提取：把 mp.weixin.qq.com 文章链接读成全文 Markdown，连文章里每张图片上的文字一起 OCR。用户发来公众号文章链接，要全文、要点、图片里的字（长图、截图、表格、海报）、作者和发布日期、文末「阅读原文」和二维码指向的链接时使用。不需要微信登录或 Cookie。通过 LinkDigest API 读取，需要 LINKDIGEST_API_KEY，按量计费：6 张图以内 1 积分（约 ¥0.14），注册送 5 积分。"
 version: 1.2.3
 homepage: https://linkdigest.dev/zh/docs?ref=skill-linkdigest-wechat-article-reader
 metadata: {"openclaw":{"requires":{"env":["LINKDIGEST_API_KEY"],"anyBins":["python3","curl"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-linkdigest-wechat-article-reader&next=/app/keys 创建"}],"homepage":"https://linkdigest.dev/zh/docs?ref=skill-linkdigest-wechat-article-reader"}}
@@ -87,7 +87,7 @@ curl -sS -X POST https://linkdigest.dev/api/v1/digest \
 | 加译文 | +1 | +¥0.14 |
 | 任何人读过的同一篇（缓存） | 0 | 0 |
 
-积分不够读完所有图时，不会报错：先读积分够的前几张（每个积分 6 张），并在结果里写明哪些没读。注册送 10 积分（一次）；加量包 ¥36 = 250 积分，支付宝可付，不过期；Dev 月付 $9 = 每月 500 积分。价格以 https://linkdigest.dev/zh/docs?ref=skill-linkdigest-wechat-article-reader 为准。
+积分不够读完所有图时，不会报错：先读积分够的前几张（每个积分 6 张），并在结果里写明哪些没读。注册送 5 积分（一次）；加量包 ¥36 = 250 积分，支付宝可付，不过期；Dev 月付 $9 = 每月 500 积分。价格以 https://linkdigest.dev/zh/docs?ref=skill-linkdigest-wechat-article-reader 为准。
 
 ## 做不到的
 

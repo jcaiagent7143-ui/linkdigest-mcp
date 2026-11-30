@@ -169,7 +169,7 @@ printf '%s\n' "$body"
 
 图文每多 6 张图 +1 积分；视频每开始的 1 分钟 +1 积分。这条链接之前被读过、只是没拆解过时，原文走缓存，通常只收拆解的 1 积分，以返回的 `credits` 为准。
 
-注册送 10 积分（每个账户一次，不按月补）。加量包 $5 = 250 积分，可用支付宝付款（按 ¥36 结算），不过期；或 Dev 月付 $9 = 每月 500 积分（银行卡）。价格以 https://linkdigest.dev/zh/docs?ref=skill-linkdigest-viral-breakdown 为准。
+注册送 5 积分（每个账户一次，不按月补）。加量包 $5 = 250 积分，可用支付宝付款（按 ¥36 结算），不过期；或 Dev 月付 $9 = 每月 500 积分（银行卡）。价格以 https://linkdigest.dev/zh/docs?ref=skill-linkdigest-viral-breakdown 为准。
 
 ## 限制
 
