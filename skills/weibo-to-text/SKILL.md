@@ -31,7 +31,7 @@ required_environment_variables:
 
 ## 准备
 
-1. 在 https://linkdigest.dev/signin?ref=skill-weibo-to-text&next=/app/keys 登录（邮件里有 6 位验证码，也可以点链接），创建 API Key。新账户送 10 积分，不用绑卡。
+1. 在 https://linkdigest.dev/signin?ref=skill-weibo-to-text&next=/app/keys 登录（邮件里有 6 位验证码，也可以点链接），创建 API Key。新账户送 5 积分，不用绑卡。
 2. `export LINKDIGEST_API_KEY=ld_live_...`（只放在环境变量或技能配置里，不要贴进对话）。
 
 没有 Key 也能先跑：脚本会用网站的免费看一条（每个地址每天 2 条，只给摘要）。

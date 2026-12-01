@@ -42,7 +42,7 @@ import urllib.request
 API = "https://linkdigest.dev/api/v1/digest"
 KEYS_URL = "https://linkdigest.dev/app/keys"
 # 没有 Key 时 API 本身给"免费看一条"：每个地址每天 2 条，结果是摘要（标题、作者、要点、计数），
-# 不含完整逐字稿和逐图文字。注册拿 Key 后（送 10 积分）才有完整输出。
+# 不含完整逐字稿和逐图文字。注册拿 Key 后（送 5 积分）才有完整输出。
 # 版本号后面带上技能目录名（如 linkdigest-xhs-note-ocr），方便服务端统计是哪个技能在调用；不含任何个人信息。
 _SKILL = re.sub(r"[^a-z0-9-]", "", os.path.basename(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))).lower())[:48]
 USER_AGENT = "linkdigest-openclaw-skill/1.2.0" + (f" ({_SKILL})" if _SKILL else "")

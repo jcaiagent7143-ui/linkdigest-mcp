@@ -88,7 +88,7 @@ Never invent a link or an id to test with; ask the user for one, or read the sam
 
 要完整结果：
 
-1. 在 https://linkdigest.dev/signin?ref=skill-toutiao-to-text&next=/app/keys 登录（邮件里有 6 位验证码，也可以点链接），创建 API Key。新账户送 10 积分，不用绑卡。
+1. 在 https://linkdigest.dev/signin?ref=skill-toutiao-to-text&next=/app/keys 登录（邮件里有 6 位验证码，也可以点链接），创建 API Key。新账户送 5 积分，不用绑卡。
 2. `export LINKDIGEST_API_KEY=ld_live_...`（只放在环境变量或技能配置里，不要贴进对话）。
 
 ## 交给用户时
