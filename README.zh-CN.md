@@ -219,7 +219,7 @@ gemini mcp add -s user --transport http \
 
 ## Agent 技能（OpenClaw、Hermes、Claude Code、Cursor 等）
 
-[`skills/`](skills) 里有 41 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
+[`skills/`](skills) 里有 42 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
 
 **视频总结 / 视频转文字 skill**
 
@@ -260,6 +260,7 @@ gemini mcp add -s user --transport http \
 | 技能 | 做什么 |
 | --- | --- |
 | `douyin-search-to-text` | 按关键词搜抖音视频，再把挑中的转成文字 |
+| `douyin-open-cli-companion` | 抖音官方 CLI（douyin-open-cli）搭档：带时间轴的 SRT 字幕、多条视频一页对比、小红书 / B站同一话题 |
 | `xiaohongshu-douyin-last-30-days` | 近30天小红书 / 抖音讨论总结：一个话题最近 30 天（可调）两个平台发了什么，读最新的几条，按赞、评论、收藏排序，给 agent 写简报用。找到的是几条，不是全量 |
 | `xiaohongshu-note-summary` ★ | 小红书笔记总结：一篇笔记讲了什么，一段话加几条要点，每条要点标明出自第几张图或哪句原话。读每张图里的字，视频笔记读口播 |
 | `linkdigest-viral-breakdown` ★ | 爆款拆解：钩子、结构节拍、标题公式，引用逐字核对原文 |
