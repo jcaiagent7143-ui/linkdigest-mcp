@@ -232,6 +232,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | Skill | Job |
 | --- | --- |
 | `bilibili-video-to-text` | B站视频总结 / 转文字: a Bilibili video (BV link or b23.tv) as a timed transcript, on-screen text and key points |
+| `kuaishou-video-to-text` | 快手视频转文字 / 文案提取: a Kuaishou video (v.kuaishou.com share link or short-video page) as a timed transcript, on-screen text, key points and likes / views / comments |
 | `bilibili-subtitle-text` | B站字幕提取: a Bilibili video's spoken words only (uploader subtitles or speech recognition), timed by segment, 1 credit per 2 minutes |
 | `bilibili-video-summary` | B站视频总结: a summary and key points of a Bilibili video, each point with the quote it rests on |
 | `bilibili-course-notes` ★ | B站网课笔记: a lecture or a whole 分P course as Markdown notes — timed outline, key points with quotes, `[mm:ss]` transcript, one file per part |
