@@ -75,6 +75,10 @@ def main(argv: list[str] | None = None) -> int:
         print(f"\n---\n\n# {i}. {r.get('title') or r.get('url')}\n", flush=True)
         extra = ["--format", args.format] + (["--max-credits", str(args.max_credits)] if args.max_credits else [])
         code = ld.main([r["url"], *extra])
+        if code == ld.EXIT_PAYMENT and args.max_credits:
+            # 402 is also the answer for one link over --max-credits (limited_by max_credits): skip it, read the next.
+            ld.log(f"这条没读（402，未扣费）：超出 --max-credits {args.max_credits}，或积分不够。接着读下一条。")
+            continue
         if code == ld.EXIT_PAYMENT:
             ld.log("积分不够，后面的不读了。付款链接在上面；买完重跑同一条命令，读过的走缓存不再扣费。")
             return code
