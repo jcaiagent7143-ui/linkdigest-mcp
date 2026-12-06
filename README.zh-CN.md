@@ -219,13 +219,15 @@ gemini mcp add -s user --transport http \
 
 ## Agent 技能（OpenClaw、Hermes、Claude Code、Cursor 等）
 
-[`skills/`](skills) 里有 45 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
+[`skills/`](skills) 里有 48 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
 
 **视频总结 / 视频转文字 skill**
 
 | 技能 | 做什么 |
 | --- | --- |
 | `bilibili-video-to-text` | B站视频总结 skill：BV 链接或 b23.tv 短链 → 分段带时间的逐字稿、画面上的字、要点 |
+| `kuaishou-video-to-text` | 快手视频转文字 / 文案提取：v.kuaishou.com 分享链接或 short-video 页面 → 分段带时间的逐字稿、画面上的字、要点，附点赞、播放、评论、分享数 |
+| `bilibili-search-to-text` | B站搜索转文字：按话题搜 B站视频，挑几条读成分段带时间的口播逐字稿（默认只读口播，最省），再写成一页对比，每个例子附核对过的原话 |
 | `bilibili-subtitle-text` | B站字幕提取：只读口播（有 UP 主字幕用字幕，没有就语音识别），分段带时间，每 2 分钟 1 积分 |
 | `bilibili-video-summary` | B站视频总结：一段话总结 + 几条要点，每条附它依据的原话 |
 | `bilibili-course-notes` ★ | B站网课笔记 skill：一节课或整套分P 课程 → Markdown 笔记（带时间的大纲、附原话的要点、`[mm:ss]` 逐字稿，每 P 一个文件） |
@@ -275,6 +277,7 @@ gemini mcp add -s user --transport http \
 | 技能 | 做什么 |
 | --- | --- |
 | `linkdigest-wechat-article-reader` ★ | 微信公众号文章提取：全文 Markdown + 每张图的文字 |
+| `wechat-article-search` | 公众号文章搜索：按话题搜公众号文章（mp.weixin.qq.com/s/ 短链接），挑几篇读成全文 Markdown，连每张图上的字 |
 | `weibo-to-text` ★ | 微博转文字：正文、图上的字、视频逐字稿、前几条热评 |
 | `toutiao-to-text` ★ | 今日头条转文字：文章正文和图上的字，视频带时间的口播逐字稿 |
 | `twitter-to-text` ★ | 推特转文字：X / Twitter 帖子的正文、每张图上的字，视频帖的带时间逐字稿 |
@@ -289,6 +292,7 @@ gemini mcp add -s user --transport http \
 | --- | --- |
 | `xiaohongshu-pain-point-radar` | 痛点雷达：一个品类在小红书 + 抖音上被抱怨什么、看重什么、搜什么，代码数出每条出现在几篇里（N/M），原话逐字核对，有人搜、没人讲的列成「机会」 |
 | `overseas-pain-points` | 出海痛点：同样的事放在 YouTube + TikTok，中文报告，英文原话保留 |
+| `tiktok-shop-competitor-analysis` | TikTok Shop 竞品分析（英文说明）：同一个竞品账号的 3 条以上 TikTok 视频 → 一页对标报告（常拍什么、开头怎么抓人、形式、可以照做的打法），每条附核对过的原话；读视频，不读店铺销量 |
 
 **痛点雷达**（2026-11-07）是一次 REST 调用：`POST https://linkdigest.dev/api/v1/radar`，`{"topic": "扫地机器人", "market": "cn"}`（出海用 `"global"`），再轮询 `GET /api/v1/radar/{id}`；速查 12 篇约 41–47 积分，通常 10–20 分钟。每周更新的公开样例：[国内品类库](https://linkdigest.dev/zh/tongdian-leida) · [出海品类库](https://linkdigest.dev/zh/chuhai-tongdian)。
 

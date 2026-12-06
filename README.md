@@ -227,7 +227,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 
 ## Agent skills (OpenClaw, Hermes, Claude Code, Cursor and others)
 
-45 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
+48 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
 
 | Skill | Job |
 | --- | --- |
@@ -245,8 +245,10 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | `douyin-subtitle-text` | 抖音字幕提取 / 口播文案: only the spoken words of a Douyin video, timed by segment; the cheapest read (speech only) |
 | `video-to-notes` ★ | 视频转笔记: a knowledge video (Douyin, Bilibili, Xiaohongshu, YouTube, TikTok) as study notes — points with quotes and times, the figures and terms to check, the steps it gives; one creator's many videos into notes plus an index |
 | `douyin-search-to-text` | 抖音搜索转文字: search Douyin by topic, then read the videos you pick |
+| `bilibili-search-to-text` | B站搜索转文字: search Bilibili by topic, read the videos you pick as timed transcripts (speech only by default), and compare them on one page with checked quotes |
 | `douyin-open-cli-companion` | 抖音官方 CLI 搭档: with Douyin's official douyin-open-cli, add SRT subtitles with timestamps, a comparison page and other platforms |
 | `creator-benchmark-report` | 对标账号报告: 3+ videos or posts by one creator (Douyin, Xiaohongshu, TikTok, YouTube, Lemon8) → one report on what they make, how they open, why the standouts worked and a playbook, every quote checked |
+| `tiktok-shop-competitor-analysis` | TikTok Shop competitor analysis: 3+ TikTok videos by one competitor → one creator report on what they post, how their videos open, their formats and a playbook, every quote checked (reads the videos, not shop sales) |
 | `douyin-live-comments` | 抖音直播评论分析: the user records a Douyin live room's comments in their own Chrome with the extension (0.7.0+), words and times only, no usernames; LinkDigest turns them into what viewers talked about and asked, each point quoting a comment. The agent cannot record; it reads the report the user copies from the console |
 | `xiaohongshu-douyin-last-30-days` | 近30天小红书 / 抖音讨论总结: what both apps posted about a topic in the last 30 days (window adjustable) — the newest posts read, ranked by likes / comments / saves, as an evidence pack for the agent's brief. Finds a handful of posts, not a census |
 | `xiaohongshu-note-summary` ★ | 小红书笔记总结: what one note says, as a paragraph and points, each point traced to the picture or the line it comes from. Reads the text in every image and a video note's speech |
@@ -267,6 +269,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | `linkdigest-xhs-note-ocr` ★ | Xiaohongshu image notes, with the text inside every image |
 | `linkdigest-video-transcript` ★ | Douyin / Xiaohongshu video to transcript and on-screen text |
 | `linkdigest-wechat-article-reader` ★ | WeChat 公众号 articles: full text and every image's text |
+| `wechat-article-search` | 公众号文章搜索: search WeChat Official Account articles by topic (short mp.weixin.qq.com/s/ links), then read the ones you pick as full text with every image's text |
 | `linkdigest-youtube-summary` ★ | YouTube summary and timed transcript, translated to Chinese on request |
 | `linkdigest-xiaohongshu-douyin-reader` ★ | Read Xiaohongshu / Douyin posts in English |
 | `linkdigest-viral-breakdown` ★ | How a viral post is built, with quotes checked against the source |
