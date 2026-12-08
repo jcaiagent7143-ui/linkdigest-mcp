@@ -1,10 +1,22 @@
-# LinkDigest MCP：小红书 MCP / 抖音 MCP / B站 MCP / 公众号链接读取（MCP 服务器 + API）
+# LinkDigest：小红书 MCP / 小红书 API、抖音视频转文字、B站字幕提取、公众号链接读取（MCP 服务器 + API）
 
 [![jcaiagent7143-ui/linkdigest-mcp MCP server](https://glama.ai/mcp/servers/jcaiagent7143-ui/linkdigest-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jcaiagent7143-ui/linkdigest-mcp)
 
 [English](README.md) · 简体中文
 
-**一个托管的 MCP 服务器和 REST API：把小红书、抖音、B站、公众号、微博的链接读成 AI Agent 能用的文本**——逐字稿、视频画面里的字（带大致时间）、每张图的描述和图上文字（OCR）、正文、要点和互动数据。小宇宙 / Apple 播客、TikTok、YouTube、X、Instagram 也能读。读取在 [linkdigest.dev](https://linkdigest.dev) 的服务器上完成，**不需要你的平台账号或 Cookie**，本地不用装 ffmpeg、浏览器或语音识别。
+**一个托管的 MCP 服务器和 REST API：把小红书、抖音、B站、公众号、微博的链接读成 AI Agent 能用的文本**——逐字稿、视频画面里的字（带大致时间）、每张图的描述和图上文字（OCR）、正文、要点和互动数据。快手、今日头条、小宇宙 / Apple 播客、TikTok、YouTube、X、Instagram 也能读。读取在 [linkdigest.dev](https://linkdigest.dev) 的服务器上完成，**不需要你的平台账号或 Cookie**，本地不用装 ffmpeg、浏览器或语音识别。
+
+*本仓库由 LinkDigest（运营这个托管服务的公司）发布：SDK、命令行、技能和示例是 MIT 开源；API 背后的读取引擎不开源，读取按积分计费（新账号送积分，任何人读过的链接再读 0 积分）。* 官网 [linkdigest.dev/zh](https://linkdigest.dev/zh?ref=github) · [文档](https://linkdigest.dev/zh/docs) · [价格](https://linkdigest.dev/pricing)
+
+不用 Key 先试（下面三条都已读过，0 积分，约 1 秒返回 Markdown，原样复制即可运行）：
+
+```bash
+curl -sL "https://linkdigest.dev/read/https://www.xiaohongshu.com/discovery/item/6a6bf662000000002402de7e?xsec_token=CBCe01s1uyd2C8uMx6ycYcnEwPV5_31OX1u_I19FCSd54=&xsec_source=app_share"          # 小红书图文：每张图的文字和要点
+curl -sL "https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE"                 # 抖音视频转文字
+curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg6"      # B站视频转文字
+```
+
+不带 Key 时，每个访问者可以读一条没人读过的新链接（预览）。请用 App 里复制的真实分享链接，不要自己编链接：编出来的编号会被拒绝，并返回一条可以试的 `sample_url`。
 
 30 秒接入（Claude Code、Cursor、Cherry Studio、Trae 等支持远程 MCP 的客户端）：
 
@@ -523,10 +535,12 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 | 微博 | 支持：正文、转评赞、画面文字和分享页显示的热评 |
 | 红果短剧 | 支持（2026-11-15 起）：剧详情页；剧集播放页不读（robots.txt 不允许），给出浏览器插件的读法，不扣费 |
 | 今日头条 | 支持（2026-11-20 起）：文章和视频，不用登录；微头条（`/w/`）、专栏、直播页不读，不扣费 |
+| 快手 | 支持（2026-12-05 起）：视频（逐字稿、画面文字、互动数据）；2026-12-08 起图集也能读 |
 | 公众号文章 | 支持：`mp.weixin.qq.com/s/…` 短链接（长链接 `?__biz=…` 常被微信要求验证） |
 | 小宇宙 / Apple 播客 | 支持：单集链接（不是节目主页），带时间的逐字稿 |
 | Instagram | 支持：reel 和图片帖子（多图帖读第一张） |
 | 普通网页 / 文章 | 支持：正文、标题、作者、日期 |
+| **知乎** | **暂不支持** |
 | **Facebook** | **不支持**：未登录的请求拿不到帖子内容 |
 
 不能下载无水印视频，也不提供视频文件：这个服务只返回文本。

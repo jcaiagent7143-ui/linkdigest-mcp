@@ -1,45 +1,87 @@
-# LinkDigest MCP server
+# LinkDigest: Xiaohongshu (RedNote), Douyin and Bilibili MCP server and API, video to text for AI agents
 
 [![jcaiagent7143-ui/linkdigest-mcp MCP server](https://glama.ai/mcp/servers/jcaiagent7143-ui/linkdigest-mcp/badges/score.svg)](https://glama.ai/mcp/servers/jcaiagent7143-ui/linkdigest-mcp)
+[![PyPI](https://img.shields.io/pypi/v/linkdigest-mcp)](https://pypi.org/project/linkdigest-mcp/)
 
-**中文文档：[README.zh-CN.md](README.zh-CN.md)** — 小红书 MCP / 抖音 MCP / B站 MCP / 公众号链接读取：MCP 服务器 + API、Python SDK、命令行，价格以人民币标注。
+**中文文档：[README.zh-CN.md](README.zh-CN.md)** — 小红书 MCP / 抖音 MCP / B站 MCP、小红书 API、抖音视频转文字、B站字幕提取：MCP 服务器 + API、Python SDK、命令行，价格以人民币标注。
 
-The intelligence infrastructure for AI agents: turn a social media or web link into
-text a language model can read — **transcript, on-screen text, image
-descriptions, caption and metadata**, with quotes checked against the post.
+**LinkDigest reads Xiaohongshu (RedNote, 小红书), Douyin (抖音), Bilibili (B站), Kuaishou (快手), Weibo (微博),
+WeChat Official Account articles (公众号), Toutiao (今日头条), TikTok, YouTube, X and Instagram links as text an AI
+agent can use:** a timed transcript of the video (video to text, 视频转文字, 文案提取), the text inside every image
+and frame (OCR), the caption, top comments, metadata and key points with quotes checked against the post.
+No Chinese phone number, account or cookies. It is a hosted MCP server for Claude Code, Cursor, Codex, Gemini CLI
+and VS Code, a REST API, a Python and a JavaScript SDK, and 48 agent skills.
 
-**JavaScript / TypeScript:** a zero-dependency client is in [`js/`](js/README.md):
+*This repository is published by LinkDigest, the company that runs the hosted service. The SDK, CLI, skills and
+examples here are MIT; the reading engine behind the API is not open source, and reads are paid in credits (new
+accounts get free credits, links already read by anyone cost 0).* Website: [linkdigest.dev](https://linkdigest.dev/?ref=github) ·
+[API docs](https://linkdigest.dev/docs) · [pricing](https://linkdigest.dev/pricing) · MCP registry: `dev.linkdigest/linkdigest`
+
+## Quick start: no key, runs as written
+
+These three links have been read before, so they cost nothing and come back in about a second as Markdown:
+
+```bash
+# A Xiaohongshu (RedNote) image note: every image read, text found inside them, key points
+curl -sL "https://linkdigest.dev/read/https://www.xiaohongshu.com/discovery/item/6a6bf662000000002402de7e?xsec_token=CBCe01s1uyd2C8uMx6ycYcnEwPV5_31OX1u_I19FCSd54=&xsec_source=app_share"
+
+# A Douyin video's transcript (抖音视频转文字)
+curl -sL "https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE"
+
+# A Bilibili video's transcript (B站视频转文字)
+curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg6"
+```
+
+Without a key, one new (not yet read) link per visitor is read as a short preview. Use a real share link
+from the app; a made-up post ID is refused with a `sample_url` to try instead.
+
+**Then add the MCP server** (key from [linkdigest.dev/app/keys](https://linkdigest.dev/app/keys); every client is under [Install](#install)):
+
+```bash
+claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header "Authorization: Bearer ld_live_..."
+```
+
+**Or call the API** from Python (`pip install linkdigest-mcp`) or JavaScript (`js/`):
+
+```python
+from linkdigest import LinkDigest   # LINKDIGEST_API_KEY in the environment
+d = LinkDigest().digest("https://v.douyin.com/VeXgdE_QwTE", depth="script")
+print(d.markdown)
+```
+
+## Supported platforms
+
+| Platform | What comes back | Try it (cached, 0 credits) |
+|---|---|---|
+| Xiaohongshu / RedNote 小红书 | image notes (every image read, OCR) and video notes; creator profiles | [sample note](https://www.xiaohongshu.com/discovery/item/6a6bf662000000002402de7e?xsec_token=CBCe01s1uyd2C8uMx6ycYcnEwPV5_31OX1u_I19FCSd54=&xsec_source=app_share) |
+| Douyin 抖音 | video transcript, on-screen text, image notes (图文) | `https://v.douyin.com/VeXgdE_QwTE` |
+| Bilibili B站 | video transcript, b23.tv short links, plays / coins / danmaku counts | `https://www.bilibili.com/video/BV1pGWT6DEg6` |
+| Kuaishou 快手 | videos and image posts (图集) | |
+| Weibo 微博 | text, photos, video, top comments | `https://m.weibo.cn/detail/5351369302084798` |
+| WeChat 公众号 | the full article, every image read | |
+| Toutiao 今日头条 | articles and videos | |
+| TikTok, YouTube, X, Instagram | transcript, images, caption | `https://www.youtube.com/watch?v=CEvIs9y1uog` |
+| 小宇宙 / Apple Podcasts | episode transcripts | |
+| Any web page or RSS feed | readable text and images | |
+
+Not read: Zhihu, and Facebook by our servers. The full list with what each read includes is under
+[Platforms](#platforms); live status per platform: [linkdigest.dev/api/v1/health/platforms](https://linkdigest.dev/api/v1/health/platforms).
+
+## Search a topic, then read the posts
+
+`search_links` finds posts on Xiaohongshu, Douyin, YouTube, X and the web and can read them in the same call:
 
 ```ts
 import { LinkDigest } from "linkdigest";
 const ld = new LinkDigest(); // LINKDIGEST_API_KEY
-const d = await ld.digest("https://v.douyin.com/VeXgdE_QwTE", { depth: "script" });
 const found = await ld.search("牛肉面 探店", { platform: "douyin", limit: 10 });
 ```
 
-**A Chinese social media API for AI agents:** Xiaohongshu (RedNote, 小红书), Douyin (抖音),
-Weibo (微博), WeChat Official Account articles (公众号), Bilibili and 小宇宙 / Apple Podcasts episodes — plus
-TikTok, YouTube, X and Instagram — read into timed transcripts, OCR of every image and frame, top
-comments and key points with checked quotes. No Chinese phone number, account or cookies. Not read
-today: Zhihu, Kuaishou. Overview: [linkdigest.dev/china-social-media-api](https://linkdigest.dev/china-social-media-api).
-
 **Bilibili video → Markdown notes** (timed outline, key points, transcript; multi-part batches): a single-file CLI in [`examples/bilibili`](examples/bilibili/) · B站视频 → Markdown 笔记：`examples/bilibili`。
-
-```bash
-# A Douyin video's spoken script (文案), 1 credit per started 2 minutes
-curl -X POST https://linkdigest.dev/api/v1/digest -H "Authorization: Bearer ld_live_..." \
-  -H "Content-Type: application/json" -d '{"url": "https://v.douyin.com/VeXgdE_QwTE", "depth": "script"}'
-```
-
-Hosted, remote (streamable HTTP). Nothing to install or run. For stdio-only clients and scripts,
-[`python/`](python/) adds a zero-dependency Python SDK, a `linkdigest` command line and a
-`linkdigest-mcp` stdio server that forwards to the hosted endpoint.
-
-**Website:** [linkdigest.dev](https://linkdigest.dev) · **Registry:** `dev.linkdigest/linkdigest`
 
 [![What LinkDigest read from a 16-image Xiaohongshu note: 16 images read, 390 lines of text found inside them](assets/what-was-read.png)](https://linkdigest.dev/d/5d0e7837ec2742ea4ae07806d979f0ce)
 
-*Every digest comes with a receipt — how much was read, and a checked quote behind each key point. Works from Muse, Grok Bot, Manus Cue, Hermes, OpenClaw, Claude Code and Cursor: see [linkdigest.dev/connect](https://linkdigest.dev/connect). No key needed for a first look.*
+*Every digest comes with a receipt — how much was read, and a checked quote behind each key point. Works from Muse, Grok Bot, Manus Cue, Hermes, OpenClaw, Claude Code and Cursor: see [linkdigest.dev/connect](https://linkdigest.dev/connect).*
 
 ## What this repository contains
 
@@ -431,7 +473,8 @@ Checked against real posts, not documentation.
 | X | Works — posts with video or images |
 | Instagram | Works (since 2026-10-24) — reels, and photo posts through Instagram's embed page (a carousel reads its first slide) |
 | Web pages / articles | Works — readable article text, title, author, date |
-| **Zhihu, Kuaishou** | **Not read yet** |
+| Kuaishou 快手 | Works (since 2026-12-05) — videos (transcript, on-screen text, counts) and, since 2026-12-08, image posts (图集) |
+| **Zhihu** | **Not read yet** |
 | **Facebook** | **Not supported.** Serves no post content to logged-out requests |
 
 The rows that do not work are listed on purpose. Finding out after you have wired
