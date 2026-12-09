@@ -1,7 +1,7 @@
 """Douyin / Xiaohongshu / Bilibili / YouTube links → LlamaIndex Documents → an index you can query.
 
     pip install "linkdigest-mcp[llamaindex]" llama-index
-    export LINKDIGEST_API_KEY=ld_live_...     # https://linkdigest.dev/app/keys
+    export LINKDIGEST_API_KEY=ld_live_...     # https://linkdigest.dev/signin?ref=examples&next=/app/keys
     export OPENAI_API_KEY=...                 # LlamaIndex's default embeddings and LLM, for part 2
     python llamaindex_reader.py links.txt     # one link (or share text) per line
 

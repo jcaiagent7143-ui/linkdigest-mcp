@@ -9,7 +9,7 @@
     "source": "github",
     "id": "1356180416"
   },
-  "version": "1.0.13",
+  "version": "1.0.14",
   "remotes": [
     {
       "type": "streamable-http",
@@ -28,7 +28,7 @@
     {
       "registryType": "pypi",
       "identifier": "linkdigest-mcp",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "transport": {
         "type": "stdio"
       },

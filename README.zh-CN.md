@@ -32,7 +32,7 @@ curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg
 }
 ```
 
-Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?next=/app/keys) 创建，注册送 5 积分（一次性），不用绑卡。只支持 stdio 的客户端用 `uvx linkdigest-mcp`（见下文）。
+Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建，注册送 5 积分（一次性），不用绑卡。只支持 stdio 的客户端用 `uvx linkdigest-mcp`（见下文）。
 
 **B站视频 → Markdown 笔记**（带时间的大纲、要点、逐字稿；分P 批量）：单文件命令行小工具 [`examples/bilibili`](examples/bilibili/)。
 
@@ -103,7 +103,7 @@ Dify 插件源码（[`dify/`](dify/)），Agent 技能（[`skills/`](skills/)）
 }
 ```
 
-把 `<LINKDIGEST_API_KEY>` 换成你自己的 Key（`ld_live_` 开头），在 **https://linkdigest.dev/app/keys** 创建。
+把 `<LINKDIGEST_API_KEY>` 换成你自己的 Key（`ld_live_` 开头），在 **https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys** 创建。
 （`Authorization:${AUTH_HEADER}` 是 mcp-remote 文档推荐的写法：Cursor、Codex CLI 和 Windows 上的 Claude Desktop 不会转义 `args` 里的空格。）
 
 不带 Key 也能列出工具（`tools/list`），调用时才需要 Key。

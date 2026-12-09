@@ -22,7 +22,7 @@ Or build it from this repository: `cd js && npm install && npm run build` (dist/
 ```ts
 import { LinkDigest } from "linkdigest";
 
-const ld = new LinkDigest(); // reads LINKDIGEST_API_KEY; get a key at https://linkdigest.dev/app/keys
+const ld = new LinkDigest(); // reads LINKDIGEST_API_KEY; get a key at https://linkdigest.dev/signin?ref=github-js&next=/app/keys
 
 // One link: a long video is collected automatically (up to maxWait seconds).
 const d = await ld.digest("https://v.douyin.com/…/", { depth: "script" }); // speech only, the cheapest read

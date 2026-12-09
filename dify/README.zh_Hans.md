@@ -17,7 +17,7 @@ LinkDigest 在自己的服务器上完成这一步——还原短链、取回媒
 
 ## 安装
 
-1. 在 https://linkdigest.dev/app/keys 创建 API key（Google 或邮箱链接登录，再点一个按钮）。注册送 5 个免费额度（一次性，不按月补），不需要绑卡。
+1. 在 https://linkdigest.dev/signin?ref=dify&next=/app/keys 创建 API key（Google 或邮箱链接登录，再点一个按钮）。注册送 5 个免费额度（一次性，不按月补），不需要绑卡。
 2. 安装插件，把 key 填进凭据。插件会向 API 校验这个 key，且不消耗次数。
 
 ## 工具

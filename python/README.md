@@ -36,13 +36,15 @@ All three read the API key from `LINKDIGEST_API_KEY`. Issue one at
 from linkdigest import LinkDigest
 
 ld = LinkDigest()  # LINKDIGEST_API_KEY
-d = ld.digest("https://v.douyin.com/xxxx/", breakdown=True)
-print(d.title, d.credits)
+# A real 抖音 post, cached on the service: runs as written and costs 0 credits.
+d = ld.digest("https://v.douyin.com/VeXgdE_QwTE")
+print(d.title, d.credits)  # 硅谷的AI一人公司这么牛了? 0
 print(d.markdown)
+# Your own link reads the same way; breakdown=True adds the 爆款拆解 and costs extra credits.
 ```
 
 ```bash
-linkdigest "https://xhslink.com/o/xxxx" --breakdown
+linkdigest "https://v.douyin.com/VeXgdE_QwTE"   # the same cached post from the command line, 0 credits
 ```
 
 ```json

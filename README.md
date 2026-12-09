@@ -35,7 +35,7 @@ curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg
 Without a key, one new (not yet read) link per visitor is read as a short preview. Use a real share link
 from the app; a made-up post ID is refused with a `sample_url` to try instead.
 
-**Then add the MCP server** (key from [linkdigest.dev/app/keys](https://linkdigest.dev/app/keys); every client is under [Install](#install)):
+**Then add the MCP server** (key from [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp&next=/app/keys); every client is under [Install](#install)):
 
 ```bash
 claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header "Authorization: Bearer ld_live_..."

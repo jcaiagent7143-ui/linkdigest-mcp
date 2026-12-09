@@ -3,6 +3,16 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-09 — 1.0.14: SDK 0.2.6, the PyPI page's example runs as written
+
+- `python/README.md` (the PyPI page): the SDK and CLI examples used `https://v.douyin.com/xxxx/` and
+  `https://xhslink.com/o/xxxx`, which the service refuses before reading (400 `placeholder_link`). They now read
+  `https://v.douyin.com/VeXgdE_QwTE`, a real 抖音 post cached on the service: 0 credits, checked with a key that day.
+  `breakdown=True` is named as an option that spends credits instead of being in the copy-paste line.
+- Key links in the READMEs, the Dify plugin's READMEs, the Claude plugin's key prompt, `llms-install.md` and the
+  Python examples carry a `ref` (`github-mcp`, `github-mcp-zh`, `github-js`, `dify`, `claude-plugin`, `llms-install`,
+  `examples`), so a sign-up from each shows where it came from. No code change besides the version.
+
 ## 2026-11-20 — 1.0.13: the registry description names Toutiao and Weibo
 
 - `server.json`: "Read Douyin, RedNote, Bilibili, Toutiao, Weibo, YouTube, TikTok as text; search RedNote and Douyin"

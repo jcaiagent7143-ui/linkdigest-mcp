@@ -20,7 +20,7 @@
     "api_key": {
       "type": "string",
       "title": "LinkDigest API key",
-      "description": "Starts with ld_live_. Create one at https://linkdigest.dev/app/keys (5 free credits, no card).",
+      "description": "Starts with ld_live_. Create one at https://linkdigest.dev/signin?ref=claude-plugin&next=/app/keys (5 free credits, no card).",
       "sensitive": true,
       "required": true
     }

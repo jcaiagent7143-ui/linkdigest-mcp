@@ -10,7 +10,7 @@ timed transcript, text inside images and video frames, top comments, key points 
   (dynamic client registration, PKCE S256) and opens a consent page; the user signs in with Google or an
   e-mail code and presses Approve. A new account gets 5 free credits, no card.
 - **API key:** server URL `https://linkdigest.dev/mcp` with the header `Authorization: Bearer ld_live_…`.
-  The user gets a key at https://linkdigest.dev/app/keys (or by e-mail:
+  The user gets a key at https://linkdigest.dev/signin?ref=llms-install&next=/app/keys (or by e-mail:
   `POST https://linkdigest.dev/api/v1/keys/request` with `{"email": "..."}`).
 
 ## 2. Add it to the client

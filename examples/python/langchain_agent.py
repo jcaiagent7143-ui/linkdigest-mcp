@@ -1,7 +1,7 @@
 """A LangChain agent that can read Douyin, Xiaohongshu, Bilibili, TikTok and YouTube links.
 
     pip install "linkdigest-mcp[langchain]" langchain langchain-anthropic
-    export LINKDIGEST_API_KEY=ld_live_...     # https://linkdigest.dev/app/keys
+    export LINKDIGEST_API_KEY=ld_live_...     # https://linkdigest.dev/signin?ref=examples&next=/app/keys
     export ANTHROPIC_API_KEY=...              # or any model langchain.agents.create_agent accepts
     python langchain_agent.py "https://v.douyin.com/xxxx/" "这条视频卖的是什么？列出它说的卖点"
 
