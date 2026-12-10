@@ -4,9 +4,9 @@
 
 [English](README.md) · 简体中文
 
-**一个托管的 MCP 服务器和 REST API：把小红书、抖音、B站、公众号、微博的链接读成 AI Agent 能用的文本**——逐字稿、视频画面里的字（带大致时间）、每张图的描述和图上文字（OCR）、正文、要点和互动数据。快手、今日头条、小宇宙 / Apple 播客、TikTok、YouTube、X、Instagram 也能读。读取在 [linkdigest.dev](https://linkdigest.dev) 的服务器上完成，**不需要你的平台账号或 Cookie**，本地不用装 ffmpeg、浏览器或语音识别。
+**一个托管的 MCP 服务器和 REST API：把小红书、抖音、B站、公众号、微博的链接读成 AI Agent 能用的文本**——逐字稿、视频画面里的字（带大致时间）、每张图的描述和图上文字（OCR）、正文、要点和互动数据。快手、今日头条、小宇宙 / Apple 播客、TikTok、YouTube、X、Instagram 也能读。读取在 [linkdigest.dev](https://linkdigest.dev/?ref=github-mcp) 的服务器上完成，**不需要你的平台账号或 Cookie**，本地不用装 ffmpeg、浏览器或语音识别。
 
-*本仓库由 LinkDigest（运营这个托管服务的公司）发布：SDK、命令行、技能和示例是 MIT 开源；API 背后的读取引擎不开源，读取按积分计费（新账号送积分，任何人读过的链接再读 0 积分）。* 官网 [linkdigest.dev/zh](https://linkdigest.dev/zh?ref=github) · [文档](https://linkdigest.dev/zh/docs) · [价格](https://linkdigest.dev/pricing)
+*本仓库由 LinkDigest（运营这个托管服务的公司）发布：SDK、命令行、技能和示例是 MIT 开源；API 背后的读取引擎不开源，读取按积分计费（新账号送积分，任何人读过的链接再读 0 积分）。* 官网 [linkdigest.dev/zh](https://linkdigest.dev/zh?ref=github) · [文档](https://linkdigest.dev/zh/docs?ref=github-mcp) · [价格](https://linkdigest.dev/pricing?ref=github-mcp) · [AI 助手接入步骤（WorkBuddy、Trae、Claude、Cursor、Dify、n8n）](https://linkdigest.dev/zh/ai-agent?ref=github-mcp)
 
 不用 Key 先试（下面三条都已读过，0 积分，约 1 秒返回 Markdown，原样复制即可运行）：
 
@@ -43,10 +43,10 @@ Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-z
 | **B站** | `bilibili.com/video/BV…`（`?p=N` 读第 N P）、`b23.tv` | 带时间的逐字稿和画面文字，不依赖 CC 字幕；标题、UP 主、播放 / 点赞等数据 |
 | **公众号** | `mp.weixin.qq.com/s/…` | 正文（保留小标题、列表和链接的 Markdown）、公众号名、发布时间、每张配图的描述和文字 |
 | **微博** | 微博正文链接 | 正文、转评赞、配图和视频、话题、分享页显示的热评 |
-| **红果短剧** | `hongguoduanju.com/detail?series_id=…` 剧详情页 | 简介、标签、集数、评分和评分人数、点赞、收藏、热度、榜单名次、观众剧评（可做洞察和多部对比）；剧集播放页不由服务器读取，用浏览器插件在你自己的浏览器里读，不扣费。[红果短剧现在什么题材火](https://linkdigest.dev/zh/hongguo-duanju-ticai) |
-| **今日头条** | `toutiao.com/article/<编号>/`、`/video/<编号>/`，以及 App 分享的 `/group/`、`/item/` 链接 | 文章：标题、作者、发布日期、正文全文、每张配图的描述和文字；视频：带时间的口播逐字稿和画面文字。分享链接只用来取编号，实际请求文章地址（头条的 robots.txt 不允许访问分享地址）。[今日头条文案提取](https://linkdigest.dev/zh/toutiao-wenan-tiqu) |
+| **红果短剧** | `hongguoduanju.com/detail?series_id=…` 剧详情页 | 简介、标签、集数、评分和评分人数、点赞、收藏、热度、榜单名次、观众剧评（可做洞察和多部对比）；剧集播放页不由服务器读取，用浏览器插件在你自己的浏览器里读，不扣费。[红果短剧现在什么题材火](https://linkdigest.dev/zh/hongguo-duanju-ticai?ref=github-mcp) |
+| **今日头条** | `toutiao.com/article/<编号>/`、`/video/<编号>/`，以及 App 分享的 `/group/`、`/item/` 链接 | 文章：标题、作者、发布日期、正文全文、每张配图的描述和文字；视频：带时间的口播逐字稿和画面文字。分享链接只用来取编号，实际请求文章地址（头条的 robots.txt 不允许访问分享地址）。[今日头条文案提取](https://linkdigest.dev/zh/toutiao-wenan-tiqu?ref=github-mcp) |
 
-五个 MCP 工具：`digest_url`（读一条链接）、`compare_links`（一批链接出一页对比）、`search_links`（按关键词找小红书 / 抖音 / YouTube / X 的帖子和网页）、`check_balance`、`list_batches`。不下载视频，不提供视频文件；私密、已删除、需要登录才能看的内容读不了，读不出不扣积分。数据怎么来的见 [数据来源与合规](https://linkdigest.dev/zh/shuju-laiyuan)。
+五个 MCP 工具：`digest_url`（读一条链接）、`compare_links`（一批链接出一页对比）、`search_links`（按关键词找小红书 / 抖音 / YouTube / X 的帖子和网页）、`check_balance`、`list_batches`。不下载视频，不提供视频文件；私密、已删除、需要登录才能看的内容读不了，读不出不扣积分。数据怎么来的见 [数据来源与合规](https://linkdigest.dev/zh/shuju-laiyuan?ref=github-mcp)。
 
 这个仓库里有什么：
 
@@ -306,7 +306,7 @@ gemini mcp add -s user --transport http \
 | `overseas-pain-points` | 出海痛点：同样的事放在 YouTube + TikTok，中文报告，英文原话保留 |
 | `tiktok-shop-competitor-analysis` | TikTok Shop 竞品分析（英文说明）：同一个竞品账号的 3 条以上 TikTok 视频 → 一页对标报告（常拍什么、开头怎么抓人、形式、可以照做的打法），每条附核对过的原话；读视频，不读店铺销量 |
 
-**痛点雷达**（2026-11-07）是一次 REST 调用：`POST https://linkdigest.dev/api/v1/radar`，`{"topic": "扫地机器人", "market": "cn"}`（出海用 `"global"`），再轮询 `GET /api/v1/radar/{id}`；速查 12 篇约 41–47 积分，通常 10–20 分钟。每周更新的公开样例：[国内品类库](https://linkdigest.dev/zh/tongdian-leida) · [出海品类库](https://linkdigest.dev/zh/chuhai-tongdian)。
+**痛点雷达**（2026-11-07）是一次 REST 调用：`POST https://linkdigest.dev/api/v1/radar`，`{"topic": "扫地机器人", "market": "cn"}`（出海用 `"global"`），再轮询 `GET /api/v1/radar/{id}`；速查 12 篇约 41–47 积分，通常 10–20 分钟。每周更新的公开样例：[国内品类库](https://linkdigest.dev/zh/tongdian-leida?ref=github-mcp) · [出海品类库](https://linkdigest.dev/zh/chuhai-tongdian?ref=github-mcp)。
 
 ```bash
 # skills CLI 支持的 Agent（Claude Code、Cursor、Codex、OpenClaw、Trae 等）
@@ -390,7 +390,7 @@ digest_url(url="<其中一条>")
 
 找到帖子的搜索：小红书和抖音 4 积分，其他 1 积分。**没找到不扣费。**
 
-它搜的是公开网页对各平台的索引，不是平台自己登录后的搜索：不登录、不用会话、不用你的或我们的 cookie。这个索引只是平台的一部分。上面的例子在 3.3 秒内返回了 5 条切题的笔记（2026-11-19）；话题很窄时可能一条都没有，这时会直接说明、不扣费，小红书还会给出同一个搜索的地址，你在自己的浏览器里打开，用[扩展](https://linkdigest.dev/extension)读你看到的那一页。结果只保留 `digest_url` 读得了的帖子链接，并且帖子里确实提到这个话题。
+它搜的是公开网页对各平台的索引，不是平台自己登录后的搜索：不登录、不用会话、不用你的或我们的 cookie。这个索引只是平台的一部分。上面的例子在 3.3 秒内返回了 5 条切题的笔记（2026-11-19）；话题很窄时可能一条都没有，这时会直接说明、不扣费，小红书还会给出同一个搜索的地址，你在自己的浏览器里打开，用[扩展](https://linkdigest.dev/extension?ref=github-mcp)读你看到的那一页。结果只保留 `digest_url` 读得了的帖子链接，并且帖子里确实提到这个话题。
 
 ## 其他工具
 
@@ -493,11 +493,11 @@ identify("https://m.bilibili.com/video/BV1stVH66E6G?p=2&share_source=copy").cano
 resolve(text).post_id                 # '7680883233307342947'（只读了一次跳转）
 ```
 
-命令行：`linkdigest-links "<分享文字>"` 输出 JSON（`--offline` 不跟随跳转）。支持抖音、小红书（xsec_token 原样保留）、B站、微博（mid 转 bid）、YouTube、TikTok、X、Instagram、快手、公众号文章和播客单集。规则和免费的[链接解析页](https://linkdigest.dev/zh/lianjie-jiexi)一致。`pip install linkdigest-mcp`（0.2.5 及以上）。
+命令行：`linkdigest-links "<分享文字>"` 输出 JSON（`--offline` 不跟随跳转）。支持抖音、小红书（xsec_token 原样保留）、B站、微博（mid 转 bid）、YouTube、TikTok、X、Instagram、快手、公众号文章和播客单集。规则和免费的[链接解析页](https://linkdigest.dev/zh/lianjie-jiexi?ref=github-mcp)一致。`pip install linkdigest-mcp`（0.2.5 及以上）。
 
 ## 价格
 
-按工作量计费，不按链接数（以 [linkdigest.dev/pricing](https://linkdigest.dev/pricing) 为准）：
+按工作量计费，不按链接数（以 [linkdigest.dev/pricing](https://linkdigest.dev/pricing?ref=github-mcp) 为准）：
 
 - 注册送 **5 积分**，一次性，不按月补，不用绑卡
 - 一条图文或短帖 **1 积分**；前 6 张图包含在内，之后每多 6 张图 +1
@@ -556,7 +556,7 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 
 ## 隐私
 
-- 视频和图片只在临时目录里处理，**请求返回前删除，不存储、不提供下载**；保存的是文本结果（缓存最长约 30 天，所以同一链接再读免费）。详见 [linkdigest.dev/privacy](https://linkdigest.dev/privacy)。
+- 视频和图片只在临时目录里处理，**请求返回前删除，不存储、不提供下载**；保存的是文本结果（缓存最长约 30 天，所以同一链接再读免费）。详见 [linkdigest.dev/privacy](https://linkdigest.dev/privacy?ref=github-mcp)。
 - 不需要你的抖音、小红书账号或 Cookie，不会用你的账号去请求平台。
 - SDK、命令行和 stdio 服务器只连 `linkdigest.dev`（或你用 `LINKDIGEST_BASE_URL` / `LINKDIGEST_MCP_URL` 指定的地址），不打印 Key。
 
@@ -564,8 +564,8 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 
 ## 其他接入方式
 
-- **REST API**：`POST https://linkdigest.dev/api/v1/digest`；批量 `POST /api/v1/digest/batch`（一次最多 50 条，可带签名 webhook）。中文文档：[linkdigest.dev/zh/docs](https://linkdigest.dev/zh/docs)
-- **OpenAPI**：[linkdigest.dev/openapi.json](https://linkdigest.dev/openapi.json)，扣子这类平台可以直接导入成插件，见 [`examples/openapi-import/`](examples/openapi-import/)
+- **REST API**：`POST https://linkdigest.dev/api/v1/digest`；批量 `POST /api/v1/digest/batch`（一次最多 50 条，可带签名 webhook）。中文文档：[linkdigest.dev/zh/docs](https://linkdigest.dev/zh/docs?ref=github-mcp)
+- **OpenAPI**：[linkdigest.dev/openapi.json](https://linkdigest.dev/openapi.json?ref=github-mcp)，扣子这类平台可以直接导入成插件，见 [`examples/openapi-import/`](examples/openapi-import/)
 - **Dify**：插件市场里的 LinkDigest 插件，见 [`examples/dify/`](examples/dify/)
 - **飞书多维表格**：字段捷径已提交飞书审核（2026-10-03），还没有上架；在那之前的做法见 [`examples/feishu-bitable/`](examples/feishu-bitable/)
 
