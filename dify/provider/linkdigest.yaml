@@ -5,8 +5,8 @@ identity:
     en_US: LinkDigest
     zh_Hans: LinkDigest
   description:
-    en_US: "Turn a Xiaohongshu, Douyin, TikTok, YouTube or X link into text: transcript with timecodes, on-screen text, every image described and OCR'd, caption and metadata."
-    zh_Hans: "把小红书、抖音、TikTok、YouTube 或 X 链接转成文本：带时间戳的转写、屏幕文字、逐图描述与 OCR、正文与元数据。"
+    en_US: "Read Xiaohongshu (RedNote), Douyin, Bilibili, Kuaishou, Weibo, WeChat, Toutiao, TikTok, YouTube and X links as text: timed transcript, on-screen text, the text in every image, key points with checked quotes."
+    zh_Hans: "让 AI 读懂小红书、抖音、B站、快手、微博、公众号、头条、TikTok、YouTube、X 链接：口播转写（带时间）、画面文字、图片文字、带原话引用的要点。"
   icon: icon.png
 credentials_for_provider:
   api_key:

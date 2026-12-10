@@ -1,6 +1,8 @@
 # LinkDigest for Dify
 
-Turn a Xiaohongshu, Douyin, TikTok, YouTube or X link into text a workflow can use: transcript with timecodes, on-screen text, a description and OCR of every image, the caption and metadata. Markdown or JSON.
+Turn a Xiaohongshu (RedNote), Douyin, Bilibili, Kuaishou, Weibo, WeChat article, Toutiao, TikTok, YouTube or X link into text a workflow can use: transcript with timecodes, on-screen text, a description and OCR of every image, the caption, metadata and key points backed by quotes checked against the post. Markdown or JSON.
+
+Pass a Xiaohongshu link as the full share link with its `xsec_token` (Share, then Copy link in the app; xhslink.com short links work too). A bare `/explore/<id>` address is often answered by Xiaohongshu with a 404, for anyone.
 
 Source: https://github.com/jcaiagent7143-ui/linkdigest-mcp · Service: https://linkdigest.dev
 
@@ -12,7 +14,7 @@ A workflow node that fetches a Xiaohongshu URL gets an app-download shell, not t
 
 ## Setup
 
-1. Create an API key at https://linkdigest.dev/signin?ref=dify&next=/app/keys — sign in with Google or an email link, then one button. 5 free credits when you sign up (once, not monthly), no card.
+1. Create an API key at https://linkdigest.dev/app/keys — sign in with Google or an email link, then one button. 5 free credits when you sign up (once, not monthly), no card.
 2. Install this plugin and paste the key into the provider credential. The plugin validates it against the API without spending a digest.
 
 ## Tool

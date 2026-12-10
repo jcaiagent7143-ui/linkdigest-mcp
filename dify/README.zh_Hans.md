@@ -1,7 +1,9 @@
 # LinkDigest for Dify
 
-把小红书、抖音、TikTok、YouTube 或 X 的链接转成工作流能用的文本：带时间戳的转写、
-屏幕文字、逐图描述与 OCR、正文与元数据。输出 Markdown 或 JSON。
+让 AI 读懂小红书、抖音、B站、快手、微博、公众号、今日头条、TikTok、YouTube 或 X 的链接：口播转写（带时间）、
+画面文字、图片文字、带原话引用的要点，以及正文与元数据。输出 Markdown 或 JSON。
+
+小红书链接请用完整的分享链接（App 里「分享 → 复制链接」，带 `xsec_token`；xhslink.com 短链也行）。去掉参数的 `/explore/<id>` 裸地址，小红书常常直接回 404，谁都读不了。
 
 源码：https://github.com/jcaiagent7143-ui/linkdigest-mcp · 服务：https://linkdigest.dev
 
@@ -17,7 +19,7 @@ LinkDigest 在自己的服务器上完成这一步——还原短链、取回媒
 
 ## 安装
 
-1. 在 https://linkdigest.dev/signin?ref=dify&next=/app/keys 创建 API key（Google 或邮箱链接登录，再点一个按钮）。注册送 5 个免费额度（一次性，不按月补），不需要绑卡。
+1. 在 https://linkdigest.dev/app/keys 创建 API key（Google 或邮箱链接登录，再点一个按钮）。注册送 5 个免费额度（一次性，不按月补），不需要绑卡。
 2. 安装插件，把 key 填进凭据。插件会向 API 校验这个 key，且不消耗次数。
 
 ## 工具
