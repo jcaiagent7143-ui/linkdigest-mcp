@@ -9,7 +9,7 @@
     "source": "github",
     "id": "1356180416"
   },
-  "version": "1.0.14",
+  "version": "1.0.15",
   "remotes": [
     {
       "type": "streamable-http",
@@ -22,10 +22,6 @@
           "isSecret": true
         }
       ]
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://linkdigest.dev/mcp/oauth"
     }
   ],
   "packages": [
