@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "dev.linkdigest/linkdigest",
   "title": "LinkDigest — Xiaohongshu, Douyin, TikTok, YouTube to text",
-  "description": "Read Douyin, RedNote, Bilibili, Toutiao, Weibo, YouTube, TikTok as text; search RedNote and Douyin",
-  "websiteUrl": "https://linkdigest.dev",
+  "description": "Read Douyin, RedNote, Bilibili, Kuaishou, WeChat, Weibo, YouTube, TikTok links as text; topic search",
+  "websiteUrl": "https://linkdigest.dev/?ref=mcp-registry",
   "repository": {
     "url": "https://github.com/jcaiagent7143-ui/linkdigest-mcp",
     "source": "github",
@@ -22,6 +22,10 @@
           "isSecret": true
         }
       ]
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://linkdigest.dev/mcp/oauth"
     }
   ],
   "packages": [
