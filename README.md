@@ -15,7 +15,7 @@ and VS Code, a REST API, a Python and a JavaScript SDK, and 48 agent skills.
 *This repository is published by LinkDigest, the company that runs the hosted service. The SDK, CLI, skills and
 examples here are MIT; the reading engine behind the API is not open source, and reads are paid in credits (new
 accounts get free credits, links already read by anyone cost 0).* Website: [linkdigest.dev](https://linkdigest.dev/?ref=github) ·
-[API docs](https://linkdigest.dev/docs) · [pricing](https://linkdigest.dev/pricing) · MCP registry: `dev.linkdigest/linkdigest`
+[API docs](https://linkdigest.dev/docs?ref=github-mcp) · [pricing](https://linkdigest.dev/pricing?ref=github-mcp) · [setup for Claude, Cursor, WorkBuddy, Dify, n8n](https://linkdigest.dev/ai-agent?ref=github-mcp) · MCP registry: `dev.linkdigest/linkdigest`
 
 ## Quick start: no key, runs as written
 
@@ -79,9 +79,9 @@ const found = await ld.search("牛肉面 探店", { platform: "douyin", limit: 1
 
 **Bilibili video → Markdown notes** (timed outline, key points, transcript; multi-part batches): a single-file CLI in [`examples/bilibili`](examples/bilibili/) · B站视频 → Markdown 笔记：`examples/bilibili`。
 
-[![What LinkDigest read from a 16-image Xiaohongshu note: 16 images read, 390 lines of text found inside them](assets/what-was-read.png)](https://linkdigest.dev/d/5d0e7837ec2742ea4ae07806d979f0ce)
+[![What LinkDigest read from a 16-image Xiaohongshu note: 16 images read, 390 lines of text found inside them](assets/what-was-read.png)](https://linkdigest.dev/d/5d0e7837ec2742ea4ae07806d979f0ce?ref=github-mcp)
 
-*Every digest comes with a receipt — how much was read, and a checked quote behind each key point. Works from Muse, Grok Bot, Manus Cue, Hermes, OpenClaw, Claude Code and Cursor: see [linkdigest.dev/connect](https://linkdigest.dev/connect).*
+*Every digest comes with a receipt — how much was read, and a checked quote behind each key point. Works from Muse, Grok Bot, Manus Cue, Hermes, OpenClaw, Claude Code and Cursor: see [linkdigest.dev/connect](https://linkdigest.dev/connect?ref=github-mcp).*
 
 ## What this repository contains
 
@@ -93,7 +93,7 @@ reading engine is not open source.
 
 ## Recent updates
 
-- **2026-11-28 · Video reads are faster.** A step before speech recognition decoded the whole picture just to check for silence; the check now rides on the audio-extraction pass. The same 2:22 Douyin video, read on the live service: 107 s before, 27 to 40 s after (four reads). Our measured read times by platform and video length are on [this page](https://linkdigest.dev/zh/shipin-zhuanwenzi-tai-man) (Chinese).
+- **2026-11-28 · Video reads are faster.** A step before speech recognition decoded the whole picture just to check for silence; the check now rides on the audio-extraction pass. The same 2:22 Douyin video, read on the live service: 107 s before, 27 to 40 s after (four reads). Our measured read times by platform and video length are on [this page](https://linkdigest.dev/zh/shipin-zhuanwenzi-tai-man?ref=github-mcp) (Chinese).
 - **2026-11-28 · Xiaohongshu creator profiles.** A profile link (`xiaohongshu.com/user/profile/…`) now reads as the profile: the creator's card (name, ID, bio, the follower and likes-and-saves figures as Xiaohongshu rounds them) and the notes on the page's first screen, each with its title, type, pinned flag and like, save and comment counts. 1 credit. Xiaohongshu gives a signed-out visitor no links to those notes, so none are listed; a note is still read from its own share link.
 - **2026-11-28 · A warning before the credits run out.** A successful read carries `low_balance: true` and the pay links once what is left pays for fewer than three more reads of the same size, so an agent can tell its user before a run stops at a 402.
 - **2026-11-27 · Bilibili counts.** `stats.plays` is filled on Bilibili reads (it was fetched and dropped before), and `stats.coins` and `stats.danmaku` are new.
@@ -322,7 +322,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | `xiaohongshu-pain-point-radar` | 痛点雷达: a category on Xiaohongshu + Douyin → pain points, needs and blockers counted per post by code (N/M), search demand from Baidu/Taobao/Bing suggestions, and gaps nobody answers; quotes checked word for word |
 | `overseas-pain-points` | 出海痛点: the same for overseas buyers on YouTube + TikTok, report in Chinese with the English originals |
 
-**Pain-Point Radar** (2026-11-07) is one REST call: `POST https://linkdigest.dev/api/v1/radar` with `{"topic": "robot vacuum", "market": "global"}` (or `"cn"` for Xiaohongshu + Douyin), then poll `GET /api/v1/radar/{id}`; a 12-post run is ~41–47 credits and takes 10–20 minutes. Public examples, each dated with its read: [国内品类](https://linkdigest.dev/zh/tongdian-leida) · [出海品类](https://linkdigest.dev/zh/chuhai-tongdian).
+**Pain-Point Radar** (2026-11-07) is one REST call: `POST https://linkdigest.dev/api/v1/radar` with `{"topic": "robot vacuum", "market": "global"}` (or `"cn"` for Xiaohongshu + Douyin), then poll `GET /api/v1/radar/{id}`; a 12-post run is ~41–47 credits and takes 10–20 minutes. Public examples, each dated with its read: [国内品类](https://linkdigest.dev/zh/tongdian-leida?ref=github-mcp) · [出海品类](https://linkdigest.dev/zh/chuhai-tongdian?ref=github-mcp).
 
 ```bash
 # Any agent the skills CLI supports (Claude Code, Cursor, Codex, OpenClaw, Trae, Qwen Code, ...)
@@ -385,7 +385,7 @@ What it searches is the public web's index of each platform, not the platform's 
 no login, no session, no cookie of yours or ours. That index is a subset of the platform. The example
 above returned five on-topic notes in 3.3 s (2026-11-19); a narrow topic can return nothing, and the
 answer then says so, charges nothing, and for Xiaohongshu hands back the same search as an address to
-open in your own browser, where the [extension](https://linkdigest.dev/extension) reads the page you see.
+open in your own browser, where the [extension](https://linkdigest.dev/extension?ref=github-mcp) reads the page you see.
 Results are filtered to post links `digest_url` can read and to posts that mention the topic.
 
 ## Topic Pulse (近期热议): what a topic's last 30 days look like
@@ -424,7 +424,7 @@ What it does, in order:
 
 From an agent, the [`xiaohongshu-douyin-last-30-days`](skills/xiaohongshu-douyin-last-30-days) skill
 calls it with `--brief`. In the console it is the 近期热议 page: <https://linkdigest.dev/app/pulse>.
-Full reference: <https://linkdigest.dev/docs#pulse>.
+Full reference: <https://linkdigest.dev/docs?ref=github-mcp#pulse>.
 
 ## The other tools
 
@@ -465,7 +465,7 @@ Checked against real posts, not documentation.
 | Weibo 微博 | Works (since 2026-11-01) — text, photos, video, counts, top comments, through Weibo's own visitor page; posts only followers can see are refused, not charged |
 | WeChat 公众号 articles | Works — the full article, every image read |
 | Bilibili | Works (since 2026-10-24) — videos and b23.tv short links, through Bilibili's own embed player |
-| Hongguo 红果短剧 | Works (since 2026-11-15) — a drama page (`hongguoduanju.com/detail?series_id=…`): synopsis, tags, episodes, score and raters, likes, saves, heat, rank and the top viewer reviews. Episode players are answered with the browser-extension route, never fetched (robots.txt disallows them), not charged. What is winning: [English](https://linkdigest.dev/hongguo-short-drama-trends) · [中文](https://linkdigest.dev/zh/hongguo-duanju-ticai) |
+| Hongguo 红果短剧 | Works (since 2026-11-15) — a drama page (`hongguoduanju.com/detail?series_id=…`): synopsis, tags, episodes, score and raters, likes, saves, heat, rank and the top viewer reviews. Episode players are answered with the browser-extension route, never fetched (robots.txt disallows them), not charged. What is winning: [English](https://linkdigest.dev/hongguo-short-drama-trends?ref=github-mcp) · [中文](https://linkdigest.dev/zh/hongguo-duanju-ticai?ref=github-mcp) |
 | Toutiao 今日头条 | Works (since 2026-11-20) — articles (`toutiao.com/article/<id>/`) and videos (`/video/<id>/`), read in a browser with no login: title, publisher, date, the full text and every image for an article; a timed transcript for a video. A `/group/` or `/item/` share link is read through its article address, since Toutiao's robots.txt disallows the share forms. 微头条 (`/w/`), columns and live pages are not read, not charged |
 | 小宇宙 / Apple Podcasts | Works (since 2026-10-29) — episode transcripts |
 | TikTok | Works — short links resolve. Rate-limits under load |
@@ -574,7 +574,7 @@ print(doc.metadata.title, len(doc.markdown))
 
 Run on 2026-11-26 with `firecrawl-py` 4.57.0, `@mendable/firecrawl-js` 4.54.0, LangChain's `FireCrawlLoader` and LlamaIndex's `FireCrawlWebReader` (both with `api_url="https://linkdigest.dev", mode="scrape"`). It is the same read as `POST /api/v1/digest`: the same key, credits and refusals.
 
-What it is not: Markdown only (ask for `html`, `links` or `screenshot` and `data.warning` names what was left out), and scrape only (no crawl, map, search or batch). A first read of a video can outlast one request; the call then answers 408 with `code: "SCRAPE_TIMEOUT"` and a `poll_url`, and the same request sent again collects the read and is billed once. [The four snippets and what came back](https://linkdigest.dev/blog/firecrawl-sdk-xiaohongshu-douyin-bilibili).
+What it is not: Markdown only (ask for `html`, `links` or `screenshot` and `data.warning` names what was left out), and scrape only (no crawl, map, search or batch). A first read of a video can outlast one request; the call then answers 408 with `code: "SCRAPE_TIMEOUT"` and a `poll_url`, and the same request sent again collects the read and is billed once. [The four snippets and what came back](https://linkdigest.dev/blog/firecrawl-sdk-xiaohongshu-douyin-bilibili?ref=github-mcp).
 
 ## Link parsing (offline, free, no key)
 
@@ -595,7 +595,7 @@ resolve(text).post_id                 # '7680883233307342947' (one redirect read
 Command line: `linkdigest-links "<share text>"` prints JSON (`--offline` skips the redirect). Douyin,
 Xiaohongshu (xsec_token kept literally), Bilibili, Weibo (mid → bid), YouTube, TikTok, X, Instagram,
 Kuaishou, WeChat articles and podcast episodes. The same rules as the free parser at
-[linkdigest.dev/zh/lianjie-jiexi](https://linkdigest.dev/zh/lianjie-jiexi). `pip install linkdigest-mcp` (0.2.5 or later).
+[linkdigest.dev/zh/lianjie-jiexi](https://linkdigest.dev/zh/lianjie-jiexi?ref=github-mcp). `pip install linkdigest-mcp` (0.2.5 or later).
 
 ## Dify
 
@@ -604,7 +604,7 @@ The same tool as a Dify plugin lives in [`dify/`](dify/) — source, manifest an
 ## Also available
 
 A REST API (`POST https://linkdigest.dev/api/v1/digest`), a web app, and Apify
-Store actors for bulk runs. See [linkdigest.dev](https://linkdigest.dev).
+Store actors for bulk runs. See [linkdigest.dev](https://linkdigest.dev/?ref=github-mcp).
 
 ## License
 
