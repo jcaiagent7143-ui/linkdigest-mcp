@@ -1,7 +1,7 @@
 ---
 name: wechat-article-search
 description: "公众号文章搜索 + 全文提取 / Search WeChat Official Account articles by topic, then read them in full. 给一个话题（如 露营装备 推荐、跨境电商 选品），返回网页已收录的公众号文章（mp.weixin.qq.com/s/ 短链接）和标题；再挑几篇读成全文 Markdown，连文章里每张图上的字（长图、截图、表格、海报）一起读出，附作者、发布日期和要点（每条附原文核对）。用于选题调研、行业资料收集、竞品公众号整理。搜到文章每次 1 积分（搜不到不扣）；读一篇 6 张图以内 1 积分，每多 6 张图 +1。不登录微信、不要 Cookie。需要 LinkDigest API Key（注册送 5 积分，不用绑卡）。"
-version: 1.0.0
+version: 1.0.1
 homepage: https://linkdigest.dev/zh/gongzhonghao-wenzhang-api?ref=skill-wechat-article-search
 metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-wechat-article-search&next=/app/keys 创建，注册送 5 积分，不用绑卡"}],"homepage":"https://linkdigest.dev/zh/gongzhonghao-wenzhang-api"}}
 required_environment_variables:

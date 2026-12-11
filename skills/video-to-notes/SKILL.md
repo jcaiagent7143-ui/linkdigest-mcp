@@ -1,7 +1,7 @@
 ---
 name: video-to-notes
 description: "视频转笔记 / 学习笔记 (Video to study notes). 用户发来知识类视频链接（抖音、B站、小红书视频、YouTube、TikTok），想把它整理成能存、能搜的学习笔记时使用：一句话主题、要点（每条附口播原话和时间）、视频里出现的数字和专业名词清单（方便核对）、能照着做的步骤。也适合把一位博主或老师的很多条视频逐条做成笔记再汇总成目录。读的是视频里说的话和画面上的字，不是凭标题写。没有 Key 可免费看一条摘要；完整笔记需要 LinkDigest API Key（注册送 5 积分）。不登录平台、不要 Cookie、不下载视频；读不了不扣费。"
-version: 1.0.1
+version: 1.0.2
 homepage: https://linkdigest.dev/zh/bozhu-xilie-shipin-zhuanwenzi?ref=skill-video-to-notes
 metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":false,"description":"可选。LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-video-to-notes&next=/app/keys 创建，注册送 5 积分；不设也能免费看一条摘要"}],"homepage":"https://linkdigest.dev/zh/bozhu-xilie-shipin-zhuanwenzi?ref=skill-video-to-notes"}}
 required_environment_variables:

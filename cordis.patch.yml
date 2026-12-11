@@ -2,9 +2,14 @@
 #
 # Inserts one row that connects to the hosted LinkDigest MCP server
 # (https://linkdigest.dev/mcp, Streamable HTTP) through the mcp-client bridge the
-# dsh CLI ships with (@deepseek-ai/dsh-mcp-client). The server exposes a single
-# tool, registered on ctx.tools under the `linkdigest` namespace:
+# dsh CLI ships with (@deepseek-ai/dsh-mcp-client). The server's tools are
+# registered on ctx.tools under the `linkdigest` namespace. Its tools/list gives
+# five as of 2026-12 (the list, not this comment, is the source):
 #   mcp__linkdigest__digest_url
+#   mcp__linkdigest__compare_links
+#   mcp__linkdigest__check_balance
+#   mcp__linkdigest__list_batches
+#   mcp__linkdigest__search_links
 #
 # Auth: LinkDigest uses a bearer API key. 5 free credits to start (once per account); get a key at
 # https://linkdigest.dev/app/keys. Set LINKDIGEST_API_KEY in the environment or in
