@@ -276,6 +276,7 @@ gemini mcp add -s user --transport http \
 | `douyin-search-to-text` | 按关键词搜抖音视频，再把挑中的转成文字 |
 | `douyin-open-cli-companion` | 抖音官方 CLI（douyin-open-cli）搭档：带时间轴的 SRT 字幕、多条视频一页对比、小红书 / B站同一话题 |
 | `creator-benchmark-report` | 对标账号报告：同一个博主的 3 条以上视频或笔记（抖音、小红书、TikTok、YouTube、Lemon8），出一页报告——常拍什么、开头怎么抓人、哪几条爆了为什么、可以照做的打法，每条附核对过的原话 |
+| `duibiao-zhanghao-fenxi` | 对标账号分析：给一个抖音或小红书博主的链接，一次读他的多条视频（默认 20 条），出一份对标报告——开头钩子、常用结构、发布节奏、高赞视频为什么爆，原话逐字核对；开始前先报要花多少积分（`POST /api/v1/creator-study`） |
 | `douyin-live-comments` | 抖音直播评论分析：用户在自己的浏览器里用扩展（0.7.0 起）录下直播间滚过的评论，只记文字和时间、不记用户名；录完整理出观众在聊什么、问了什么，每点附原评论。助手自己录不了，读用户从控制台复制来的报告 |
 | `xiaohongshu-douyin-last-30-days` | 近30天小红书 / 抖音讨论总结：一个话题最近 30 天（可调）两个平台发了什么，读最新的几条，按赞、评论、收藏排序，给 agent 写简报用。找到的是几条，不是全量 |
 | `xiaohongshu-note-summary` ★ | 小红书笔记总结：一篇笔记讲了什么，一段话加几条要点，每条要点标明出自第几张图或哪句原话。读每张图里的字，视频笔记读口播 |
