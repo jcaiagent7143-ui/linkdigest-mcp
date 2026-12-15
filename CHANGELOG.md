@@ -3,6 +3,17 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-15 — skill: remake-reference
+
+- New skill `skills/remake-reference`: one Douyin, Xiaohongshu, Bilibili, TikTok or YouTube link is read with the
+  breakdown, then `scripts/reference.py` writes `reference/REFERENCE.md` and `reference/reference.json`
+  (`schema: linkdigest.remake-reference/1`): the hook (first 3 s), each timed beat with the script lines, on-screen
+  text and shot descriptions that fall inside it, the full script, title formula, cover text, call to action and the
+  creator's template, plus hand-off prompts for HyperFrames, Hypit and OpenMotion. Every line is copied from the read;
+  no video or image is downloaded or stored. Standard library only.
+- Both READMEs list it (50 skills; they said 48) and show a real run: a 1:56 Douyin vlog, 4 credits.
+- No server, tool, SDK or plugin code change; no new package version.
+
 ## 2026-12-15 — docs: device login for agents; not_served carries a free sample
 
 - The hosted service has had device login since 2026-12-11 (RFC 8628 style): an agent with no key calls

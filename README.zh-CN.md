@@ -231,7 +231,7 @@ gemini mcp add -s user --transport http \
 
 ## Agent 技能（OpenClaw、Hermes、Claude Code、Cursor 等）
 
-[`skills/`](skills) 里有 48 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
+[`skills/`](skills) 里有 50 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
 
 **视频总结 / 视频转文字 skill**
 
@@ -284,6 +284,36 @@ gemini mcp add -s user --transport http \
 | `linkdigest-script-rewrite` ★ | 提取对标视频的口播稿和结构，再仿写自己的脚本 |
 | `hongguo-drama-research` | 红果短剧 / AI短剧选题：读榜单前 N 部剧的评分、热度、标签和观众剧评，出一页对比（带原话） |
 | `viral-video-remake` | 爆款同款视频：读懂对标爆款，写成只借结构的同款脚本说明，交给你装的视频 skill（HyperFrames、huashu-art-motion…）去做 |
+| `remake-reference` | 同款参考：一条抖音、小红书、B站、TikTok 或 YouTube 链接 → `reference/REFERENCE.md` + `reference.json`（钩子、带时间的节拍及其口播、屏幕字和镜头、标题公式、模板），附交给 HyperFrames、Hypit、OpenMotion 的现成提示词 |
+
+**同款参考（`remake-reference`，2026-12-15）**：HyperFrames、Hypit、OpenMotion 这类视频 skill 要照着参考做，但抖音、小红书、B站链接它们打不开。这个技能用 LinkDigest 读链接（口播、屏幕字、镜头）并拆解，写成 `reference/REFERENCE.md` 和 `reference/reference.json`：每句口播、每段屏幕字、每个镜头都按时间归进所属节拍，原样来自读取结果；不下载、不保存原帖的视频和图片。2026-12-15 实测一条 1:56 的抖音 vlog，花 4 积分（读取 3，拆解 1）：
+
+```bash
+python3 skills/remake-reference/scripts/linkdigest.py "https://www.douyin.com/video/7263763690623618365" --breakdown --format json --max-credits 5 > post.json
+python3 skills/remake-reference/scripts/reference.py post.json --topic "外卖骑手的一个雨夜" --lang zh
+# wrote reference/REFERENCE.md and reference/reference.json (10 beats, 36 script lines)
+```
+
+写出来的 `reference/REFERENCE.md` 节选：
+
+```markdown
+## 开头钩子（前 3 秒）
+
+- 说的 `0:00`: “只因多看了一眼前面的货车，我便多问了自己两个问题。”
+- 屏幕字 `0:00`: “旅行途中66种人间百态 / 一直在努力”
+- 为什么有效: 以“多看一眼”和“两个问题”制造悬念，激发观众对后续内容的好奇心。
+
+## 结构节拍
+
+### 1. 0:00–0:09 引入悬念
+
+- 口播 `0:03`: 今天这趟大西北旅程要开一千公里。
+- 屏幕字 `0:05`: 要开1,000公里
+…
+### OpenMotion
+
+用 OpenMotion 做一条约 115 秒的 9:16 视频，主题：外卖骑手的一个雨夜，结构照 reference/REFERENCE.md（钩子、节拍和时间）。不要用原视频的台词、画面和图片；先给我看分镜。
+```
 
 **公众号、微博、Instagram 和通用**
 

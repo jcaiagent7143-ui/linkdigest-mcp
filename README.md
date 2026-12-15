@@ -272,7 +272,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 
 ## Agent skills (OpenClaw, Hermes, Claude Code, Cursor and others)
 
-48 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
+50 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
 
 | Skill | Job |
 | --- | --- |
@@ -322,9 +322,41 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | `linkdigest-script-rewrite` ★ | Extract a reference video's script and structure, then write your own |
 | `hongguo-drama-research` | Hongguo (红果) short-drama rankings: the top N dramas' scores, heat, tags and viewer reviews, compared with quotes |
 | `viral-video-remake` | Read a viral video, then write a brief that borrows its structure (not its content) for the video skill you use (HyperFrames, huashu-art-motion…) |
+| `remake-reference` | 同款参考 / remake reference: one 抖音, 小红书, B站, TikTok or YouTube link → `reference/REFERENCE.md` + `reference.json` (hook, timed beats with their script lines, on-screen text and shots, title formula, template) and ready prompts for HyperFrames, Hypit and OpenMotion |
 | `linkdigest` | The general one: any social link or web page that returns nothing useful when fetched |
 | `xiaohongshu-pain-point-radar` | 痛点雷达: a category on Xiaohongshu + Douyin → pain points, needs and blockers counted per post by code (N/M), search demand from Baidu/Taobao/Bing suggestions, and gaps nobody answers; quotes checked word for word |
 | `overseas-pain-points` | 出海痛点: the same for overseas buyers on YouTube + TikTok, report in Chinese with the English originals |
+
+**Remake reference** (2026-12-15). Video skills such as HyperFrames, Hypit and OpenMotion build from a reference, but a 抖音, 小红书 or B站 link is an app shell to them. `remake-reference` reads the link (speech, on-screen text, shots) with the breakdown and writes the reference down, every line copied from the read and sorted into its beat; no video or image from the post is downloaded or stored. A real run on 2026-12-15, a 1:56 Douyin vlog, cost 4 credits (3 for the read, 1 for the breakdown):
+
+```bash
+python3 skills/remake-reference/scripts/linkdigest.py "https://www.douyin.com/video/7263763690623618365" --breakdown --format json --max-credits 5 > post.json
+python3 skills/remake-reference/scripts/reference.py post.json --topic "a rainy night with a delivery rider"
+# wrote reference/REFERENCE.md and reference/reference.json (10 beats, 36 script lines)
+```
+
+An excerpt of the `reference/REFERENCE.md` it wrote:
+
+```markdown
+## Hook (first 3 s)
+
+- Said `0:00`: “只因多看了一眼前面的货车，我便多问了自己两个问题。”
+- On screen `0:00`: “旅行途中66种人间百态 / 一直在努力”
+- Visual `0:00`: Two men in black tank tops stand smiling in a truck yard with red trucks behind them.
+- Why it works: 以“多看一眼”和“两个问题”制造悬念，激发观众对后续内容的好奇心。
+
+## Beats
+
+### 1. 0:00–0:09 引入悬念
+
+- Script `0:03`: 今天这趟大西北旅程要开一千公里。
+- On screen `0:05`: 要开1,000公里
+- On screen `0:08`: 一眼望去全是大货车
+…
+### Hypit
+
+/hypit Make a 9:16 video of about 115 seconds on my topic: a rainy night with a delivery rider. Use reference/REFERENCE.md as the template brief: keep its hook mechanism, beat order and rough timing. There is no reference video file, and none of the original's lines, footage or images may be used. Show me the script first.
+```
 
 **Pain-Point Radar** (2026-11-07) is one REST call: `POST https://linkdigest.dev/api/v1/radar` with `{"topic": "robot vacuum", "market": "global"}` (or `"cn"` for Xiaohongshu + Douyin), then poll `GET /api/v1/radar/{id}`; a 12-post run is ~41–47 credits and takes 10–20 minutes. Public examples, each dated with its read: [国内品类](https://linkdigest.dev/zh/tongdian-leida?ref=github-mcp) · [出海品类](https://linkdigest.dev/zh/chuhai-tongdian?ref=github-mcp).
 
