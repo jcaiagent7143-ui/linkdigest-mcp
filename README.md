@@ -263,6 +263,9 @@ or through the Python server, published on PyPI as [`linkdigest-mcp`](https://py
 ```
 
 A key is issued at [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp&next=/app/keys).
+An AI agent with no key can also get one itself, with nothing to copy: `POST https://linkdigest.dev/api/v1/device/code`,
+show the person the 6-digit code to approve at [linkdigest.dev/device](https://linkdigest.dev/device), then poll
+`POST /api/v1/device/token` for the key (steps and a script in [llms-install.md](llms-install.md)).
 5 free credits to start, once per account, no card. A post is one credit; video adds one per
 started minute; a viral breakdown or a translation adds one each. Then $5 once for 250 credits
 (Alipay accepted, settled as ¥36) or $9 a month for 500 (card).

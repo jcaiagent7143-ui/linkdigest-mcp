@@ -32,7 +32,7 @@ curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg
 }
 ```
 
-Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建，注册送 5 积分（一次性），不用绑卡。只支持 stdio 的客户端用 `uvx linkdigest-mcp`（见下文）。
+Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建，注册送 5 积分（一次性），不用绑卡。AI 助手（Agent）没有 Key 时也可以自己拿，不用复制粘贴：`POST https://linkdigest.dev/api/v1/device/code`，把 6 位验证码给用户，用户在 [linkdigest.dev/device](https://linkdigest.dev/device) 登录并点「确认」，Agent 再轮询 `POST /api/v1/device/token` 拿到 Key（步骤和脚本见 [llms-install.md](llms-install.md)）。只支持 stdio 的客户端用 `uvx linkdigest-mcp`（见下文）。
 
 **B站视频 → Markdown 笔记**（带时间的大纲、要点、逐字稿；分P 批量）：单文件命令行小工具 [`examples/bilibili`](examples/bilibili/)。
 

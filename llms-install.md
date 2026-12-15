@@ -12,6 +12,12 @@ timed transcript, text inside images and video frames, top comments, key points 
 - **API key:** server URL `https://linkdigest.dev/mcp` with the header `Authorization: Bearer ld_live_…`.
   The user gets a key at https://linkdigest.dev/signin?ref=llms-install&next=/app/keys (or by e-mail:
   `POST https://linkdigest.dev/api/v1/keys/request` with `{"email": "..."}`).
+- **Device login (an agent with no key gets one itself; nothing to copy):** `POST https://linkdigest.dev/api/v1/device/code`
+  with `{"client_name": "<your agent's name>"}` and no key. Show the person `user_code` (like `123-456`) and
+  `verification_uri_complete`; they sign in at https://linkdigest.dev/device and press Approve. Every `interval`
+  seconds `POST https://linkdigest.dev/api/v1/device/token` with `{"device_code": "..."}` until it answers 200
+  `{api_key, key_name, credits_left}`, exactly once. Keep `device_code` and `api_key` to yourself; never print them.
+  A runnable script and every status are in https://linkdigest.dev/llms.txt under "Device login".
 
 ## 2. Add it to the client
 

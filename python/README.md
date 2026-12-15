@@ -31,6 +31,9 @@ pip install "git+https://github.com/jcaiagent7143-ui/linkdigest-mcp#subdirectory
 
 All three read the API key from `LINKDIGEST_API_KEY`. Issue one at
 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=pypi&next=/app/keys) — 5 free credits on sign-up, no card.
+An agent with no key can get one itself by device login (a 6-digit code the person approves at
+https://linkdigest.dev/device); the steps are in
+[llms-install.md](https://github.com/jcaiagent7143-ui/linkdigest-mcp/blob/main/llms-install.md).
 
 ```python
 from linkdigest import LinkDigest

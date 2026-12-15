@@ -49,7 +49,7 @@ Every error is a `LinkDigestError` with `status`, `errorCode` and the API's `bod
 |---|---|
 | `AuthenticationError` | 401: no key, or a revoked one |
 | `PaymentRequiredError` | 402: not enough credits, nothing spent. `buyUrl` opens checkout with no sign-in |
-| `UnreadableLinkError` | 422: removed, private or walled. `errorCode` is `not_served` when the platform declined the post |
+| `UnreadableLinkError` | 422: removed, private or walled. `errorCode` is `not_served` when the platform declined the post; then `body.sample_url` is a post of the same platform already read (0 credits), to check that the key and the platform work |
 | `RateLimitError` | 429. `retryAfter` is in seconds |
 | `ServerError` | 5xx |
 | `NetworkError` | the API could not be reached |

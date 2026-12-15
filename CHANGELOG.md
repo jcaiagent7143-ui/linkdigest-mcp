@@ -3,6 +3,17 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-15 — docs: device login for agents; not_served carries a free sample
+
+- The hosted service has had device login since 2026-12-11 (RFC 8628 style): an agent with no key calls
+  `POST /api/v1/device/code`, the person approves a 6-digit code at linkdigest.dev/device, and
+  `POST /api/v1/device/token` hands the agent its key once. `llms-install.md`, both READMEs and the PyPI README say so.
+- Since 2026-12-15 a `not_served` answer (422: the platform declined that one post, e.g. Douyin's embed player)
+  carries `sample_url`, a post of the same platform already read (0 credits), plus `sample_note` / `sample_note_zh`.
+  In the week before, 8 accounts' agents had used one removed Douyin video as their first test link.
+  `js/README.md` names `body.sample_url` on `UnreadableLinkError`.
+- No server, tool, SDK or plugin code change; no new package version.
+
 ## 2026-12-09 — 1.0.14: SDK 0.2.6, the PyPI page's example runs as written
 
 - `python/README.md` (the PyPI page): the SDK and CLI examples used `https://v.douyin.com/xxxx/` and
