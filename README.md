@@ -272,7 +272,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 
 ## Agent skills (OpenClaw, Hermes, Claude Code, Cursor and others)
 
-50 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
+51 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
 
 | Skill | Job |
 | --- | --- |
@@ -294,6 +294,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | `douyin-open-cli-companion` | 抖音官方 CLI 搭档: with Douyin's official douyin-open-cli, add SRT subtitles with timestamps, a comparison page and other platforms |
 | `creator-benchmark-report` | 对标账号报告: 3+ videos or posts by one creator (Douyin, Xiaohongshu, TikTok, YouTube, Lemon8) → one report on what they make, how they open, why the standouts worked and a playbook, every quote checked |
 | `duibiao-zhanghao-fenxi` | 对标账号分析 · creator study in one request: a Douyin or Xiaohongshu creator's link → dozens of their videos gathered and read → one report (hooks, structures, cadence, top performers and why, quotes checked), the credit cost said before it starts (`POST /api/v1/creator-study`) |
+| `douyin-video-screening` | 对标筛选 · 一眼问 (decide): a batch of Douyin (or other) video links and a few typed questions (yes/no, a 1–5 score, a choice), answered per video from its opening 120 s with sound, each answer with a probability; then filter and sort (e.g. face on camera + subtitles, by hook score) to pick the few to read in full. 1 credit a link (`POST /api/v1/decide`) |
 | `tiktok-shop-competitor-analysis` | TikTok Shop competitor analysis: 3+ TikTok videos by one competitor → one creator report on what they post, how their videos open, their formats and a playbook, every quote checked (reads the videos, not shop sales) |
 | `douyin-live-comments` | 抖音直播评论分析: the user records a Douyin live room's comments in their own Chrome with the extension (0.7.0+), words and times only, no usernames; LinkDigest turns them into what viewers talked about and asked, each point quoting a comment. The agent cannot record; it reads the report the user copies from the console |
 | `xiaohongshu-douyin-last-30-days` | 近30天小红书 / 抖音讨论总结: what both apps posted about a topic in the last 30 days (window adjustable) — the newest posts read, ranked by likes / comments / saves, as an evidence pack for the agent's brief. Finds a handful of posts, not a census |

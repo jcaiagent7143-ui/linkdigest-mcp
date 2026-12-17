@@ -3,6 +3,17 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-17 — skill: douyin-video-screening (对标筛选 · 一眼问)
+
+- New skill `skills/douyin-video-screening`: `scripts/decide.py` sends a batch of links (up to 50) and up to 10 typed
+  questions (yes_no, score, choice) to `POST /api/v1/decide`, collects `GET /api/v1/decide/{decide_id}?wait=20`, prints
+  a Markdown table (answer + probability per question), and filters / sorts with `--keep face=yes,subs=yes --sort hook`.
+  `--preset screen` holds the five screening questions of linkdigest.dev/zh/decide (ad or selling, face on camera,
+  3-second hook 1–5, format, line-by-line subtitles). `--check` asks `GET /api/v1/usage` (0 credits). Standard library,
+  with certifi as a fallback CA bundle when the local one cannot verify (verification is never switched off).
+- Real run 2026-12-17: 2 public Douyin videos, `--preset screen`, 2/2 answered, 2 credits, 20 s.
+- Both READMEs list it (51 skills; they said 50). No server, tool, SDK or plugin code change; no new package version.
+
 ## 2026-12-15 — skill: remake-reference
 
 - New skill `skills/remake-reference`: one Douyin, Xiaohongshu, Bilibili, TikTok or YouTube link is read with the
