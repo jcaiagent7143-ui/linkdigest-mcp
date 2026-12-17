@@ -1,7 +1,7 @@
 ---
 name: video-to-article
 description: "视频转文章 / Video to article: turn one 抖音、小红书、B站、YouTube、TikTok or X video link into a written article (公众号文章、小红书图文、博客) built from what is actually said and shown in it. The skill first reads the video — a timestamped speech transcript, the text on screen, and key points checked against the source — then writes the article from that material only, quoting the speaker where it helps. Use when someone pastes a video link and wants it as an article, a post, a newsletter section or show notes. No login or cookies; works without an API key (a short free summary, two a day)."
-version: 1.0.3
+version: 1.0.4
 homepage: https://linkdigest.dev/zh/docs?ref=skill-video-to-article
 metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":false,"description":"Optional. LinkDigest API key (ld_live_…). Without it: a short free summary, two a day. With it: the full transcript, on-screen text and checked key points the article is written from."}]}}
 required_environment_variables:
@@ -35,6 +35,7 @@ An article written from a video is only as good as what the writer actually hear
 ## Cost
 
 No key: a short free summary only (two links a day per address), which is enough for a short post but not a full article. With a key: a typical short video is a few credits; new accounts get 5 free credits: https://linkdigest.dev/signin?ref=skill-video-to-article&next=/app/keys
+> 没有 Key 时脚本会先发起设备登录：把它打印的那段话（链接 + 6 位验证码）原样发给用户；用户确认后运行 `python3 scripts/linkdigest.py --login`，Key 自动保存，之后就是完整版（新账号送 5 积分）。
 
 ## Limits
 

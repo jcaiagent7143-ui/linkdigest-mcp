@@ -1,7 +1,7 @@
 ---
 name: duibiao-zhanghao-fenxi
 description: "对标账号分析 · 抖音小红书博主拆解。用户给一个抖音或小红书博主的链接（主页，或他的一条视频/笔记），想研究这个对标账号、竞品博主：一次读他的多条视频（默认 20 条），出一份对标报告——常拍主题、开头钩子、常用结构、发布节奏、高赞视频为什么爆、可以照做的打法，原话只引用逐字稿并逐字核对。开始前先报要花多少积分，超过余额先问用户。Creator benchmark study: one Douyin or Xiaohongshu creator link → dozens of their videos read → one report. 需要 LinkDigest API Key（注册送 5 积分，不用绑卡）。"
-version: 1.0.0
+version: 1.0.1
 homepage: https://linkdigest.dev/zh/duibiao-zhanghao?ref=skill-duibiao-zhanghao-fenxi
 metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-duibiao-zhanghao-fenxi&next=/app/keys 登录生成，注册送 5 积分，不用绑卡"}],"homepage":"https://linkdigest.dev/zh/duibiao-zhanghao?ref=skill-duibiao-zhanghao-fenxi"}}
 required_environment_variables:
