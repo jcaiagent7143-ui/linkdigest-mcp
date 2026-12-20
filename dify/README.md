@@ -40,11 +40,16 @@ One product category, brand or competitor in, one report out: what people search
 | `size` | optional | `quick` 12 posts (default), `standard` 24, `deep` 48 |
 | `language` | optional | `zh-CN` (default), `en` or `ja` |
 
-**`topic_pulse(topic, days, sources, size, language)`** - Topic Pulse (new in 0.1.8)
+**`douyin_benchmark(creator, videos, dry_run, benchmark_id)`** - Douyin creator benchmark (new in 0.2.0)
 
-One topic and a window of 1 to 90 days in, one cited brief out: the posts about it published inside that window on Xiaohongshu and Douyin (plus Hacker News stories for an English topic), the newest 6 / 12 / 24 read in full, every item ranked by code (engagement, freshness, how much of the topic it carries), and a brief whose points are followed by word-for-word quotes that were checked against the text that was read. A coverage table says what each source returned; a source that failed is said to have failed. It samples the newest posts and is not a full count. Reddit, X and YouTube are not searched.
+One Douyin creator in (profile link, one of their video links, or their Douyin name), one benchmark report out. Their videos are read in full (speech, on-screen text, key frames), and every opening comes with a link to the second. The report covers the opening formats they use, posting cadence and length, what to copy, and three next-video ideas with shot-by-shot scripts. Quotes are checked word for word. Measured 2026-12-20 on 8 videos already read: 40 s, an 11,000-character report. Videos already read cost 0; `dry_run: true` returns the price without spending anything. If new videos take longer than the call waits (about 150 s), it returns a `benchmark_id`: call again with it to fetch the report.
 
-A run that reads Xiaohongshu or Douyin usually takes 2 to 5 minutes, longer than one tool call: the first call answers with a `pulse_id`, the second call with only that `pulse_id` returns the brief (free). Cost is the sum of its parts and is said as `estimate` before it runs: about 22 credits for a quick run on the two apps; posts already read cost nothing; the Hacker News listing is free.
+| Parameter | | |
+|---|---|---|
+| `creator` | to start | Profile link, video link (share text works) or Douyin name |
+| `videos` | optional | Videos to read in full, 3-20 (default 8) |
+| `dry_run` | optional | `true` = price check only |
+| `benchmark_id` | to fetch | The id an earlier call returned |
 
 ## What comes back
 

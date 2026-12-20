@@ -1,0 +1,61 @@
+identity:
+  name: douyin_benchmark
+  author: jcaiagent7143-ui
+  label:
+    en_US: Douyin creator benchmark
+    zh_Hans: 抖音对标账号分析
+description:
+  human:
+    en_US: One Douyin creator in (profile link, one of their video links, or their name), one benchmark report out - their videos read in full (speech, on-screen text, key frames), every opening with a link to the second, which opening formats they use, posting cadence and length, what to copy, and three next-video ideas with shot-by-shot scripts. Quotes are checked word for word. Run a price check first with dry_run.
+    zh_Hans: 输入一个抖音博主（主页链接、他的任一视频链接或抖音名），拿回一份对标报告：逐条读完他的视频（口播、画面文字、关键帧），每个开头附精确到秒的链接，他用了哪些开头套路、发布节奏和时长、哪些值得照做，以及 3 个下一条视频的选题和分镜脚本。引用逐字核对。可先用 dry_run 只看价格。
+  llm: Use this when the user wants to study, benchmark or learn from a Douyin creator. Pass the creator as their profile link, one of their video links (share text is fine) or their Douyin name. Returns a Markdown report - videos read in full with per-second links to each opening, opening formats, cadence, what to copy, and three next-video ideas with shot scripts. Videos already read cost 0; set dry_run true to get the price without spending. If the report is not ready, the answer gives a benchmark_id - call again with it to fetch the report. For Xiaohongshu creators this tool does not apply.
+parameters:
+  - name: creator
+    type: string
+    required: false
+    label:
+      en_US: Douyin creator
+      zh_Hans: 抖音博主
+    human_description:
+      en_US: Their profile link, one of their video links (share text works), or their name as shown on Douyin.
+      zh_Hans: 博主主页链接、他的任一视频链接（可直接粘贴分享文字），或抖音上显示的名字。
+    llm_description: The Douyin creator - a profile link, one of their video links or share text, or their Douyin display name. Leave empty when fetching with benchmark_id.
+    form: llm
+  - name: videos
+    type: number
+    required: false
+    default: 8
+    label:
+      en_US: Videos to read
+      zh_Hans: 读取视频数
+    human_description:
+      en_US: How many of their videos to read in full (3-20, default 8).
+      zh_Hans: 完整读取几条视频（3–20，默认 8）。
+    llm_description: Number of the creator's videos to read in full, 3-20. Default 8.
+    form: form
+  - name: dry_run
+    type: boolean
+    required: false
+    default: false
+    label:
+      en_US: Price check only
+      zh_Hans: 只看价格
+    human_description:
+      en_US: Return the price without reading anything or spending credits.
+      zh_Hans: 只返回价格，不读取、不扣积分。
+    llm_description: true to get the credit price first without spending anything.
+    form: llm
+  - name: benchmark_id
+    type: string
+    required: false
+    label:
+      en_US: Benchmark ID
+      zh_Hans: 报告 ID
+    human_description:
+      en_US: Fetch a benchmark that was still running.
+      zh_Hans: 获取之前还没完成的报告。
+    llm_description: The benchmark_id from an earlier call whose report was still running. Leave empty to start a new one.
+    form: llm
+extra:
+  python:
+    source: tools/douyin_benchmark.py

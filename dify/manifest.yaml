@@ -1,4 +1,4 @@
-version: 0.1.9
+version: 0.2.0
 type: plugin
 author: jcaiagent7143-ui
 name: linkdigest
@@ -26,7 +26,7 @@ plugins:
   tools:
     - provider/linkdigest.yaml
 meta:
-  version: 0.1.9
+  version: 0.2.0
   arch:
     - amd64
     - arm64
