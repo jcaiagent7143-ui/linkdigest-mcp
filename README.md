@@ -17,6 +17,16 @@ examples here are MIT; the reading engine behind the API is not open source, and
 accounts get free credits, links already read by anyone cost 0).* Website: [linkdigest.dev](https://linkdigest.dev/?ref=github) ·
 [API docs](https://linkdigest.dev/docs?ref=github-mcp) · [pricing](https://linkdigest.dev/pricing?ref=github-mcp) · [setup for Claude, Cursor, WorkBuddy, Dify, n8n](https://linkdigest.dev/ai-agent?ref=github-mcp) · MCP registry: `dev.linkdigest/linkdigest`
 
+## In ChatGPT: no key, no setup file
+
+LinkDigest is listed in ChatGPT's plugin directory. [Open its plugin page](https://chatgpt.com/plugins/plugin_asdk_app_6b1897ff631481918f03990cd1b4648c) (or open Plugins in ChatGPT and search
+for LinkDigest), press Connect, sign in once, then paste a link in the chat:
+
+> Use LinkDigest to read this Douyin video and tell me what it says: https://v.douyin.com/VeXgdE_QwTE
+
+Steps and questions: [linkdigest.dev/ai-agent/chatgpt](https://linkdigest.dev/ai-agent/chatgpt?ref=github-mcp). LinkDigest is an
+independent product, not one of OpenAI's.
+
 ## Quick start: no key, runs as written
 
 These three links have been read before, so they cost nothing and come back in about a second as Markdown:

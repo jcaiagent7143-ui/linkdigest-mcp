@@ -8,6 +8,8 @@
 
 *本仓库由 LinkDigest（运营这个托管服务的公司）发布：SDK、命令行、技能和示例是 MIT 开源；API 背后的读取引擎不开源，读取按积分计费（新账号送积分，任何人读过的链接再读 0 积分）。* 官网 [linkdigest.dev/zh](https://linkdigest.dev/zh?ref=github) · [文档](https://linkdigest.dev/zh/docs?ref=github-mcp) · [价格](https://linkdigest.dev/pricing?ref=github-mcp) · [AI 助手接入步骤（WorkBuddy、Trae、Claude、Cursor、Dify、n8n）](https://linkdigest.dev/zh/ai-agent?ref=github-mcp)
 
+**在 ChatGPT 里用，不用 Key**：LinkDigest 在 ChatGPT 的插件目录里。[打开插件页](https://chatgpt.com/plugins/plugin_asdk_app_6b1897ff631481918f03990cd1b4648c)（或在 ChatGPT 点 Plugins 搜 LinkDigest），点 Connect 登录一次，之后在对话里直接贴链接。步骤见 [linkdigest.dev/zh/ai-agent/chatgpt](https://linkdigest.dev/zh/ai-agent/chatgpt?ref=github-mcp)。LinkDigest 是独立产品，不是 OpenAI 的产品。
+
 不用 Key 先试（下面三条都已读过，0 积分，约 1 秒返回 Markdown，原样复制即可运行）：
 
 ```bash
