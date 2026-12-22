@@ -127,6 +127,27 @@ claude mcp add --transport http linkdigest \
   --header "Authorization: Bearer ld_live_..."
 ```
 
+**DeepSeek Harness (dsh)** — try one link first, nothing to install. Send it this; the link is a sample already read,
+so it needs no key and costs nothing:
+
+```
+Open https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE and tell me what this Douyin video says.
+```
+
+For every Douyin, Xiaohongshu or Bilibili link after that, connect it once, either way:
+
+1. Plugins → switch on Connectors under Experimental plugins → the + in the Connectors group → Add MCP server. Name
+   `linkdigest`, Connection URL, URL `https://linkdigest.dev/mcp`, Authentication Bearer token, Token your key
+   (`ld_live_...`, no "Bearer" in front). Save, then Test connection.
+2. Or install this repo as a plugin: Plugins → Add plugin → Install a third-party plugin, with
+   `github:jcaiagent7143-ui/linkdigest-mcp` as the package name or address
+   (`dsh plugin --profile web add github:jcaiagent7143-ui/linkdigest-mcp` on the command line), and set
+   `LINKDIGEST_API_KEY` in the environment or in `$DSH_HOME/.credentials.yaml`.
+
+The labels come from DeepSeek Harness's own repository (v0.3.0-rc.4, checked 2026-12-22); it is a developer preview, so
+screens may change. Steps and a key: [LinkDigest in DeepSeek Harness](https://linkdigest.dev/ai-agent/deepseek).
+LinkDigest is an independent product with no partnership with DeepSeek.
+
 **Cursor, as a plugin** — this repo is a Cursor plugin (`.cursor-plugin/plugin.json` + `mcp.json` + `skills/`).
 Install it from [cursor.directory](https://cursor.directory), then set the key once in your shell:
 

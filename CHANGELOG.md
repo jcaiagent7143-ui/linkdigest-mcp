@@ -3,6 +3,12 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-22 — docs: DeepSeek Harness
+
+- Both READMEs show how to use LinkDigest in DeepSeek Harness: one sentence that needs nothing installed
+  (`https://linkdigest.dev/read/<link>`), the Connectors form, and this repo as a plugin (`cordis.patch.yml`).
+- No server, tool, SDK or plugin code change; no new package version.
+
 ## 2026-12-17 — skill: douyin-video-screening (对标筛选 · 一眼问)
 
 - New skill `skills/douyin-video-screening`: `scripts/decide.py` sends a batch of links (up to 50) and up to 10 typed
