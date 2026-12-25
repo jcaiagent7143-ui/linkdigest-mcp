@@ -6,7 +6,7 @@
 
 **一个托管的 MCP 服务器和 REST API：把小红书、抖音、B站、公众号、微博的链接读成 AI Agent 能用的文本**——逐字稿、视频画面里的字（带大致时间）、每张图的描述和图上文字（OCR）、正文、要点和互动数据。快手、今日头条、小宇宙 / Apple 播客、TikTok、YouTube、X、Instagram 也能读。读取在 [linkdigest.dev](https://linkdigest.dev/?ref=github-mcp) 的服务器上完成，**不需要你的平台账号或 Cookie**，本地不用装 ffmpeg、浏览器或语音识别。
 
-*本仓库由 LinkDigest（运营这个托管服务的公司）发布：SDK、命令行、技能和示例是 MIT 开源；API 背后的读取引擎不开源，读取按积分计费（新账号送积分，任何人读过的链接再读 0 积分）。* 官网 [linkdigest.dev/zh](https://linkdigest.dev/zh?ref=github) · [文档](https://linkdigest.dev/zh/docs?ref=github-mcp) · [价格](https://linkdigest.dev/pricing?ref=github-mcp) · [AI 助手接入步骤（WorkBuddy、Trae、Claude、Cursor、Dify、n8n）](https://linkdigest.dev/zh/ai-agent?ref=github-mcp)
+*本仓库由 LinkDigest 发布和维护：SDK、命令行、技能和示例是 MIT 开源；API 背后的读取引擎不开源，读取按积分计费（新账号送积分，任何人读过的链接再读 0 积分）。* 官网 [linkdigest.dev/zh](https://linkdigest.dev/zh?ref=github) · [文档](https://linkdigest.dev/zh/docs?ref=github-mcp) · [价格](https://linkdigest.dev/pricing?ref=github-mcp) · [AI 助手接入步骤（WorkBuddy、Trae、Claude、Cursor、Dify、n8n）](https://linkdigest.dev/zh/ai-agent?ref=github-mcp)
 
 **在 ChatGPT 里用，不用 Key**：LinkDigest 在 ChatGPT 的插件目录里。[打开插件页](https://chatgpt.com/plugins/plugin_asdk_app_6b1897ff631481918f03990cd1b4648c)（或在 ChatGPT 点 Plugins 搜 LinkDigest），点 Connect 登录一次，之后在对话里直接贴链接。步骤见 [linkdigest.dev/zh/ai-agent/chatgpt](https://linkdigest.dev/zh/ai-agent/chatgpt?ref=github-mcp)。LinkDigest 是独立产品，不是 OpenAI 的产品。
 
@@ -35,6 +35,8 @@ curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg
 ```
 
 Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建，注册送 5 积分（一次性），不用绑卡。AI 助手（Agent）没有 Key 时也可以自己拿，不用复制粘贴：`POST https://linkdigest.dev/api/v1/device/code`，把 6 位验证码给用户，用户在 [linkdigest.dev/device](https://linkdigest.dev/device) 登录并点「确认」，Agent 再轮询 `POST /api/v1/device/token` 拿到 Key（步骤和脚本见 [llms-install.md](llms-install.md)）。只支持 stdio 的客户端用 `uvx linkdigest-mcp`（见下文）。
+
+**安装时有疑问**：先看我们在 devs.you 的[安装答疑](https://devs.you/posts/2026122419443415910)（4 楼是 LinkDigest 开发者的回答）——`linkdigest-mcp` 由 AI 客户端启动，在终端里单独运行会一直等客户端连接，这是正常的；第一次用，按上面这段配置填一个地址就够。报错也可以贴在那里，我们会看。
 
 **B站视频 → Markdown 笔记**（带时间的大纲、要点、逐字稿；分P 批量）：单文件命令行小工具 [`examples/bilibili`](examples/bilibili/)。
 

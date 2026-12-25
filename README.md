@@ -12,7 +12,7 @@ and frame (OCR), the caption, top comments, metadata and key points with quotes 
 No Chinese phone number, account or cookies. It is a hosted MCP server for Claude Code, Cursor, Codex, Gemini CLI
 and VS Code, a REST API, a Python and a JavaScript SDK, and 48 agent skills.
 
-*This repository is published by LinkDigest, the company that runs the hosted service. The SDK, CLI, skills and
+*This repository is published and maintained by LinkDigest, which runs the hosted service. The SDK, CLI, skills and
 examples here are MIT; the reading engine behind the API is not open source, and reads are paid in credits (new
 accounts get free credits, links already read by anyone cost 0).* Website: [linkdigest.dev](https://linkdigest.dev/?ref=github) ·
 [API docs](https://linkdigest.dev/docs?ref=github-mcp) · [pricing](https://linkdigest.dev/pricing?ref=github-mcp) · [setup for Claude, Cursor, WorkBuddy, Dify, n8n](https://linkdigest.dev/ai-agent?ref=github-mcp) · MCP registry: `dev.linkdigest/linkdigest`
