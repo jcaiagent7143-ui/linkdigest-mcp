@@ -3,6 +3,20 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-25 — skill: quote-check (总结附原话，逐字核对)
+
+- New skill `skills/quote-check`: every point of a summary carries a quote in 「」, and `scripts/check_quotes.py`
+  looks each quote up in the source text, character by character. Found: heading, date and time. Not found: the
+  closest passage. Exit code 0 when every quote is found, 1 when one is not, 2 when there is nothing to check.
+- Punctuation, spaces, line breaks and time marks do not count; numbers are compared whole (3.5% is not 35%, 30 is
+  not 30%), a quote may not cut a word or a number in half, and a quote shortened with …… passes when its parts stand
+  in the source in that order. Reads `.md`, `.txt`, `.srt` and `.vtt`. In LinkDigest's own Markdown only the post's
+  words count, not the key points or the outline.
+- Python 3.8+, standard library only, no network and no key. Tests: `python3 -m unittest discover -s tests`.
+- Real run 2026-12-25: a summary of 90 videos, 41 quotes, 41 found, 0.1 s.
+- Asked for by a reader on devs.you: https://devs.you/posts/2136296955711246337
+- Both READMEs list it (52 skills). No server, tool, SDK or plugin code change; no new package version.
+
 ## 2026-12-22 — docs: DeepSeek Harness
 
 - Both READMEs show how to use LinkDigest in DeepSeek Harness: one sentence that needs nothing installed

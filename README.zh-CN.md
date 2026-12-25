@@ -248,7 +248,7 @@ gemini mcp add -s user --transport http \
 
 ## Agent 技能（OpenClaw、Hermes、Claude Code、Cursor 等）
 
-[`skills/`](skills) 里有 51 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
+[`skills/`](skills) 里有 52 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
 
 **视频总结 / 视频转文字 skill**
 
@@ -273,6 +273,7 @@ gemini mcp add -s user --transport http \
 | `tiktok-transcript` ★ | TikTok 视频逐字稿、画面字幕、要点（英文说明） |
 | `long-video-transcript` ★ | 长视频转文字：讲座、课程、直播回放，最长 2 小时，每 2 分钟 1 积分 |
 | `podcast-to-text` | 播客转文字：小宇宙、Apple Podcasts 单集 → 带时间的逐字稿、shownotes、要点 |
+| [`quote-check`](skills/quote-check) | 总结附原话，逐字核对：每个要点带一句「」里的原话，脚本去原文里逐字查找，对上的给标题、日期和时间，没对上的列出最接近的原文。在本机运行，不联网，不要 Key |
 
 **小红书 skill**
 
