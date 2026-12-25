@@ -44,7 +44,7 @@ Works with a full link, a `b23.tv` short link, or the whole share text copied fr
 
 - Deleted, hidden, under-review, members-only or region-locked videos: answered `422` with Bilibili's own reason. Not charged.
 - Bilibili occasionally refuses the read itself: answered `503` with a retry hint. Not charged; try again later.
-- Videos longer than the plan reads (30 minutes on most plans) answer `402` and offer a transcript-first read (`--depth transcript`) instead. Nothing is charged until you choose.
+- Videos over 10 minutes (30 on the monthly plan) switch to a transcript-first read by themselves: the whole speech and a few frames, up to 60 minutes with the free credits, 2 hours with bought credits or the monthly plan. Anything longer answers `402` and is not charged.
 - Live rooms, 番剧 behind a paywall, and comment sections are not read.
 
 ## Cost

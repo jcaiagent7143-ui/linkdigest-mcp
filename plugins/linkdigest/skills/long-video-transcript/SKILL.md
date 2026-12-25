@@ -5,7 +5,7 @@ description: Read a long video in full as a transcript. Use when the user shares
 
 # Long videos, read in full
 
-A normal read samples the picture densely and costs 1 credit per minute, with a length limit of 10 minutes on free and pack accounts and 30 minutes on the monthly plan. Transcript-first mode reads the whole speech and only a few frames, costs 1 credit per started 2 minutes, and accepts up to 60 minutes on free and pack accounts and 2 hours on the monthly plan.
+A normal read samples the picture densely and costs 1 credit per minute, with a length limit of 10 minutes on free and pack accounts and 30 minutes on the monthly plan. Transcript-first mode reads the whole speech and only a few frames, costs 1 credit per started 2 minutes, and accepts up to 60 minutes with the free credits and 2 hours with bought credits or the monthly plan.
 
 ## How to call
 

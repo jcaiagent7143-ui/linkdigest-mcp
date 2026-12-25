@@ -57,7 +57,7 @@ Sign-up gives 5 credits once, no card.
 
 1 credit per video plus 1 per started minute: 1 minute is 2, 3 minutes 4, 5 minutes 6, 10 minutes 11. A link someone already read is 0. Top-ups are one-time and never expire: 50 credits ¥9.9 (支付宝) / $1.50, 250 credits ¥36 / $5.
 
-A full read goes up to 10 minutes on a free or top-up account. For longer videos add `--depth transcript` (the whole speech, a few frames, 1 credit plus 1 per started 2 minutes, up to 60 minutes).
+A full read goes up to 10 minutes on a free or top-up account. Longer videos switch to a transcript-first read by themselves (the whole speech, a few frames, 1 credit plus 1 per started 2 minutes): up to 60 minutes with the free credits, 2 hours with bought credits or the monthly plan.
 
 ## When it cannot read
 

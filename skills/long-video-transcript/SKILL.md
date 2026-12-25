@@ -1,6 +1,6 @@
 ---
 name: long-video-transcript
-description: "长视频转文字（最长 2 小时）：讲座、课程、播客、直播回放的完整逐字稿（带时间）+ 每分钟一帧的画面文字 + 章节和要点。用户发来抖音、小红书、TikTok、YouTube 的长视频链接要全文逐字稿、课程笔记或总结时使用。走 transcript 省钱档：每 2 分钟 1 积分（1 小时约 ¥4.4），免费账户最长 60 分钟，Dev 月付最长 2 小时。不需要 Key 也能先免费看一条摘要；注册拿 Key 送 5 积分。不下载视频，不需要平台账号。"
+description: "长视频转文字（最长 2 小时）：讲座、课程、播客、直播回放的完整逐字稿（带时间）+ 每分钟一帧的画面文字 + 章节和要点。用户发来抖音、小红书、TikTok、YouTube 的长视频链接要全文逐字稿、课程笔记或总结时使用。走 transcript 省钱档：每 2 分钟 1 积分（1 小时约 ¥4.4），免费积分最长 60 分钟，买过加量包或 Dev 月付最长 2 小时。不需要 Key 也能先免费看一条摘要；注册拿 Key 送 5 积分。不下载视频，不需要平台账号。"
 version: 1.0.10
 homepage: https://linkdigest.dev/zh/docs?ref=skill-long-video-transcript
 metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":false,"description":"可选。LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-long-video-transcript&next=/app/keys 创建，注册送 5 积分；没有 Key 时每天可免费看 1 条摘要"}],"homepage":"https://linkdigest.dev/zh/docs?ref=skill-long-video-transcript"}}
@@ -159,10 +159,10 @@ printf '%s\n' "$body"
 
 ## 长视频
 
-- 单条视频长度上限：免费账户和只买了加量包的账户 10 分钟；Dev 月付 30 分钟。
-- 超过上限默认返回 402（`error_code: media_too_long`），不扣费。
-- 免费账户和加量包账户可以加 `--partial-ok`（HTTP 里是 `"partial_ok": true`）：只读开头，读多长取决于剩余积分，最多 10 分钟；结果里的 `partial` 写明读了多少秒。
-- 长视频省钱档 `--depth transcript`（HTTP 里是 `"depth": "transcript"`，2026-10-06 起）：全程逐字稿 + 少量截帧，基础 1 积分 + 每开始的 2 分钟 1 积分（44 分钟的视频 23 积分，完整档要 45）。长度上限也更高：免费和加量包账户 60 分钟，Dev 月付 2 小时。画面文字只读少量截帧，结果里的 `coverage` 会写明。YouTube 不支持这一档。
+- 单条视频长度：完整档最长 10 分钟（Dev 月付 30 分钟）。更长的视频不用改参数，会自动换成长视频档：全程逐字稿 + 少量截帧，免费积分最长 60 分钟，买过加量包或 Dev 月付最长 2 小时。YouTube 只有完整档。
+- 再长就返回 402（`error_code: media_too_long`），不扣费。
+- 免费账户和加量包账户可以加 `--partial-ok`（HTTP 里是 `"partial_ok": true`）：只读开头，读多长取决于剩余积分；结果里的 `partial` 写明读了多少秒。
+- 长视频省钱档 `--depth transcript`（HTTP 里是 `"depth": "transcript"`，2026-10-06 起）：全程逐字稿 + 少量截帧，基础 1 积分 + 每开始的 2 分钟 1 积分（44 分钟的视频 23 积分，完整档要 45）。长度上限也更高：免费积分 60 分钟，买过加量包或 Dev 月付 2 小时。画面文字只读少量截帧，结果里的 `coverage` 会写明。YouTube 不支持这一档。
 - 长视频处理要几分钟，一定会走 202 + 轮询，不要因为第一次返回 202 就重新提交。
 
 ## 限制

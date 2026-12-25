@@ -3,6 +3,18 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-25 — tests: every published script, with a key and without one
+
+- `tests/test_skill_scripts.py` runs before a skill goes out: every script uses only names it defines, every script a
+  `SKILL.md` names is there, each one answers `--help` and an empty call, and the shared client goes through every
+  answer the API can give, with a key and without one (free look, long reads, refusals, options, sign-in, saved key,
+  exit codes). A small server on 127.0.0.1 stands in for linkdigest.dev: no key, no network, about six seconds.
+  Suggested in issue #2.
+- Length limits in the skills and README.zh-CN.md follow the service: a video over 10 minutes (30 on Dev) is read
+  transcript-first by itself, up to 60 minutes with the free credits and 2 hours with bought credits or Dev. A batch
+  holds 50 links with bought credits or Dev.
+- All tests: `python3 -m unittest discover -s tests`. No server, tool, SDK or plugin code change; no new package version.
+
 ## 2026-12-25 — skill: quote-check (总结附原话，逐字核对)
 
 - New skill `skills/quote-check`: every point of a summary carries a quote in 「」, and `scripts/check_quotes.py`
