@@ -3,6 +3,13 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-25 — README.zh-CN.md starts with one way in
+
+- 「第一次用，照这三步」: try a link with nothing installed, get a key, paste one address. Then 「装之前常问的」: what happens
+  when a platform changes, how to check a read, what a failed read costs, what is kept.
+- Prices: ¥36 first, by Alipay or WeChat Pay; ¥9.9 by Alipay. Usual waits are the medians of the 30 days to 2026-12-25.
+- No server, tool, SDK or plugin code change; no new package version.
+
 ## 2026-12-25 — tests: every published script, with a key and without one
 
 - `tests/test_skill_scripts.py` runs before a skill goes out: every script uses only names it defines, every script a

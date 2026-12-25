@@ -8,19 +8,17 @@
 
 *本仓库由 LinkDigest 发布和维护：SDK、命令行、技能和示例是 MIT 开源；API 背后的读取引擎不开源，读取按积分计费（新账号送积分，任何人读过的链接再读 0 积分）。* 官网 [linkdigest.dev/zh](https://linkdigest.dev/zh?ref=github) · [文档](https://linkdigest.dev/zh/docs?ref=github-mcp) · [价格](https://linkdigest.dev/pricing?ref=github-mcp) · [AI 助手接入步骤（WorkBuddy、Trae、Claude、Cursor、Dify、n8n）](https://linkdigest.dev/zh/ai-agent?ref=github-mcp)
 
-**在 ChatGPT 里用，不用 Key**：LinkDigest 在 ChatGPT 的插件目录里。[打开插件页](https://chatgpt.com/plugins/plugin_asdk_app_6b1897ff631481918f03990cd1b4648c)（或在 ChatGPT 点 Plugins 搜 LinkDigest），点 Connect 登录一次，之后在对话里直接贴链接。步骤见 [linkdigest.dev/zh/ai-agent/chatgpt](https://linkdigest.dev/zh/ai-agent/chatgpt?ref=github-mcp)。LinkDigest 是独立产品，不是 OpenAI 的产品。
+## 第一次用，照这三步
 
-不用 Key 先试（下面三条都已读过，0 积分，约 1 秒返回 Markdown，原样复制即可运行）：
+**1. 先试一条，什么都不装。** 打开 [linkdigest.dev/zh](https://linkdigest.dev/zh?ref=github-mcp)，贴一条抖音、小红书或 B站的链接，6 分钟以内的视频整条给全文，不用注册。想在终端里试，原样复制这一行（这条已经读过，不要 Key，约 1 秒返回）：
 
 ```bash
-curl -sL "https://linkdigest.dev/read/https://www.xiaohongshu.com/discovery/item/6a6bf662000000002402de7e?xsec_token=CBCe01s1uyd2C8uMx6ycYcnEwPV5_31OX1u_I19FCSd54=&xsec_source=app_share"          # 小红书图文：每张图的文字和要点
-curl -sL "https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE"                 # 抖音视频转文字
-curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg6"      # B站视频转文字
+curl -sL "https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE"
 ```
 
-不带 Key 时，每个访问者可以读一条没人读过的新链接（预览）。请用 App 里复制的真实分享链接，不要自己编链接：编出来的编号会被拒绝，并返回一条可以试的 `sample_url`。
+**2. 拿一个 Key。** 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建，注册送 5 积分，不用绑卡。
 
-30 秒接入（Claude Code、Cursor、Cherry Studio、Trae 等支持远程 MCP 的客户端）：
+**3. 把这一段粘进客户端的 MCP 设置，换成你的 Key。** Cursor、Cherry Studio、Trae 等支持远程 MCP 的客户端都这样填，本地不用装任何东西：
 
 ```json
 {
@@ -34,9 +32,28 @@ curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg
 }
 ```
 
-Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建，注册送 5 积分（一次性），不用绑卡。AI 助手（Agent）没有 Key 时也可以自己拿，不用复制粘贴：`POST https://linkdigest.dev/api/v1/device/code`，把 6 位验证码给用户，用户在 [linkdigest.dev/device](https://linkdigest.dev/device) 登录并点「确认」，Agent 再轮询 `POST /api/v1/device/token` 拿到 Key（步骤和脚本见 [llms-install.md](llms-install.md)）。只支持 stdio 的客户端用 `uvx linkdigest-mcp`（见下文）。
+用 Claude Code 的话，在终端运行这一行就行：
 
-**安装时有疑问**：先看我们在 devs.you 的[安装答疑](https://devs.you/posts/2026122419443415910)（4 楼是 LinkDigest 开发者的回答）——`linkdigest-mcp` 由 AI 客户端启动，在终端里单独运行会一直等客户端连接，这是正常的；第一次用，按上面这段配置填一个地址就够。报错也可以贴在那里，我们会看。
+```bash
+claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header "Authorization: Bearer <LINKDIGEST_API_KEY>"
+```
+
+接好以后，把链接发给它，加一句「读一下这条，列出要点，每条带原话」。
+
+**用 ChatGPT 的话不用 Key**：LinkDigest 在 ChatGPT 的插件目录里。[打开插件页](https://chatgpt.com/plugins/plugin_asdk_app_6b1897ff631481918f03990cd1b4648c)（或在 ChatGPT 点 Plugins 搜 LinkDigest），点 Connect 登录一次，之后在对话里直接贴链接。[步骤](https://linkdigest.dev/zh/ai-agent/chatgpt?ref=github-mcp)。LinkDigest 是独立产品，不是 OpenAI 的产品。
+
+卡住了，把客户端名字、配置（去掉 Key）和报错一起贴到 devs.you 的[接入答疑](https://devs.you/posts/2136327371268755458)，开发者会看。另外几种客户端的填法在下面的 [MCP 配置](#mcp-配置)。
+
+## 装之前常问的
+
+- **平台改版了怎么办？** 读取程序在我们的服务器上，每 5 分钟自动检查一次。平台有变化由我们来改，你这边不用更新、不用重装。
+- **读得准不准？** 要点都附原话，视频还带时间，点回去就能核对。完整的文字也一起给你。
+- **读不出来收费吗？** 不收。会写明原因：链接不完整、内容已删除，还是平台不让外部读取。
+- **要不要平台账号？** 不要平台账号，也不要 Cookie，只读公开能看的内容。
+- **链接和内容怎么处理？** 视频、图片、声音读完就删，文字结果保留约 30 天。[数据来源](https://linkdigest.dev/zh/shuju-laiyuan?ref=github-mcp) · [隐私](https://linkdigest.dev/zh/privacy?ref=github-mcp)
+- **和自己拼一套有什么不同？** 自己做要管浏览器、语音识别、画面识别和每个平台的改版；这里是一个地址，返回的结构各平台都一样。只读几条公开网页，自己写脚本更省事。
+
+## 能读什么
 
 **B站视频 → Markdown 笔记**（带时间的大纲、要点、逐字稿；分P 批量）：单文件命令行小工具 [`examples/bilibili`](examples/bilibili/)。
 
@@ -50,9 +67,15 @@ Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-z
 | **红果短剧** | `hongguoduanju.com/detail?series_id=…` 剧详情页 | 简介、标签、集数、评分和评分人数、点赞、收藏、热度、榜单名次、观众剧评（可做洞察和多部对比）；剧集播放页不由服务器读取，用浏览器插件在你自己的浏览器里读，不扣费。[红果短剧现在什么题材火](https://linkdigest.dev/zh/hongguo-duanju-ticai?ref=github-mcp) |
 | **今日头条** | `toutiao.com/article/<编号>/`、`/video/<编号>/`，以及 App 分享的 `/group/`、`/item/` 链接 | 文章：标题、作者、发布日期、正文全文、每张配图的描述和文字；视频：带时间的口播逐字稿和画面文字。分享链接只用来取编号，实际请求文章地址（头条的 robots.txt 不允许访问分享地址）。[今日头条文案提取](https://linkdigest.dev/zh/toutiao-wenan-tiqu?ref=github-mcp) |
 
+不带 Key 时，每个访问者可以读一条没人读过的新链接（预览）。请用 App 里复制的真实分享链接，不要自己编：编出来的编号会被拒绝，并返回一条可以试的 `sample_url`。AI 助手没有 Key 时也可以自己申请：`POST https://linkdigest.dev/api/v1/device/code`，把 6 位验证码给用户，用户在 [linkdigest.dev/device](https://linkdigest.dev/device) 登录并点「确认」，再轮询 `POST /api/v1/device/token` 拿到 Key（步骤和脚本见 [llms-install.md](llms-install.md)）。
+
 五个 MCP 工具：`digest_url`（读一条链接）、`compare_links`（一批链接出一页对比）、`search_links`（按关键词找小红书 / 抖音 / YouTube / X 的帖子和网页）、`check_balance`、`list_batches`。不下载视频，不提供视频文件；私密、已删除、需要登录才能看的内容读不了，读不出不扣积分。数据怎么来的见 [数据来源与合规](https://linkdigest.dev/zh/shuju-laiyuan?ref=github-mcp)。
 
-这个仓库里有什么：
+## 这个仓库里有什么
+
+开源的部分：Python SDK、`linkdigest` 命令行和 `linkdigest-mcp` 本地（stdio）MCP 服务器（[`python/`](python/)，MIT；SDK 里带 LangChain 工具和 LlamaIndex 读取器），
+Dify 插件源码（[`dify/`](dify/)），Agent 技能（[`skills/`](skills/)），示例，以及官方 MCP 注册表条目（[`server.json`](server.json)）。
+`https://linkdigest.dev/mcp` 和 API 背后的托管服务由 LinkDigest 运营，读取引擎不开源。
 
 | | |
 |---|---|
@@ -62,12 +85,6 @@ Key 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-z
 | `skills/`、`mcp.json`、`.cursor-plugin/` | Claude Code / Cursor 插件和技能说明 |
 | `cordis.patch.yml`、`package.json` | DeepSeek Harness（dsh）插件 |
 | [`dify/`](dify/) | Dify 插件源码 |
-
-## 这个仓库里有什么
-
-开源的部分：Python SDK、`linkdigest` 命令行和 `linkdigest-mcp` 本地（stdio）MCP 服务器（[`python/`](python/)，MIT；SDK 里带 LangChain 工具和 LlamaIndex 读取器），
-Dify 插件源码（[`dify/`](dify/)），Agent 技能（[`skills/`](skills/)），示例，以及官方 MCP 注册表条目（[`server.json`](server.json)）。
-`https://linkdigest.dev/mcp` 和 API 背后的托管服务由 LinkDigest 运营，读取引擎不开源。
 
 ## 实测，不是宣传
 
@@ -564,8 +581,8 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 
 充值：
 
-- **入门包 ¥9.9 = 50 积分**，支持**支付宝**（或刷卡 $1.50），一次性，不订阅，永不过期
-- **加量包 ¥36 = 250 积分**，支持**支付宝**（按人民币结算，标价 $5），一次性，不订阅，永不过期。折合约 ¥0.144 / 积分
+- **¥36 = 250 积分**，**支付宝或微信支付**（也可以刷卡，$5），一次付清，不订阅，不过期。折合约 ¥0.144 / 积分
+- **¥9.9 = 50 积分**，**支付宝**（也可以刷卡，$1.50），一次付清，不订阅，不过期
 - **Dev 月付 $9 = 每月 500 积分**，仅支持银行卡
 
 时长上限：声音和画面一起读的完整档，单条最长 10 分钟（Dev 30 分钟）；更长的视频自动换成长视频档（全程逐字稿加少量截帧），免费积分最长 60 分钟，买过积分包或 Dev 最长 2 小时。再长的会被拒绝且不扣积分，带 `partial_ok: true` 就先读开头。积分用完时，接口返回 402，里面有不用登录就能打开的付款链接。
@@ -597,12 +614,17 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 
 ## 速度
 
-实测，不是估算：
+用户真实读取的中位数，最近 30 天，截至 2026-12-25：
 
-- 读过的链接（任何人读过都算）：约 **1 秒**，免费
-- 小红书图文笔记：**1–2 分钟**（每张图都要描述和 OCR）
-- 带字幕的 YouTube 视频：约 **2.5 分钟**
-- 4 分钟的 B站 视频：**69 秒**（2026-11-04 实测）
+| 平台 | 一般要等 |
+|---|---|
+| 小红书 | 20 秒 |
+| YouTube | 22 秒 |
+| 公众号 | 25 秒 |
+| B站 | 37 秒 |
+| 抖音 | 44 秒 |
+
+视频越长，等得越久。任何人读过的链接约 1 秒返回，免费。
 
 ## 隐私
 

@@ -279,7 +279,7 @@ the mcp-remote form below works in any client that can start a command.
 ```
 
 or through the Python server, published on PyPI as [`linkdigest-mcp`](https://pypi.org/project/linkdigest-mcp/)
-(built and uploaded by this repo's release workflow, with attestations; needs uv):
+(each release there carries a build attestation; needs uv):
 
 ```json
 {
