@@ -16,9 +16,20 @@
 curl -sL "https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE"
 ```
 
-**2. 拿一个 Key。** 在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建，注册送 5 积分，不用绑卡。
+**2. 让 Claude Code 或 Codex 读抖音视频：接一次，不用 Key。** 在终端粘贴对应的命令，浏览器会打开登录页，点一次「同意」就接好。没有账号会自动建一个，注册送 5 积分，不用绑卡。
 
-**3. 把这一段粘进客户端的 MCP 设置，换成你的 Key。** Cursor、Cherry Studio、Trae 等支持远程 MCP 的客户端都这样填，本地不用装任何东西：
+```bash
+# Claude Code
+claude mcp add --scope user --transport http linkdigest https://linkdigest.dev/mcp/oauth
+claude mcp login linkdigest
+
+# Codex
+codex mcp add linkdigest --url https://linkdigest.dev/mcp/oauth
+```
+
+Claude Code 提示没有 `mcp login` 这个命令时，打开 `claude`，输入 `/mcp`，选 linkdigest，再选 Authenticate。
+
+**3. 别的客户端，把这一段粘进它的 MCP 设置。** 先在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建一个 Key，替换进去。Cursor、Cherry Studio、Trae 等支持远程 MCP 的客户端都这样填，本地不用装任何东西：
 
 ```json
 {
@@ -30,12 +41,6 @@ curl -sL "https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE"
     }
   }
 }
-```
-
-用 Claude Code 的话，在终端运行这一行就行：
-
-```bash
-claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header "Authorization: Bearer <LINKDIGEST_API_KEY>"
 ```
 
 接好以后，把链接发给它，加一句「读一下这条，列出要点，每条带原话」。

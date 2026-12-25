@@ -45,11 +45,19 @@ curl -sL "https://linkdigest.dev/read/https://www.bilibili.com/video/BV1pGWT6DEg
 Without a key, one new (not yet read) link per visitor is read as a short preview. Use a real share link
 from the app; a made-up post ID is refused with a `sample_url` to try instead.
 
-**Then add the MCP server** (key from [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp&next=/app/keys); every client is under [Install](#install)):
+**Then connect Claude Code or Codex. No key:** paste the lines in a terminal, the browser opens a sign-in page, approve once.
 
 ```bash
-claude mcp add --transport http linkdigest https://linkdigest.dev/mcp --header "Authorization: Bearer ld_live_..."
+# Claude Code
+claude mcp add --scope user --transport http linkdigest https://linkdigest.dev/mcp/oauth
+claude mcp login linkdigest
+
+# Codex
+codex mcp add linkdigest --url https://linkdigest.dev/mcp/oauth
 ```
+
+If your Claude Code has no `mcp login`, start `claude`, type `/mcp`, pick linkdigest and choose Authenticate. Every other
+client, and scripts and servers without a browser, use a key from [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp&next=/app/keys): see [Install](#install).
 
 **Or call the API** from Python (`pip install linkdigest-mcp`) or JavaScript (`js/`):
 
