@@ -1,0 +1,66 @@
+{
+ "judge on 600 new pictures": 0.9983333349227905,
+ "settings": {
+  "guidance 0, 30 rounds": {
+   "right": 0.04545454680919647,
+   "pictures": 440
+  },
+  "guidance 1, 30 rounds": {
+   "right": 0.9977272748947144,
+   "pictures": 440
+  },
+  "guidance 2, 30 rounds": {
+   "right": 1.0,
+   "pictures": 440
+  },
+  "guidance 3, 30 rounds": {
+   "right": 0.9113636612892151,
+   "pictures": 440
+  },
+  "guidance 5, 30 rounds": {
+   "right": 0.6795454621315002,
+   "pictures": 440
+  },
+  "guidance 7.5, 30 rounds": {
+   "right": 0.5136363506317139,
+   "pictures": 440
+  },
+  "guidance 15, 30 rounds": {
+   "right": 0.31590908765792847,
+   "pictures": 440
+  },
+  "guidance 2, 1 rounds": {
+   "right": 0.8568181991577148,
+   "pictures": 440
+  },
+  "guidance 2, 2 rounds": {
+   "right": 0.9545454382896423,
+   "pictures": 440
+  },
+  "guidance 2, 3 rounds": {
+   "right": 0.9886363744735718,
+   "pictures": 440
+  },
+  "guidance 2, 5 rounds": {
+   "right": 0.9977272748947144,
+   "pictures": 440
+  },
+  "guidance 2, 10 rounds": {
+   "right": 1.0,
+   "pictures": 440
+  },
+  "guidance 2, 20 rounds": {
+   "right": 1.0,
+   "pictures": 440
+  },
+  "guidance 2, 50 rounds": {
+   "right": 0.9886363744735718,
+   "pictures": 440
+  },
+  "never shown together, guidance 2, 30 rounds": {
+   "right": 1.0,
+   "pictures": 200
+  }
+ },
+ "seconds": 427.5881197452545
+}

@@ -1,0 +1,52 @@
+00:00  drawing 12,000 pictures on mps ...
+04:37  part 1: the squeezer (1,102,183 numbers to learn)
+04:44  round     1   difference after squeezing and opening 0.2202
+04:47  round   250   difference after squeezing and opening 0.0253
+07:06  round   500   difference after squeezing and opening 0.0184
+09:21  round   750   difference after squeezing and opening 0.0168
+11:55  round  1000   difference after squeezing and opening 0.0120
+14:12  round  1250   difference after squeezing and opening 0.0125
+16:23  round  1500   difference after squeezing and opening 0.0090
+18:13  round  1750   difference after squeezing and opening 0.0056
+20:13  round  2000   difference after squeezing and opening 0.0054
+22:11  round  2250   difference after squeezing and opening 0.0049
+24:01  round  2500   difference after squeezing and opening 0.0049
+26:06  part 2: the guesser (6,142,244 numbers to learn)
+26:07  round     1   error of the guess 1.1239
+27:09  round   250   error of the guess 0.3238
+28:10  round   500   error of the guess 0.1091
+29:12  round   750   error of the guess 0.0853
+30:06  round  1000   error of the guess 0.0739
+30:59  round  1250   error of the guess 0.0678
+31:49  round  1500   error of the guess 0.0635
+32:38  round  1750   error of the guess 0.0609
+33:38  round  2000   error of the guess 0.0585
+34:33  round  2250   error of the guess 0.0554
+35:33  round  2500   error of the guess 0.0543
+36:43  round  2750   error of the guess 0.0526
+37:46  round  3000   error of the guess 0.0503
+38:49  round  3250   error of the guess 0.0492
+40:03  round  3500   error of the guess 0.0482
+41:27  round  3750   error of the guess 0.0465
+42:51  round  4000   error of the guess 0.0461
+44:06  round  4250   error of the guess 0.0455
+45:23  round  4500   error of the guess 0.0433
+46:28  round  4750   error of the guess 0.0427
+47:32  round  5000   error of the guess 0.0418
+48:53  round  5250   error of the guess 0.0407
+50:08  round  5500   error of the guess 0.0395
+51:29  round  5750   error of the guess 0.0390
+52:51  round  6000   error of the guess 0.0383
+54:21  round  6250   error of the guess 0.0372
+55:51  round  6500   error of the guess 0.0358
+57:07  round  6750   error of the guess 0.0354
+58:23  round  7000   error of the guess 0.0341
+59:37  round  7250   error of the guess 0.0338
+60:54  round  7500   error of the guess 0.0337
+62:12  round  7750   error of the guess 0.0326
+63:37  round  8000   error of the guess 0.0320
+64:59  round  8250   error of the guess 0.0316
+66:31  round  8500   error of the guess 0.0314
+67:52  round  8750   error of the guess 0.0309
+69:17  round  9000   error of the guess 0.0313
+69:18  saved tiny_sd.pt. Now: python paint.py "blue cube"
