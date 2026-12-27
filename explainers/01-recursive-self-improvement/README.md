@@ -1,8 +1,36 @@
 # 01 Recursive self-improvement
 
-Three small programs, Python standard library only.
+A system that improves its own way of improving. It needs an **answer** (what should get better), a **test** (did the change help?) and an **improver** that may also change itself. And a locked **drawer** of cases that the loop never sees, so that you know whether it is true.
 
-## `improver.py`: one line of difference
+## `lesson/`: the program from the video
+
+A shop gets customer messages, and each one belongs in one of four boxes. Plain Python, no packages:
+
+```bash
+cd lesson
+python desk.py        # the race from the video
+python desk.py all    # 101 races each, a few minutes
+```
+
+- `loop.py` is the whole loop. Copy this one.
+- `desk.py` puts three parts into it: rules with points (answer), messages in the right box (test), a small program with four habits (improver).
+- `with_an_ai.py` is a template for your own work: the answer is a prompt, the improver is a language model, its habit is its own instruction. Fill in `ask` and your cases.
+- `messages.py` holds 400 short messages written for this lesson.
+
+The middle result of 101 runs. "Practice" are the messages it learned from, "exam" are 100 it never saw:
+
+| Practice messages | Tries | Improver stays the same: practice / exam | Improver improves itself: practice / exam |
+| --- | --- | --- | --- |
+| 300 | 200 | 63% / 52% | 86% / 72% |
+| 300 | 1,000 | 89% / 71% | 99% / 79% |
+| 40 | 200 | 80% / 37% | 98% / 44% |
+| 40 | 1,000 | 95% / 41% | 100% / 46% |
+
+After 200 tries with 300 messages, the second one was ahead in 93 of 101 runs. With 40 messages both learn them by heart: look at the exam, not at the practice.
+
+## More programs
+
+### `improver.py`: one line of difference
 
 You are in fog, 850 metres from the lowest point of a valley, and you can only feel whether a step went down. Every round has 30 tries and keeps the best 5.
 
@@ -31,7 +59,7 @@ You are in fog, 850 metres from the lowest point of a valley, and you can only f
 
 **When the judge is noisy** (off by about 1 m), the recursive search gets stuck at about 20 cm. With the average of 100 judgements it gets to about 2 cm: `run(True, judge=noisy(rng, .1))`.
 
-## `train.py`: the same trick on a neural network
+### `train.py`: the same trick on a neural network
 
 Eight small networks learn to tell two spirals apart. With a learning rate of 0.001, which is far too small, they get 56% right after 1,500 steps. When every 25 steps the two worst copy the two best, weights and learning rate, and then double or halve the rate, they get 100%. Over 24 random starts at that rate: 0 of 24 solved against 24 of 24. This is Population Based Training in its smallest form ([paper](https://arxiv.org/abs/1711.09846), [Ray Tune class](https://docs.ray.io/en/latest/tune/api/doc/ray.tune.schedulers.PopulationBasedTraining.html)).
 
@@ -40,7 +68,7 @@ import train
 train.train(True, seed=1, rates=[.001] * 8)
 ```
 
-## `loop.py`: the loop for your own agent
+### `loop.py`: a larger loop for an agent, with an archive
 
 Plug in `propose`, `works`, the test `stages` and an `outside` judge. Parents are chosen as in the Darwin Gödel Machine: good score, few children, everybody keeps a chance. The demo starts with an empty agent and lets it find its own steps for cleaning up messy prices: from 31% to 98% on tasks it never saw (median of 21 runs, 79% to 100%).
 
