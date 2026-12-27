@@ -1,0 +1,10 @@
+CPU | seed 0 | training from scratch | torch 2.15.0
+step   0   training right 546/7680
+step 100   training right 7680/7680
+step 200   training right 7680/7680
+step 300   training right 7680/7680
+step 400   training right 7680/7680
+step 500   training right 7680/7680
+step 600   training right 7680/7680
+reader.pt 21823 bytes
+The lamp is above the speaker. It flickers. {'words': ['the', 'lamp', 'is', 'above', 'the', 'speaker', 'it', 'flickers'], 'ask': 7, 'block': -1, 'sharp': 1.0, 'before': 'lamp', 'answer': 'lamp', 'scores': [-0.23873460292816162, 1.3491507768630981, -0.7136894464492798, -0.9079017043113708, -0.35442569851875305, -0.7921851873397827, -0.16929131746292114, -0.8588184118270874], 'shares': [0.0989808663725853, 0.4843520224094391, 0.061557501554489136, 0.05069156736135483, 0.08816724270582199, 0.056910280138254166, 0.1060987040400505, 0.05324174836277962]}
