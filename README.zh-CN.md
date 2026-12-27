@@ -270,7 +270,7 @@ gemini mcp add -s user --transport http \
 
 ## Agent 技能（OpenClaw、Hermes、Claude Code、Cursor 等）
 
-[`skills/`](skills) 里有 52 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
+[`skills/`](skills) 里有 53 个现成的 Agent Skill，每个只做一件事：一份 `SKILL.md` 加一个只用 Python 标准库的脚本。读单条链接的技能（下表标 ★）没有 `LINKDIGEST_API_KEY` 也能先看摘要，每个地址每天 2 条；有 Key（注册送 5 积分，不用绑卡）给完整逐字稿和逐图文字。
 
 **视频总结 / 视频转文字 skill**
 
@@ -283,6 +283,7 @@ gemini mcp add -s user --transport http \
 | `bilibili-video-summary` | B站视频总结：一段话总结 + 几条要点，每条附它依据的原话 |
 | `bilibili-course-notes` ★ | B站网课笔记 skill：一节课或整套分P 课程 → Markdown 笔记（带时间的大纲、附原话的要点、`[mm:ss]` 逐字稿，每 P 一个文件） |
 | `video-to-mindmap` | 视频转思维导图 skill：长视频的带时间大纲 → markmap 能画的 Markdown（分支标起止时间） |
+| `creator-knowledge-base` | 博主视频转知识库 skill：贴一位抖音、B站或小红书博主的主页链接，几百条视频批量转成文字，每条一个 Markdown 文件（带时间和原视频链接），直接放进 NotebookLM、Dify、Obsidian。不用下载视频，不用跑 Whisper |
 | `douyin-batch-to-text` | 抖音批量视频转文字 skill：一批抖音链接（一个博主的一整套视频）整批读完，每条一个 Markdown 文件 + 索引表；默认只要口播文案 |
 | `xiaohongshu-batch-export` | 小红书笔记批量导出 skill：一批笔记导出成 Markdown——正文、每张图上的字（OCR）、视频逐字稿、热评——附索引表 |
 | `douyin-video-to-text` ★ | 抖音文案提取 skill：口播逐字稿、画面字幕、章节、要点、点赞评论数 |

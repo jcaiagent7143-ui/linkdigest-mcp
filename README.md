@@ -321,6 +321,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | `bilibili-video-summary` | B站视频总结: a summary and key points of a Bilibili video, each point with the quote it rests on |
 | `bilibili-course-notes` ★ | B站网课笔记: a lecture or a whole 分P course as Markdown notes — timed outline, key points with quotes, `[mm:ss]` transcript, one file per part |
 | `video-to-mindmap` | 视频转思维导图: a long video's timed outline as markmap Markdown (branches with start–end times) |
+| `creator-knowledge-base` | 博主视频转 AI 知识库: one creator's Douyin, Bilibili or Xiaohongshu videos as a folder of Markdown files with times and source links, ready for NotebookLM, Dify, Obsidian or your own RAG; no video downloads, no Whisper |
 | `douyin-batch-to-text` | 抖音批量视频转文字: a batch of Douyin links (one creator's series) read at once, one Markdown file per video plus an index table; speech-only read by default |
 | `xiaohongshu-batch-export` | 小红书笔记批量导出: a batch of Xiaohongshu notes as Markdown files — body, the words in every image (OCR), video transcript, hot comments — plus an index table |
 | `douyin-video-to-text` ★ | 抖音视频转文字: a Douyin video's spoken words, on-screen text, chapters |
