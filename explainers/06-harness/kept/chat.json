@@ -1,0 +1,14 @@
+[
+ {
+  "kind": "you",
+  "head": "Do the bills",
+  "more": "The files bill-*.txt are bills of one month. Make bills.csv from them.\nFirst line: number,date,shop,amount\nThen one line for every bill, sorted by date. Dates like 2026-12-05. The amount is what was paid in the end.\nA bill that is there twice counts once. Money that came back is negative.\nLast line: TOTAL,,,<the sum of all amounts>\n",
+  "table": null
+ },
+ {
+  "kind": "ai",
+  "head": "AI",
+  "more": "I can\u2019t access or create files in this workspace right now. Please provide the `bill-*.txt` contents or enable file access, and I can compile the CSV.",
+  "table": null
+ }
+]
