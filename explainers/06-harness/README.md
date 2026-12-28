@@ -1,7 +1,7 @@
 # A small harness, from zero
 
 The program around an AI model, in one file you can read in five minutes: hands (tools), a loop and a check.
-It belongs to lesson 6 of [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages.
+The film: [Harness Engineering Explained From Zero](https://youtu.be/WIaTmxK7oeg) (7 minutes), lesson 6 of [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages.
 
 ## Run it
 

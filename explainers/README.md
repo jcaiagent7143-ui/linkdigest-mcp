@@ -9,5 +9,6 @@ Every episode of [Jack Explains AI](https://www.youtube.com/@programmingwithjack
 | [03 Stable Diffusion](03-stable-diffusion/) | [watch](https://youtu.be/1j5n3g9hfMk) | a complete text-to-picture model of 7 million numbers, already trained, that paints on any laptop; a page with its dials; and the training program |
 | [04 Attention](04-attention/) | [watch](https://youtu.be/aj2YKTIETEI) | which word does "it" mean? a trained model with one attention head; a page that shows what every word listens to; the test that takes words away; a small repair list as a real job |
 | [05 Next word](05-next-word/) | [watch](https://youtu.be/LjN43XCnHi8) | how an AI picks the next word: two tiny writers trained on stories we wrote, so the true share of every ending is known; a page with the temperature and top-p dials; a café sign as a real job |
+| [06 Harness engineering](06-harness/) | [watch](https://youtu.be/WIaTmxK7oeg) | the same small AI with and without a program around it: hands, a loop and a check in under 70 lines; 25 invented bills, every run we counted; a page that shows each step; chapters for a video as a real job |
 
 The videos and posts behind an episode are read with [LinkDigest](https://linkdigest.dev), which turns a link into text.
