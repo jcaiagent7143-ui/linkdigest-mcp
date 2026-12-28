@@ -1,7 +1,7 @@
 # Agent skills, from zero
 
 A skill is a folder with a text file in it, and that file tells an AI how to do one job your way. This is the whole mechanism in one file you can read in five minutes: a menu, a choice, and the card opened only when it is needed.
-Lesson 7 of [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages.
+[Watch lesson 7](https://youtu.be/6vcBrx9Fd8c) of [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages.
 
 ## Run it
 

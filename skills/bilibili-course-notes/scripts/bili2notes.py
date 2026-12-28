@@ -312,7 +312,7 @@ def run(argv: Optional[List[str]] = None, *, send: Transport = http, stdin=None,
     ap.add_argument("--depth", choices=DEPTHS, default="transcript", help="script=只要口播；transcript=口播+少量截帧（默认）；full=逐帧读画面文字")
     ap.add_argument("--parts", help="分P视频：再读这些分 P，例如 1-10、3,5,8、all（需要 Key，会先报出要花多少积分）")
     ap.add_argument("--out-dir", default="notes", help="--parts 时每 P 一个文件，放在这个目录（默认 notes/）")
-    ap.add_argument("--batch-size", type=int, default=10, help="一批几条（免费账户 10，Dev 50，Studio 200）")
+    ap.add_argument("--batch-size", type=int, default=10, help="一批几条（免费账户 10，买过积分包或 Dev 100，Studio 200）")
     ap.add_argument("--on-screen", action="store_true", help="笔记里加上画面上的字")
     ap.add_argument("--yes", action="store_true", help="--parts 时不再确认，直接开始")
     ap.add_argument("--from-json", help="不联网：把一份已保存的读取结果（API 返回的 JSON）渲染成笔记")

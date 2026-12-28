@@ -9,7 +9,7 @@ LinkDigest 的 REST API 有一份机器可读的规格：**<https://linkdigest.d
 |---|---|---|
 | `digest_url` | `POST /api/v1/digest` | 读一条链接。参数 `url`（链接或整段分享文案）、`format`、`breakdown`、`translate_to`、`max_credits`、`partial_ok` |
 | `get_digest` | `GET /api/v1/digest/{jobId}` | 取回还在处理的任务。`wait=20` 时最多等 20 秒再返回 |
-| `digest_batch` | `POST /api/v1/digest/batch` | 一次最多 50 条链接，可带 `breakdown`、`translate_to`、签名的 `webhook_url` |
+| `digest_batch` | `POST /api/v1/digest/batch` | 一次最多 100 条链接（免费账户 10 条），可带 `breakdown`、`translate_to`、签名的 `webhook_url` |
 | `get_batch` | `GET /api/v1/digest/batch/{batchId}` | 批量任务的进度和结果，`include=digests` 带上每条结果 |
 
 ## 扣子（Coze）

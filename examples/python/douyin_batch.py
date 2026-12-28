@@ -6,7 +6,7 @@
 
 One POST /api/v1/digest/batch, polled until status is "done", then
 ?include=digests for every digest at once. Links anyone has read before cost
-nothing. A batch holds 10 links on the free plan, 50 on Dev, 200 on Studio;
+nothing. A batch holds 10 links on the free plan, 100 with a credit pack or Dev, 200 on Studio;
 longer lists are sent as several batches. Run live on 2026-11-08.
 """
 

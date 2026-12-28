@@ -10,6 +10,6 @@ Every episode of [Jack Explains AI](https://www.youtube.com/@programmingwithjack
 | [04 Attention](04-attention/) | [watch](https://youtu.be/aj2YKTIETEI) | which word does "it" mean? a trained model with one attention head; a page that shows what every word listens to; the test that takes words away; a small repair list as a real job |
 | [05 Next word](05-next-word/) | [watch](https://youtu.be/LjN43XCnHi8) | how an AI picks the next word: two tiny writers trained on stories we wrote, so the true share of every ending is known; a page with the temperature and top-p dials; a café sign as a real job |
 | [06 Harness engineering](06-harness/) | [watch](https://youtu.be/WIaTmxK7oeg) | the same small AI with and without a program around it: hands, a loop and a check in under 70 lines; 25 invented bills, every run we counted; a page that shows each step; chapters for a video as a real job |
-| [07 Agent skills](07-skills/) | film follows | teach an AI one job in one text file: a menu, a choice, the card opened only when needed, and what one lazy sentence costs |
+| [07 Agent skills](07-skills/) | [watch](https://youtu.be/6vcBrx9Fd8c) | teach an AI one job in one text file: a menu, a choice, the card opened only when needed, and what one lazy sentence costs |
 
 The videos and posts behind an episode are read with [LinkDigest](https://linkdigest.dev), which turns a link into text.

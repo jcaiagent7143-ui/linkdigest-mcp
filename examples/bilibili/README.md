@@ -36,7 +36,7 @@ python3 bili2notes.py "https://www.bilibili.com/video/BV1JE411g7XF?p=2" --parts 
 | `--parts 1-10` / `3,5,8` / `all` | 分P 视频：再读这些分 P（已经读过的那一 P 不会重读） |
 | `--yes` | `--parts` 时跳过确认。不是交互终端又没加 `--yes`，不会开始、不扣积分 |
 | `--on-screen` | 笔记里加上「画面上的字」 |
-| `--batch-size N` | 一批几条（免费账户 10，Dev 50，Studio 200） |
+| `--batch-size N` | 一批几条（免费账户 10，买过积分包或 Dev 100，Studio 200） |
 | `--from-json FILE` | 不联网：把一份已保存的接口返回渲染成笔记 |
 
 - **大纲**：逐字稿满 8 分钟的视频才有；2026-11-10 之前就被读过并缓存的视频，缓存里的结果不带大纲。

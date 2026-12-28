@@ -13,7 +13,7 @@ ASKED = ["Clean up what we said this morning for the team.", "Write the minutes 
          "Mia was ill today. What does she need to know from this?", "Here's the stand-up. Make it tidy.", "Put this talk into our usual format.",
          "Can you turn this recording into something I can send round?", "What did we decide?", "Notes from the call, please.",
          "Make a short record of this conversation."]
-# Ten more, written before the card was improved and never used to improve it.
+# Ten more that the first card had never been tried on. I wrote them together with the improved card, after reading what the first card had missed.
 NEW = ["Sum up for Lena what she missed in our talk.", "Did we agree on a date? Look at this.", "Turn this chat from the morning into something tidy.",
        "What are my jobs after this talk?", "I recorded our stand-up. Please write it up.", "Give me the outcome of this discussion.",
        "What is still open from today?", "Make this readable for people who were not there.", "Please do the usual with this recording.",

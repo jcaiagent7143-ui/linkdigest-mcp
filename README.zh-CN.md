@@ -642,7 +642,7 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 
 ## 其他接入方式
 
-- **REST API**：`POST https://linkdigest.dev/api/v1/digest`；批量 `POST /api/v1/digest/batch`（一次最多 50 条，可带签名 webhook）。中文文档：[linkdigest.dev/zh/docs](https://linkdigest.dev/zh/docs?ref=github-mcp)
+- **REST API**：`POST https://linkdigest.dev/api/v1/digest`；批量 `POST /api/v1/digest/batch`（买过积分包一次最多 100 条，免费账户 10 条，可带签名 webhook）。中文文档：[linkdigest.dev/zh/docs](https://linkdigest.dev/zh/docs?ref=github-mcp)
 - **OpenAPI**：[linkdigest.dev/openapi.json](https://linkdigest.dev/openapi.json?ref=github-mcp)，扣子这类平台可以直接导入成插件，见 [`examples/openapi-import/`](examples/openapi-import/)
 - **Dify**：插件市场里的 LinkDigest 插件，见 [`examples/dify/`](examples/dify/)
 - **飞书多维表格**：字段捷径已提交飞书审核（2026-10-03），还没有上架；在那之前的做法见 [`examples/feishu-bitable/`](examples/feishu-bitable/)
