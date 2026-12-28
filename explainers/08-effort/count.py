@@ -36,9 +36,9 @@ def one(job):
     print(f"{name:8} {effort:7} {'right' if row['ok'] is True else 'wrong ' + str(row['ok'])[:40]:26} {took:6.1f} s   thinking {thought:6} tokens", flush=True)
 
 
-def table():
+def table(only=None):
     rows = [json.loads(l) for l in LOG.open()]
-    for name in dict.fromkeys(r["task"] for r in rows):
+    for name in dict.fromkeys(r["task"] for r in rows if only in (None, r["task"])):
         print(name)
         for e in EFFORT:
             v = [r for r in rows if r["task"] == name and r["effort"] == e]
@@ -49,4 +49,4 @@ if __name__ == "__main__":
     if sys.argv[1] == "table": table(); sys.exit()
     n = int(sys.argv[2]); efforts = sys.argv[3].split(",") if len(sys.argv) > 3 else EFFORT
     with ThreadPoolExecutor(3) as p: list(p.map(one, [(sys.argv[1], i, e) for i in range(n) for e in efforts]))
-    table()
+    table(sys.argv[1])
