@@ -2,7 +2,7 @@
 
 Try the same question three times. Watch the bars change when you turn the temperature down, then build a sign for a café. Both little writers are already trained in `writer.pt`. Everything runs on your computer.
 
-Lesson 5 of [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.10 or newer and PyTorch, nothing else. No graphics card, no account.
+The film: [How AI Picks the Next Word, Explained From Zero](https://youtu.be/LjN43XCnHi8) (8 minutes), lesson 5 of [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.10 or newer and PyTorch, nothing else. No graphics card, no account.
 
 ## Try it: five steps
 
