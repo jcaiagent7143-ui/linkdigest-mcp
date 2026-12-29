@@ -54,6 +54,8 @@ At high the first five runs were all right, and then only two of the next ten. F
 | medium | 4 of 10 |
 | high | 10 of 10, five of them at the first try, none after more than three |
 
+In these rounds medium was sometimes slower than in the first table, so it may have thought now and then. The tokens were not written down here, so that is a guess.
+
 **An easy job** (phone number, quantity and time out of a short message): right 9 of 9 at every level, always in under five seconds. High barely thinks here either.
 
 **Small tries, too few to prove anything:** "write your working first" helped the rota once in four at medium and never at none. Three questions with numbers that don't matter were answered right at every level. Asked how many rotas keep every rule, the model was wrong at none and at high.
