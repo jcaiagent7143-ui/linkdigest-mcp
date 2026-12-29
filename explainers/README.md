@@ -12,5 +12,6 @@ Every episode of [Jack Explains AI](https://www.youtube.com/@programmingwithjack
 | [06 Harness engineering](06-harness/) | [watch](https://youtu.be/WIaTmxK7oeg) | the same small AI with and without a program around it: hands, a loop and a check in under 70 lines; 25 invented bills, every run we counted; a page that shows each step; chapters for a video as a real job |
 | [07 Agent skills](07-skills/) | [watch](https://youtu.be/6vcBrx9Fd8c) | teach an AI one job in one text file: a menu, a choice, the card opened only when needed, and what one lazy sentence costs |
 | [08 Reasoning effort](08-effort/) | [watch](https://youtu.be/I305d3g9li4) | when an AI should think longer: a café's rota with nine rules at four levels, checked by plain Python; every run we counted; put in your own question and count for yourself |
+| [09 Loop engineering](09-loop/) | soon | goal, work, check, keep, stop: a loop in 30 lines that gets eight headlines right 20 times out of 20 where one prompt manages 5 of 30; what each part is worth; the same loop for code, where the tests decide |
 
 The videos and posts behind an episode are read with [LinkDigest](https://linkdigest.dev), which turns a link into text.
