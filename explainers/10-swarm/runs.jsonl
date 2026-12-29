@@ -1,0 +1,40 @@
+{"job": "notes", "way": "swarm", "round": 1, "right": true, "missed": 0, "wrong": 0, "late": 102, "seconds": 33.0}
+{"job": "notes", "way": "swarm", "round": 2, "right": false, "missed": 0, "wrong": 1, "late": 103, "seconds": 24.4}
+{"job": "notes", "way": "swarm", "round": 3, "right": true, "missed": 0, "wrong": 0, "late": 102, "seconds": 25.0}
+{"job": "notes", "way": "swarm", "round": 4, "right": true, "missed": 0, "wrong": 0, "late": 120, "seconds": 25.0}
+{"job": "notes", "way": "swarm", "round": 5, "right": true, "missed": 0, "wrong": 0, "late": 110, "seconds": 27.1}
+{"job": "notes", "way": "swarm", "round": 6, "right": false, "missed": 0, "wrong": 1, "late": 92, "seconds": 25.4}
+{"job": "notes", "way": "swarm", "round": 7, "right": true, "missed": 0, "wrong": 0, "late": 99, "seconds": 27.6}
+{"job": "notes", "way": "swarm", "round": 8, "right": true, "missed": 0, "wrong": 0, "late": 99, "seconds": 25.7}
+{"job": "notes", "way": "swarm", "round": 9, "right": false, "missed": 0, "wrong": 2, "late": 96, "seconds": 25.0}
+{"job": "notes", "way": "swarm", "round": 10, "right": true, "missed": 0, "wrong": 0, "late": 90, "seconds": 25.6}
+{"job": "notes", "way": "one", "round": 1, "right": true, "missed": 0, "wrong": 0, "late": 102, "seconds": 31.4}
+{"job": "notes", "way": "one", "round": 2, "right": true, "missed": 0, "wrong": 0, "late": 103, "seconds": 43.7}
+{"job": "notes", "way": "one", "round": 3, "right": true, "missed": 0, "wrong": 0, "late": 102, "seconds": 44.0}
+{"job": "notes", "way": "one", "round": 4, "right": true, "missed": 0, "wrong": 0, "late": 120, "seconds": 45.0}
+{"job": "notes", "way": "one", "round": 5, "right": true, "missed": 0, "wrong": 0, "late": 110, "seconds": 43.8}
+{"job": "notes", "way": "one", "round": 6, "right": true, "missed": 0, "wrong": 0, "late": 92, "seconds": 43.5}
+{"job": "notes", "way": "one", "round": 7, "right": true, "missed": 0, "wrong": 0, "late": 99, "seconds": 44.0}
+{"job": "notes", "way": "one", "round": 8, "right": true, "missed": 0, "wrong": 0, "late": 99, "seconds": 53.4}
+{"job": "notes", "way": "one", "round": 9, "right": true, "missed": 0, "wrong": 0, "late": 96, "seconds": 43.9}
+{"job": "notes", "way": "one", "round": 10, "right": true, "missed": 0, "wrong": 0, "late": 90, "seconds": 45.2}
+{"job": "steps", "way": "swarm", "round": 1, "right": false, "said": 9, "end": 31, "seconds": 19.3}
+{"job": "steps", "way": "swarm", "round": 2, "right": false, "said": null, "end": 59, "seconds": 19.0}
+{"job": "steps", "way": "swarm", "round": 3, "right": false, "said": null, "end": 51, "seconds": 16.2}
+{"job": "steps", "way": "swarm", "round": 4, "right": false, "said": null, "end": 87, "seconds": 16.9}
+{"job": "steps", "way": "swarm", "round": 5, "right": false, "said": null, "end": 64, "seconds": 18.2}
+{"job": "steps", "way": "swarm", "round": 6, "right": false, "said": 7, "end": 33, "seconds": 18.4}
+{"job": "steps", "way": "swarm", "round": 7, "right": false, "said": 8, "end": 60, "seconds": 16.4}
+{"job": "steps", "way": "swarm", "round": 8, "right": false, "said": 7, "end": 66, "seconds": 17.8}
+{"job": "steps", "way": "swarm", "round": 9, "right": false, "said": 8, "end": 77, "seconds": 15.9}
+{"job": "steps", "way": "swarm", "round": 10, "right": false, "said": 7, "end": 52, "seconds": 17.2}
+{"job": "steps", "way": "one", "round": 1, "right": false, "said": 12, "end": 31, "seconds": 3.2}
+{"job": "steps", "way": "one", "round": 2, "right": true, "said": 59, "end": 59, "seconds": 11.6}
+{"job": "steps", "way": "one", "round": 3, "right": true, "said": 51, "end": 51, "seconds": 13.8}
+{"job": "steps", "way": "one", "round": 4, "right": false, "said": 89, "end": 87, "seconds": 4.2}
+{"job": "steps", "way": "one", "round": 5, "right": true, "said": 64, "end": 64, "seconds": 12.9}
+{"job": "steps", "way": "one", "round": 6, "right": false, "said": 31, "end": 33, "seconds": 3.1}
+{"job": "steps", "way": "one", "round": 7, "right": false, "said": 47, "end": 60, "seconds": 3.1}
+{"job": "steps", "way": "one", "round": 8, "right": true, "said": 66, "end": 66, "seconds": 2.9}
+{"job": "steps", "way": "one", "round": 9, "right": false, "said": 36, "end": 77, "seconds": 3.3}
+{"job": "steps", "way": "one", "round": 10, "right": true, "said": 52, "end": 52, "seconds": 12.0}
