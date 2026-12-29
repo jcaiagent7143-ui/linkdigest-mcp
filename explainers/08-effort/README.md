@@ -1,7 +1,7 @@
 # Reasoning effort, from zero
 
 Effort is how much scratch paper an AI may use before it has to answer. This folder asks one small model the same question again and again, changes only that one word, and lets plain Python check the answers.
-A lesson of [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages.
+The lesson: [Reasoning Effort Explained From Zero](https://youtu.be/I305d3g9li4), six and a half minutes, on [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages.
 
 ## Try it with your own question
 
