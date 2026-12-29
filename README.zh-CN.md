@@ -86,6 +86,7 @@ Dify 插件源码（[`dify/`](dify/)），Agent 技能（[`skills/`](skills/)）
 |---|---|
 | [MCP 配置](#mcp-配置) | Cherry Studio、通义灵码、Trae、Cursor、Claude Code、魔搭 MCP 广场 |
 | [`python/`](python/) | Python SDK、命令行 `linkdigest`、stdio MCP 服务器 `linkdigest-mcp`。MIT，**零依赖**，Python 3.10+ |
+| [`docs/`](docs/) | 中文 API 文档，每页一个能直接跑的 Python 程序和它的真实输出：[抖音视频文案提取 API](docs/抖音视频文案提取-API.md)、[B站视频字幕 API](docs/B站视频字幕-API-没有字幕的视频.md)、[小红书笔记内容 API](docs/小红书笔记内容-API-第三方.md)、[公众号文章全文 API](docs/公众号文章全文-API.md) |
 | [`examples/`](examples/) | Dify 工作流、OpenAPI 导入（扣子等）、飞书多维表格、批量导出 CSV |
 | `skills/`、`mcp.json`、`.cursor-plugin/` | Claude Code / Cursor 插件和技能说明 |
 | `cordis.patch.yml`、`package.json` | DeepSeek Harness（dsh）插件 |
@@ -642,7 +643,7 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 
 ## 其他接入方式
 
-- **REST API**：`POST https://linkdigest.dev/api/v1/digest`；批量 `POST /api/v1/digest/batch`（买过积分包一次最多 100 条，免费账户 10 条，可带签名 webhook）。中文文档：[linkdigest.dev/zh/docs](https://linkdigest.dev/zh/docs?ref=github-mcp)
+- **REST API**：`POST https://linkdigest.dev/api/v1/digest`；批量 `POST /api/v1/digest/batch`（买过积分包一次最多 100 条，免费账户 10 条，可带签名 webhook）。中文文档：[linkdigest.dev/zh/docs](https://linkdigest.dev/zh/docs?ref=github-mcp)。按平台看：[抖音](docs/抖音视频文案提取-API.md)、[B站](docs/B站视频字幕-API-没有字幕的视频.md)、[小红书](docs/小红书笔记内容-API-第三方.md)、[公众号](docs/公众号文章全文-API.md)
 - **OpenAPI**：[linkdigest.dev/openapi.json](https://linkdigest.dev/openapi.json?ref=github-mcp)，扣子这类平台可以直接导入成插件，见 [`examples/openapi-import/`](examples/openapi-import/)
 - **Dify**：插件市场里的 LinkDigest 插件，见 [`examples/dify/`](examples/dify/)
 - **飞书多维表格**：字段捷径已提交飞书审核（2026-10-03），还没有上架；在那之前的做法见 [`examples/feishu-bitable/`](examples/feishu-bitable/)
