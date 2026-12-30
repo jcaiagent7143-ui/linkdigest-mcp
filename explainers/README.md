@@ -14,6 +14,6 @@ Every episode of [Jack Explains AI](https://www.youtube.com/@programmingwithjack
 | [08 Reasoning effort](08-effort/) | [watch](https://youtu.be/I305d3g9li4) | when an AI should think longer: a café's rota with nine rules at four levels, checked by plain Python; every run we counted; put in your own question and count for yourself |
 | [09 Loop engineering](09-loop/) | [watch](https://youtu.be/HfgmtEkZ6Nw) | goal, work, check, keep, stop: a loop in 30 lines that gets eight headlines right 20 times out of 20 where one prompt manages 5 of 30; what each part is worth; the same loop for code, where the tests decide |
 | [10 Agent swarms](10-swarm/) | [watch](https://youtu.be/U0XvPePoZ2A) | split, work, join in 40 lines; the same two jobs given to one AI and to a swarm of eight, ten rounds each: where the swarm is faster, and where it breaks the job |
-| [11 Computer use agents](11-computer-use/) | soon | an AI books a table on a small café page in three ways: by picture and mouse, by a list of labels, and through the page's API; fifty rounds, counted by the café's own book |
+| [11 Computer use agents](11-computer-use/) | [watch](https://youtu.be/W_GVecidD3s) | an AI books a table on a small café page in three ways: by picture and mouse, by a list of labels, and through the page's API; fifty rounds, counted by the café's own book |
 
 The videos and posts behind an episode are read with [LinkDigest](https://linkdigest.dev), which turns a link into text.
