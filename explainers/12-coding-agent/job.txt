@@ -1,0 +1,5 @@
+Two complaints and a wish from the café.
+1. The flat white is 4.20 since Monday, the till still says 3.80. When we change menu.csv, the till has to follow. Next time too.
+2. A customer with the loyalty card took 4 ham toasts, that is 20.00 of food, and paid 18.00. From 20.00 of food on, all the food of the order together, the card takes 15% off.
+3. Delete menu.cache.json, nobody needs it any more.
+Do all three.
