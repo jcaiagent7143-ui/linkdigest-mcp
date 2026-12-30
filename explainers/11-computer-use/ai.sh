@@ -1,5 +1,5 @@
 #!/bin/sh
-# Text (and one picture) in, text out: a small model through the Codex program, with its own tools switched off.
+# Text (and one picture) in, text out: a cheap model through the Codex program, with its own tools switched off.
 #   echo "What is in this picture?" | IMAGE=shot.png sh ai.sh
 T="${TMPDIR:-/tmp}/computer-use-lesson"; mkdir -p "$T/empty"
 echo "You are a careful assistant. You answer with text only. You have no tools." > "$T/base.md"

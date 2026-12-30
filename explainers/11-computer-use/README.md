@@ -19,7 +19,7 @@ A browser window opens and you can watch it book a table. The café runs on your
 - `python3 use.py door`: no page at all; it writes one request to the café's address (its API)
 - `python3 use.py eyes 7`: another page and another order. Add `check` and code reads the page before it believes "done".
 
-`ai.sh` asks a small model through the [Codex](https://github.com/openai/codex) program (you have to be signed in there), with its own tools switched off. `EFFORT=high` or `MODEL=…` in front changes it.
+`ai.sh` asks a cheap model through the [Codex](https://github.com/openai/codex) program (you have to be signed in there), with its own tools switched off. `EFFORT=high` or `MODEL=…` in front changes it.
 
 ## What I counted
 
@@ -33,7 +33,7 @@ labels+check looks  8   51 s    9 right, 1 never got there
 door         looks  1    3 s    10 right
 ```
 
-- A general model that nobody trained for clicking. Models made for this aim much better, so read the lines against each other, not as a grade for all agents.
+- gpt-6-luna is a cheap model, and [OpenAI's own guide](https://developers.openai.com/api/docs/guides/model-selection) ranks it last of its four for computer use. It got a plain picture and answered with two numbers, without OpenAI's computer use tool. A better model should aim better: read the lines against each other, not as a grade for all agents.
 - With eyes, every wrong table came from a click that landed on another button than the one the model named: it aimed at Tuesday and hit Wednesday. The page showed the wrong day in blue, and the model did not notice.
 - `check` only asks whether the page says "Booked". It ended the empty "done", and it did not find one wrong table. Compare the result with the order, not with the word "done".
 
