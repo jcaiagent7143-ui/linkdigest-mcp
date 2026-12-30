@@ -29,6 +29,14 @@ codex mcp add linkdigest --url https://linkdigest.dev/mcp/oauth
 
 Claude Code 提示没有 `mcp login` 这个命令时，打开 `claude`，输入 `/mcp`，选 linkdigest，再选 Authenticate。
 
+**用 DeepSeek Harness（大肥鱼）的话是一个插件，也不用 Key。** 装上后，在插件页点「连接 LinkDigest」，浏览器里登录并同意一次：
+
+```bash
+dsh plugin --profile web add github:jcaiagent7143-ui/linkdigest-mcp
+```
+
+不用命令行也行：「插件」页 →「添加插件」→「安装第三方插件」，「包名或地址」填 `github:jcaiagent7143-ui/linkdigest-mcp`。
+
 **3. 别的客户端，把这一段粘进它的 MCP 设置。** 先在 [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp-zh&next=/app/keys) 创建一个 Key，替换进去。Cursor、Cherry Studio、Trae 等支持远程 MCP 的客户端都这样填，本地不用装任何东西：
 
 ```json
@@ -143,12 +151,14 @@ Dify 插件源码（[`dify/`](dify/)），Agent 技能（[`skills/`](skills/)）
 打开 https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE ，告诉我这条抖音视频讲了什么。
 ```
 
-要它以后每条抖音、小红书、B站链接都能读，两种接法选一种：
+要它以后每条抖音、小红书、B站链接都能读，接一次就行。两种接法选一种，都是在浏览器里登录，不用复制 Key：
 
-1. 「插件」页 →「实验性插件」里启用「连接器」→「连接器」分组的「+」→「添加 MCP 服务器」。名称填 `linkdigest`，连接方式选 URL，URL 填 `https://linkdigest.dev/mcp`，认证选「Bearer 令牌」，令牌填你的 Key（`ld_live_...`，前面不用加 Bearer），保存后点「测试连接」。
-2. 装本仓库这个插件：「插件」页 →「添加插件」→「安装第三方插件」，「包名或地址」填 `github:jcaiagent7143-ui/linkdigest-mcp`；命令行是 `dsh plugin --profile web add github:jcaiagent7143-ui/linkdigest-mcp`。再把 `LINKDIGEST_API_KEY` 设进环境变量或 `$DSH_HOME/.credentials.yaml`。
+1. 装本仓库这个插件：「插件」页 →「添加插件」→「安装第三方插件」，「包名或地址」填 `github:jcaiagent7143-ui/linkdigest-mcp`；命令行是 `dsh plugin --profile web add github:jcaiagent7143-ui/linkdigest-mcp`。然后在插件页点「连接 LinkDigest」，登录并同意。需要 DeepSeek Harness 0.2.3 或更新的版本。
+2. 手动添加：「插件」页 →「实验性插件」里启用「连接器」→「连接器」分组的「+」→「添加 MCP 服务器」。名称填 `linkdigest`，连接方式选 URL，URL 填 `https://linkdigest.dev/mcp/oauth`，认证选「OAuth」，保存后点「连接」。
 
-步骤和按钮名取自 DeepSeek Harness 官方仓库（v0.3.0-rc.4，2026-12-22 核对）；它还在开发者预览阶段，界面可能会变。图文步骤和拿 Key 的入口：[让 DeepSeek Harness 看懂抖音、小红书、B站视频](https://linkdigest.dev/zh/ai-agent/deepseek)。LinkDigest 是独立产品，与 DeepSeek 没有合作关系。
+没有浏览器的服务器上：启动前把 `LINKDIGEST_API_KEY` 设进环境变量，插件就用这个 Key，不再要求登录。
+
+步骤和按钮名取自 DeepSeek Harness 官方仓库（v0.4.0-rc.2，2026-12-31 核对）；它还在开发者预览阶段，界面可能会变。图文步骤和拿 Key 的入口：[让 DeepSeek Harness 看懂抖音、小红书、B站视频](https://linkdigest.dev/zh/ai-agent/deepseek)。LinkDigest 是独立产品，与 DeepSeek 没有合作关系。
 
 **Cherry Studio**：设置 → MCP → MCP 服务器 → 添加 → 从 JSON 导入，粘贴上面第一段。
 Cherry Studio 把 `type` 里带 `http` 的识别为 Streamable HTTP（[源码](https://github.com/CherryHQ/cherry-studio/blob/main/src/renderer/types/mcp.ts)）。

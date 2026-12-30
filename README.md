@@ -10,7 +10,7 @@ WeChat Official Account articles (公众号), Toutiao (今日头条), TikTok, Yo
 agent can use:** a timed transcript of the video (video to text, 视频转文字, 文案提取), the text inside every image
 and frame (OCR), the caption, top comments, metadata and key points with quotes checked against the post.
 No Chinese phone number, account or cookies. It is a hosted MCP server for Claude Code, Cursor, Codex, Gemini CLI
-and VS Code, a REST API, a Python and a JavaScript SDK, and 52 agent skills.
+and VS Code, a DeepSeek Harness (dsh) plugin, a REST API, a Python and a JavaScript SDK, and 52 agent skills.
 
 *This repository is published and maintained by LinkDigest, which runs the hosted service. The SDK, CLI, skills and
 examples here are MIT; the reading engine behind the API is not open source, and reads are paid in credits (new
@@ -56,8 +56,18 @@ claude mcp login linkdigest
 codex mcp add linkdigest --url https://linkdigest.dev/mcp/oauth
 ```
 
-If your Claude Code has no `mcp login`, start `claude`, type `/mcp`, pick linkdigest and choose Authenticate. Every other
-client, and scripts and servers without a browser, use a key from [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp&next=/app/keys): see [Install](#install).
+If your Claude Code has no `mcp login`, start `claude`, type `/mcp`, pick linkdigest and choose Authenticate.
+
+**In DeepSeek Harness (dsh) it is a plugin. No key either:** add it, then press Connect LinkDigest on the plugin's page and
+approve once in the browser.
+
+```bash
+dsh plugin --profile web add github:jcaiagent7143-ui/linkdigest-mcp
+```
+
+In the app itself: Plugins → Add plugin → Install a third-party plugin, with `github:jcaiagent7143-ui/linkdigest-mcp`.
+
+Every other client, and scripts and servers without a browser, use a key from [linkdigest.dev/app/keys](https://linkdigest.dev/signin?ref=github-mcp&next=/app/keys): see [Install](#install).
 
 **Or call the API** from Python (`pip install linkdigest-mcp`) or JavaScript (`js/`):
 
@@ -137,6 +147,8 @@ That title belongs to a 36 KB app shell (checked 2026-10-04). No caption, no ima
 
 ## Install
 
+### Configuration by client
+
 **Claude Code**
 
 ```
@@ -152,17 +164,19 @@ so it needs no key and costs nothing:
 Open https://linkdigest.dev/read/https://v.douyin.com/VeXgdE_QwTE and tell me what this Douyin video says.
 ```
 
-For every Douyin, Xiaohongshu or Bilibili link after that, connect it once, either way:
+For every Douyin, Xiaohongshu or Bilibili link after that, connect it once. Both ways sign in through the browser, no key:
 
-1. Plugins → switch on Connectors under Experimental plugins → the + in the Connectors group → Add MCP server. Name
-   `linkdigest`, Connection URL, URL `https://linkdigest.dev/mcp`, Authentication Bearer token, Token your key
-   (`ld_live_...`, no "Bearer" in front). Save, then Test connection.
-2. Or install this repo as a plugin: Plugins → Add plugin → Install a third-party plugin, with
+1. This repo is a plugin: Plugins → Add plugin → Install a third-party plugin, with
    `github:jcaiagent7143-ui/linkdigest-mcp` as the package name or address
-   (`dsh plugin --profile web add github:jcaiagent7143-ui/linkdigest-mcp` on the command line), and set
-   `LINKDIGEST_API_KEY` in the environment or in `$DSH_HOME/.credentials.yaml`.
+   (`dsh plugin --profile web add github:jcaiagent7143-ui/linkdigest-mcp` on the command line). Then press Connect LinkDigest on
+   the plugin's page, sign in and approve. It needs DeepSeek Harness 0.2.3 or later.
+2. Or by hand: Plugins → switch on Connectors under Experimental plugins → the + in the Connectors group → Add MCP server.
+   Name `linkdigest`, Connection URL, URL `https://linkdigest.dev/mcp/oauth`, Authentication OAuth. Save, then Connect.
 
-The labels come from DeepSeek Harness's own repository (v0.3.0-rc.4, checked 2026-12-22); it is a developer preview, so
+On a server without a browser, set `LINKDIGEST_API_KEY` in the environment before the app starts: the plugin then uses that
+key and asks for no sign-in.
+
+The labels come from DeepSeek Harness's own repository (v0.4.0-rc.2, checked 2026-12-31); it is a developer preview, so
 screens may change. Steps and a key: [LinkDigest in DeepSeek Harness](https://linkdigest.dev/ai-agent/deepseek).
 LinkDigest is an independent product with no partnership with DeepSeek.
 
@@ -512,7 +526,7 @@ Full reference: <https://linkdigest.dev/docs?ref=github-mcp#pulse>.
 | `list_batches()` | The account's last batches, newest first, including the ones the browser extension started from your own Xiaohongshu or Douyin tab. Starts nothing, costs nothing. |
 | `check_balance()` | Credits left, what each kind of read costs, and where to buy more. Without a key it returns the prices. |
 
-## What comes back
+## Features: what comes back
 
 `platform`, `author`, `title`, `posted_at`, `caption`, `transcript` (`{t, text}`),
 `ocr_text`, `on_screen` (`{t, text}`), `images` (`{description, ocr}`), `key_points`, `stats`

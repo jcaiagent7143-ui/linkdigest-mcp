@@ -1,10 +1,22 @@
 {
   "name": "dsh-linkdigest",
-  "version": "1.0.0",
-  "description": "LinkDigest for DeepSeek Harness: mounts the remote LinkDigest MCP (https://linkdigest.dev/mcp) via the in-box @deepseek-ai/dsh-mcp-client bridge — turn a Xiaohongshu, Douyin, TikTok, YouTube or X link into text an agent can read.",
+  "version": "1.1.0",
+  "description": "LinkDigest for DeepSeek Harness: paste a Douyin, Xiaohongshu (RedNote), Bilibili, WeChat, YouTube, TikTok or X link and the agent gets the transcript with times, the words on screen, the text in every picture and key points. Sign in once in the browser, no key to copy.",
+  "icon": "./assets/logo.svg",
   "homepage": "https://linkdigest.dev",
   "license": "MIT",
   "type": "module",
+  "main": "dsh/index.js",
+  "exports": {
+    ".": "./dsh/index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/logo.svg",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "engines": {
+    "dsh": ">=0.2.3-alpha.4"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jcaiagent7143-ui/linkdigest-mcp.git"
@@ -12,7 +24,10 @@
   "files": [
     "LICENSE",
     "README.md",
+    "assets/logo.svg",
     "cordis.patch.yml",
+    "dsh",
+    "locale/*.json",
     "server.json",
     "skills"
   ],
@@ -27,14 +42,15 @@
     "douyin",
     "tiktok",
     "transcript",
-    "ocr"
+    "ocr",
+    "bilibili",
+    "youtube",
+    "video-to-text"
   ],
   "dsh": {
+    "manifestVersion": 1,
     "bundle": {
       "patch": "./cordis.patch.yml"
-    },
-    "engines": {
-      "dsh": ">=0.1.2-rc.1"
     }
   }
 }

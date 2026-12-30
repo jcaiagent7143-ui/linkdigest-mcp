@@ -3,6 +3,17 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-31 — DeepSeek Harness plugin 1.1.0: sign in once, no key to copy
+
+- `github:jcaiagent7143-ui/linkdigest-mcp` in DeepSeek Harness (dsh) now registers LinkDigest with the app's own MCP
+  manager. The plugin page shows Connect LinkDigest: sign in and approve in the browser, and the app keeps the sign-in.
+  With `LINKDIGEST_API_KEY` in the environment that key is used, as before, and no sign-in is asked for.
+- The plugin page has a title, an icon, and a short guide in Chinese and English (`dsh/`, `locale/`).
+- `engines.dsh` stands where the app reads it: 0.2.3 or later. Older versions connect by hand with a key.
+- By hand (Connectors → Add MCP server) the address for a sign-in is `https://linkdigest.dev/mcp/oauth`, Authentication OAuth.
+- `tests/test_dsh_plugin.py`: the plugin's calls against a stand-in for the app, and the package as npm would pack it.
+- No server, tool, SDK or skill change.
+
 ## 2026-12-25 — README.zh-CN.md starts with one way in
 
 - 「第一次用，照这三步」: try a link with nothing installed, get a key, paste one address. Then 「装之前常问的」: what happens
