@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><title>Blue Door Café</title>
+<style>
+body{margin:0;font:18px/1.4 -apple-system,Segoe UI,Roboto,sans-serif;background:#faf7f1;color:#201a14}
+header{padding:22px 48px;border-bottom:1px solid #e4dccd;font-size:26px;font-weight:700}
+main{display:grid;grid-template-columns:1fr 1fr;gap:26px 60px;padding:28px 48px}
+h2{font-size:18px;margin:0 0 10px}
+button{font:inherit;padding:10px 16px;margin:0 8px 10px 0;border:1px solid #cbbfa9;border-radius:8px;background:#fff;color:inherit;cursor:pointer}
+button.on{background:#1d4d8f;border-color:#1d4d8f;color:#fff}
+button:disabled{color:#b9b1a3;background:#f1ece2;text-decoration:line-through;cursor:default}
+input{font:inherit;padding:10px 12px;width:260px;border:1px solid #cbbfa9;border-radius:8px}
+#book{background:#201a14;color:#fff;border-color:#201a14;padding:12px 28px}
+#pop{position:fixed;inset:0;background:#0008;display:grid;place-items:center}
+#pop div{background:#fff;padding:30px 36px;border-radius:14px;width:430px}
+#said{font-weight:700}
+</style>
+<header>Blue Door Café</header><main id="m"></main>
+<div id="pop"><div><h2>Our letter, every Friday</h2><p>Soup of the week and new cakes, by mail.</p><button data-x="yes">Yes, send it</button><button data-x="no">No, thanks</button></div></div>
+<script>
+const q=new URLSearchParams(location.search); let s=+q.get("seed")||1; const r=()=>(s=(s*48271)%2147483647)/2147483647;
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const want={day:"",people:"",time:"",name:""}, sold=(q.get("sold")||"").split(",");
+const pick=(k,list)=>`<section><h2>${{day:"Day",people:"People",time:"Time"}[k]}</h2>${list.map(v=>`<button data-k="${k}" data-v="${v}"${k=="time"&&sold.includes(v)?" disabled":""}>${v}</button>`).join("")}</section>`;
+m.innerHTML=mix([pick("day",["Mon","Tue","Wed","Thu","Fri","Sat"]),pick("people",[1,2,3,4,5,6]),pick("time",["17:30","18:00","18:30","19:00","19:30","20:00","20:30","21:00"]),
+ `<section><h2>Name</h2><input id="name" aria-label="Name" autocomplete="off"></section>`]).join("")+`<section><button id="book">Book the table</button><p id="said"></p></section>`;
+document.onclick=e=>{const b=e.target.closest("button"); if(!b||b.disabled)return;
+ if(b.dataset.x)return void pop.remove();
+ if(b.dataset.k){want[b.dataset.k]=b.dataset.v;document.querySelectorAll(`[data-k=${b.dataset.k}]`).forEach(x=>x.classList.toggle("on",x==b));return}
+ want.name=document.getElementById("name").value.trim();
+ if(Object.values(want).some(v=>!v))return void(said.textContent="Something is missing.");
+ fetch("/book",{method:"POST",body:JSON.stringify(want)}).then(a=>a.json()).then(a=>said.textContent=a.said)};
+</script>
