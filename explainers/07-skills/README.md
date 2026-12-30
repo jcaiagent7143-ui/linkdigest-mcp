@@ -54,9 +54,11 @@ Same small model (gpt-6-luna, low effort), same invented meeting, 28 December 20
 | `meeting-minutes`: what it does and when to use it | 21 of 30 | 15 of 30 |
 | the same with one more sentence, written after reading the misses | | 26 of 30 |
 
+**Counted again on 30 December 2026**, because the program I called the model through had added its own instructions, and it passed on only the last message of an answer. `ai.py` is a clean call. Without the skill 0 of 10, with it 10 of 10. Ten questions, three times each: the card "Helps with documents" was opened 0 times in 30, the card that says what it does and when to use it 23 times in 30 (21 in the film). So nothing changes in what the lesson says.
+
 **In the real Codex** (0.177.4), the card in `.agents/skills/` of a git project, asked in ordinary words: opened in 5 of 5 runs, 4 of the 5 results completely in our form. In a folder that was not a git project it was opened in 1 of 4 runs; I don't know why.
 
-`python3 count.py work 10`, `python3 count.py choose 3` and `python3 count.py new 3` count for your AI; `runs.jsonl` holds my runs.
+`python3 count.py work 10`, `python3 count.py choose 3` and `python3 count.py new 3` count for your AI; `runs.jsonl` holds my runs of 30 December, `runs-film.jsonl` those in the film.
 
 ## Read before you install
 

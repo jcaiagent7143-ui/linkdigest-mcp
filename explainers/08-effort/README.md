@@ -33,28 +33,30 @@ Which levels exist depends on the model. OpenAI describes effort as something th
 
 ## What I counted
 
-gpt-6-luna, 29 December 2026. Your numbers will differ. `python3 count.py table` prints this from `runs.jsonl`.
+**Correction, 30 December 2026.** In the film I say that on medium this AI does not think at all. That is wrong, and the mistake was mine: the program I called the model through had added its own instructions. With a clean call (`ai.py`, now in this folder) medium thought in all 30 runs and was right in 5 of them. High is where it was: 16 of 30, in the film 15 of 30. And with the checking program behind it, medium got every round right too.
+
+gpt-6-luna. Your numbers will differ. `python3 count.py table` prints the clean counts from `runs.jsonl`; the runs in the film are in `runs-film.jsonl`.
 
 **A café's rota with nine rules** (`rota.py`). 14,012 of 1,280,000,000 possible rotas keep every rule; `python3 rota.py` counts them in half a minute.
 
-| Effort | Every rule kept | Middle time | Tokens of thinking |
-| --- | --- | --- | --- |
-| none | 0 of 15 | 4 s | 0 |
-| low | 0 of 15 | 4 s | 0 |
-| medium | 0 of 15 | 4 s | 0, in all 15 |
-| high | 15 of 30 | 23 s | about 1,000 |
+| Effort | Every rule kept, clean call (30 December) | Middle time | Tokens of thinking | In the film (29 December) | Thinking in the film |
+| --- | --- | --- | --- | --- | --- |
+| none | 0 of 10 | 4 s | 0 | 0 of 15 | 0 |
+| low | 0 of 10 | 4 s | 0 in 8 of 10, about 450 in the other two | 0 of 15 | 0 |
+| medium | 5 of 30 | 18 s | about 700, thought in 30 of 30 | 0 of 15 | 0, in all 15 |
+| high | 16 of 30 | 23 s | about 1,000, thought in 30 of 30 | 15 of 30 | about 1,000 |
 
-At high the first five runs were all right, and then only two of the next ten. Five runs are not a test.
+In the film's count the first five runs at high were all right, and then only two of the next ten. Five runs are not a test.
 
 **The same question, but a program names the broken rules and the model tries again** (`loop.py`, at most eight tries):
 
-| Effort | Ended with every rule kept |
-| --- | --- |
-| none | 0 of 8 rounds |
-| medium | 4 of 10 |
-| high | 10 of 10, five of them at the first try, none after more than three |
+| Effort | Ended with every rule kept, clean call | In the film |
+| --- | --- | --- |
+| none | not counted again | 0 of 8 rounds |
+| medium | 10 of 10, 4 at the first try, none after more than 7 | 4 of 10 |
+| high | 10 of 10, 5 at the first try, none after more than 5 | 10 of 10 |
 
-In these rounds medium was sometimes slower than in the first table, so it may have thought now and then. The tokens were not written down here, so that is a guess.
+So more effort helps on this job, and a check helps more. What follows is from 29 December and was not counted again.
 
 **An easy job** (phone number, quantity and time out of a short message): right 9 of 9 at every level, always in under five seconds. High barely thinks here either.
 

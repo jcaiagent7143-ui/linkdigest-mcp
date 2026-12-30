@@ -43,9 +43,11 @@ Ten runs each way, every table compared with the right one afterwards:
 | Hands and loop (`--no-check`) | 6 of 10; one run wrote no table and still said it was done |
 | Hands, loop and check | 10 of 10, in 4 to 11 steps |
 
+**Counted again on 30 December 2026**, because the program I called the model through had added its own instructions, and it passed on only the last message of an answer. `ai.py` is a clean call. Pasted into the chat 1 of 10, hands and loop 6 of 10, hands, loop and check 10 of 10: the same numbers.
+
 An earlier version of `check.py` let a wrong day pass, and later a wrong amount on the bill without a printed sum. Both rules were added before these ten runs.
 
-Same model (gpt-6-luna, low effort), same 25 bills, 28 December 2026. Your numbers will differ. `python3 count.py 10` counts for your AI; `runs.jsonl` holds every run of mine.
+Same model (gpt-6-luna, low effort), same 25 bills, 28 December 2026. Your numbers will differ. `python3 count.py 10` counts for your AI; `runs.jsonl` holds the runs of 30 December, `runs-film.jsonl` those in the film.
 
 ## Limits
 

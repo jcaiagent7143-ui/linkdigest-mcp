@@ -19,7 +19,16 @@ python3 swarm.py
 
 ## What I counted
 
-gpt-6-luna at low effort, 29 December 2026, ten rounds each. A round is right only when every single order (or the last number) is right. Your numbers will differ. `python3 compare.py table` prints this from `runs.jsonl`.
+gpt-6-luna at low effort, ten rounds each. A round is right only when every single order (or the last number) is right. Your numbers will differ. `python3 compare.py table` prints this from `runs.jsonl`.
+
+| Job | Who | Right | Middle time |
+| --- | --- | --- | --- |
+| 240 notes, which came late? | one AI | 10 of 10 | 71 s |
+| 240 notes, which came late? | a swarm of 8 | 9 of 10 | 27 s |
+| 64 steps with one number | one AI | 9 of 10 | 11 s |
+| 64 steps with one number | a swarm of 8 | 0 of 10 | 17 s |
+
+These are the counts of 30 December 2026. I counted again because the program I called the model through had added its own instructions, and it passed on only the last message of an answer. `ai.py` is a clean call. **In the film** (29 December) the numbers were:
 
 | Job | Who | Right | Middle time |
 | --- | --- | --- | --- |
@@ -28,8 +37,10 @@ gpt-6-luna at low effort, 29 December 2026, ten rounds each. A round is right on
 | 64 steps with one number | one AI | 5 of 10 | 4 s |
 | 64 steps with one number | a swarm of 8 | 0 of 10 | 18 s |
 
-- The swarm bought time, not brains. In three of its ten rounds a helper marked one or two orders that were not late; it never missed one.
-- In the second job every step needs the number from the step before. A helper in the middle cannot know it. In four of the ten rounds the one who joins gave no number at all.
+The lesson stays the same: in the second job the swarm fails every time, and one AI with a clean call is right even more often; in the first job the swarm is much faster and makes a mistake now and then.
+
+- The swarm bought time, not brains. In the film's count, in three of its ten rounds a helper marked one or two orders that were not late; it never missed one.
+- In the second job every step needs the number from the step before. A helper in the middle cannot know it. In 5 of the ten rounds (four in the film's count) the one who joins gave no number at all.
 - When I asked only for the numbers of the late orders, without a line for every note, one AI skipped up to 47 of about 100, and a swarm up to 24. One line for every note made both careful.
 
 ## The one question
