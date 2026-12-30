@@ -46,5 +46,16 @@ class Loop(unittest.TestCase):
         self.assertEqual(self.play("\n".join(GOOD + ["Later coffee and a warm seat"])), (GOOD, 1))
 
 
+class Counts(unittest.TestCase):
+    def test_the_readme_says_what_the_runs_say(self):
+        import json
+        here = pathlib.Path(job.__file__).parent; page = (here / "README.md").read_text()
+        rows = [json.loads(l) for l in (here / "runs.jsonl").read_text().splitlines()]
+        for way in ("plain", "itself2", "again", "told", "keep"):
+            v = [r["really"] for r in rows if r["way"] == way]
+            self.assertIn(f"{sum(v)} of {len(v)} |", next(l for l in page.splitlines() if l.startswith("|") and f"`{way}`" in l), way)
+        for r in rows: self.assertEqual(r["really"], not r["wrong"][-1])
+
+
 if __name__ == "__main__":
     unittest.main()

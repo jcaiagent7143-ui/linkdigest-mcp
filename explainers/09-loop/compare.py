@@ -1,4 +1,4 @@
-"""The same job in five ways, many times. Who may say "done"?
+"""The same job in several ways, many times. Who may say "done"?
 
     python3 compare.py 10          ten rounds of each way
     python3 compare.py table                     my runs of 30 December and yours
@@ -33,6 +33,24 @@ def once(log):                    # one prompt, no loop
     a, said = split(ask(GOAL + ASK_DONE)); log.append(check(a)); return said
 
 
+def plain_(log):                  # one prompt as the loop sends it: nobody asks the model whether it is done
+    log.append(check(ask(GOAL))); return False
+
+
+def end(log):                     # the control: also a last line, but nothing to judge
+    a = ask(GOAL + "\nThen write END on a last line of its own.").strip().splitlines()
+    log.append(check("\n".join(a[:-1] if a and a[-1].strip().upper().strip(".") == "END" else a))); return False
+
+
+def itself2(log):                 # like itself, but it starts from the same plain prompt as the loop
+    a = ask(GOAL); said = False; log.append(check(a))
+    for _ in range(MOST - 1):
+        b, said = split(ask(f"{GOAL}\n\nYour last try:\n{a}\n\nCheck every line against every rule yourself. Repair what is wrong. Send all 8 lines." + ASK_DONE))
+        same = b.strip() == a.strip(); a = b; log.append(check(a))
+        if said and same: break
+    return said
+
+
 def itself(log):                  # a loop in which the model checks its own work
     a, said = split(ask(GOAL + ASK_DONE)); log.append(check(a))
     for _ in range(MOST - 1):
@@ -64,7 +82,7 @@ def keep(log):                    # loop.py: what is good stays, only the rest i
     return turn > 0
 
 
-WAYS = {"once": once, "itself": itself, "again": again, "told": told, "keep": keep}
+WAYS = {"plain": plain_, "end": end, "itself2": itself2, "once": once, "itself": itself, "again": again, "told": told, "keep": keep}
 
 
 def one(job):
@@ -80,7 +98,7 @@ def table(file="runs.jsonl"):
     rows = [json.loads(l) for l in open(file)]
     for way in WAYS:
         v = [r for r in rows if r["way"] == way]
-        if v: print(f"{way:7} says done {sum(r['said_done'] for r in v):3} of {len(v)}   is done {sum(r['really'] for r in v):3} of {len(v)}   turns {sum(r['turns'] for r in v) / len(v):.1f}")
+        if v: print(f"{way:8} says done {sum(r['said_done'] for r in v):3} of {len(v)}   is done {sum(r['really'] for r in v):3} of {len(v)}   turns {sum(r['turns'] for r in v) / len(v):.1f}")
 
 
 if __name__ == "__main__":

@@ -27,28 +27,41 @@ The tests decide, not the AI, and after six turns it stops.
 
 ## What I counted
 
-**Correction, 30 December 2026.** In the film, the single prompt was right 5 times in 30. That number is too low, and the mistake was mine: the program I called the model through had added its own instructions, and it passed on only the last message of an answer. With a clean call (`ai.py`, now in this folder) the single prompt was right 16 times in 30, and the loop 10 times in 10. So the loop still wins, but by less than the film says.
+**Correction, 30 December 2026.** In the film, one prompt was right 5 times in 30, and the AI checking its own work 1 time in 20. Both numbers are far too low, and the mistakes were mine:
 
-gpt-6-luna at low effort, at most six turns. Your numbers will differ.
+1. The program I called the model through had added its own instructions, and it passed on only the last message of an answer. `ai.py`, now in this folder, is a clean call.
+2. My single prompt was not the prompt the loop gets. It had one more line, "When every rule is kept, write DONE". That line alone made the answers much worse, see below. For a few hours this page said "16 of 30" for that prompt.
 
-| Way | Every headline right, clean call (30 December) | In the film (29 December) |
+gpt-6-luna at low effort, at most six turns. Your numbers will differ. The fair comparison, everybody starts from the same prompt:
+
+| Way | In `compare.py` | Every headline right, clean call (30 December) |
 | --- | --- | --- |
-| one prompt, no loop | 16 of 30 | 5 of 30 |
-| the AI checks its own work | 12 of 20 | 1 of 20 |
-| a program checks, the AI only hears "try again" | 19 of 20 | 9 of 20 |
-| a program checks and says what is wrong | 19 of 20 | 15 of 20 |
-| the same, and good lines are kept (`loop.py`) | 10 of 10 | 20 of 20 |
+| one prompt, no loop | `plain` | 25 of 30 |
+| the AI checks its own work, up to six turns | `itself2` | 22 of 30 |
+| a program checks, the AI only hears "try again" | `again` | 19 of 20 |
+| a program checks and says what is wrong | `told` | 19 of 20 |
+| the same, and good lines are kept (`loop.py`) | `keep` | 29 of 30 |
 
-`python3 compare.py table` prints the clean counts from `runs.jsonl`, `python3 compare.py table runs-film.jsonl` the ones in the film. Every answer is in there, the bad ones too.
+What these counts show:
 
-What stays the same with the clean call:
+- **Its own check did not help.** In the 30 rounds of `itself2` the first answer was right 24 times. It then repaired 4 of the 6 wrong ones and broke 6 of the 24 right ones. 22 times it ended with DONE, and 3 of those 22 were not done.
+- **A program that counts repairs and breaks nothing.** In the 30 rounds of `loop.py` the first answer was right 27 times. Two of the other three were repaired in the second turn. In one round the AI missed the length five times in a row, and the loop stopped and said so.
+- **On this small job one prompt is right most of the time.** 25 against 29 of 30 can be luck. What the loop adds for certain: you know which answers are done.
+- "Try again", saying what is wrong, and keeping good lines came out alike here. These counts do not show that you need all three.
 
-- **The AI cannot tell you that it is done.** With one prompt it wrote DONE 27 times, and 11 of those 27 were not done. Checking its own work it ended with DONE 12 times, and 6 of those 12 were not done. In 5 of its 20 rounds all eight lines had been right at some turn, and it changed them again.
-- **A check outside the AI makes the difference:** 48 of 50 rounds with a program that counts, 28 of 50 without.
+**One more line, and the answers got worse.** The same prompt, 30 times each, in turn:
 
-What does not:
+| The prompt | Way | Right | Answers that took under 8 seconds |
+| --- | --- | --- | --- |
+| as in `job.py` | `plain` | 25 of 30 | 2 |
+| and: when every rule is kept, write DONE on a last line | `once` | 12 of 30 (28 of 60 with the rounds before) | 18 |
+| and: then write END on a last line | `end` | 10 of 30 | 23 |
 
-- In the film, saying what is wrong and keeping good lines each helped a lot. With the clean call "try again" alone gets 19 of 20 on this small job. The two parts did not hurt, but these counts no longer show that you need them.
+The quick answers were nearly all wrong (5 of 43 right), the slow ones nearly all right (42 of 47). It looks as if the model thinks less often when the prompt ends with a small order about the form. I saw this with one model, at low effort, on one job. It is a reason to count your own prompt again after every small change, not a law.
+
+**In the film** (29 December, not a clean call): one prompt with the extra line 5 of 30, the AI's own check 1 of 20, "try again" 9 of 20, saying what is wrong 15 of 20, `loop.py` 20 of 20.
+
+`python3 compare.py table` prints the clean counts from `runs.jsonl` (all ways, also the old `itself` with the extra line in its first prompt), `python3 compare.py table runs-film.jsonl` the ones in the film. Every answer is in there, the bad ones too.
 
 **A hole in my own check.** In two answers of the first day the AI had written the count into the headline: `Small Café, Big Flavor (22)`. That is 27 characters, so my check called it good. The check knew nothing about brackets. The line `a number in it` in `job.py` was added after that; the counts of 30 December were made with it. What you don't check, nobody has checked: look at the first results yourself.
 
