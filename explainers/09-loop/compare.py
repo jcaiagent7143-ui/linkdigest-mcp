@@ -1,7 +1,8 @@
 """The same job in five ways, many times. Who may say "done"?
 
     python3 compare.py 10          ten rounds of each way
-    python3 compare.py table
+    python3 compare.py table                     my runs of 30 December and yours
+    python3 compare.py table runs-film.jsonl     the runs in the film
 """
 import json, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
@@ -75,8 +76,8 @@ def one(job):
     print(f"{way:7} says {'done' if said else 'not done':8} is {'done' if row['really'] else 'NOT done':8} turns {row['turns']} wrong {row['wrong']} {row['seconds']} s", flush=True)
 
 
-def table():
-    rows = [json.loads(l) for l in open("runs.jsonl")]
+def table(file="runs.jsonl"):
+    rows = [json.loads(l) for l in open(file)]
     for way in WAYS:
         v = [r for r in rows if r["way"] == way]
         if v: print(f"{way:7} says done {sum(r['said_done'] for r in v):3} of {len(v)}   is done {sum(r['really'] for r in v):3} of {len(v)}   turns {sum(r['turns'] for r in v) / len(v):.1f}")
@@ -86,4 +87,4 @@ if __name__ == "__main__":
     if sys.argv[1] != "table":
         ways = sys.argv[2].split(",") if len(sys.argv) > 2 else list(WAYS)
         with ThreadPoolExecutor(3) as p: list(p.map(one, [(w, i) for i in range(int(sys.argv[1])) for w in ways]))
-    table()
+    table(*sys.argv[2:] if sys.argv[1] == "table" else [])
