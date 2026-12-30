@@ -16,5 +16,6 @@ Every episode of [Jack Explains AI](https://www.youtube.com/@programmingwithjack
 | [10 Agent swarms](10-swarm/) | [watch](https://youtu.be/U0XvPePoZ2A) | split, work, join in 40 lines; the same two jobs given to one AI and to a swarm of eight, ten rounds each: where the swarm is faster, and where it breaks the job |
 | [11 Computer use agents](11-computer-use/) | [watch](https://youtu.be/W_GVecidD3s) | an AI books a table on a small café page in three ways: by picture and mouse, by a list of labels, and through the page's API; fifty rounds, counted by the café's own book |
 | [12 Coding agents](12-coding-agent/) | [from 1 January](https://youtu.be/DA-3s78Ho5Y) | a coding agent in 61 lines: the loop, three tools, a gate and a memory, after what Anthropic writes about Claude Code; what it does after a no, and what it forgets when its page is full; 120 rounds, counted |
+| [13 Agent patterns](13-agent-patterns/) | [from 4 January](https://youtu.be/DZKdh0HQU_c) | five agent patterns (chain, router, vote, boss and workers, writer and checker) and one plain call do the same small job, sixty letters each; and the same plain call once more with more thinking; 420 rounds, counted |
 
 The videos and posts behind an episode are read with [LinkDigest](https://linkdigest.dev), which turns a link into text.
