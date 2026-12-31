@@ -80,9 +80,8 @@ Two of those change how you should use the result:
   platform published are exact; speech recognition is not. If you are about to
   quote a number or a name back to the user as fact, and the source was `asr`,
   say where it came from.
-- **`degraded`** lists anything that did not fully work, in plain words. It also
-  carries route notes ("read via oEmbed", "read by Gemini watching the video
-  directly") on complete digests. When an entry says something could not be
+- **`degraded`** lists anything that did not fully work, in plain words. A
+  complete digest can carry a note here too. When an entry says something could not be
   read or failed, the digest is thinner than the post — do not present it as
   complete.
 

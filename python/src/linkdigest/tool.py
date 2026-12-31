@@ -189,8 +189,8 @@ BUNDLED_TOOLS: List[Dict[str, Any]] = [{'name': 'digest_url',
                  "has indexed, read from their public pages (no login, no session); for the user's "
                  "own feed or a search the web has not seen, they press the extension's “Digest "
                  'the notes on this page” button on the page they see, then list_batches. douyin '
-                 "returns the video pages the web has indexed, each read through Douyin's own "
-                 'embed player like a pasted link; Chinese words find the most. Needs an API key. '
+                 "returns the video pages the web has indexed, each read like "
+                 'a pasted link; Chinese words find the most. Needs an API key. '
                  'Example: query="护肤 早C晚A", platform="xiaohongshu", limit=5.',
   'inputSchema': {'type': 'object',
                   'properties': {'query': {'type': 'string',

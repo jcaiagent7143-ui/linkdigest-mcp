@@ -541,9 +541,9 @@ Two are worth knowing about:
   means a YouTube video without captions was watched by Gemini, which wrote the
   transcript and its times. Treating them
   identically eventually quotes a mis-heard number back at someone as fact.
-- **`degraded`** — what did not fully work, in plain words, plus notes on how a
-  complete read was obtained (e.g. "read via oEmbed", "read by Gemini watching the
-  video directly").
+- **`degraded`** — what did not fully work, in plain words. A complete read can carry a
+  note here too, so a non-empty list does not by itself mean that something is missing:
+  read the line.
   It exists because a digest once returned a well-formed, completely empty result
   during a provider outage and was cached for thirty days.
 
@@ -554,17 +554,17 @@ Checked against real posts, not documentation.
 | Platform | Status |
 |---|---|
 | Xiaohongshu 小红书 | Works — image notes and video notes, no login needed |
-| Douyin 抖音 | Works — video posts and image notes (图文), through Douyin's own embed player |
-| Weibo 微博 | Works (since 2026-11-01) — text, photos, video, counts, top comments, through Weibo's own visitor page; posts only followers can see are refused, not charged |
+| Douyin 抖音 | Works — public video posts and image notes (图文), with no login; a post that cannot be read is not charged |
+| Weibo 微博 | Works (since 2026-11-01) — text, photos, video, counts, top comments, with no login; posts only followers can see are refused, not charged |
 | WeChat 公众号 articles | Works — the full article, every image read |
-| Bilibili | Works (since 2026-10-24) — videos and b23.tv short links, through Bilibili's own embed player |
+| Bilibili | Works (since 2026-10-24) — public videos and b23.tv short links, with no login; a video that cannot be read is not charged |
 | Hongguo 红果短剧 | Works (since 2026-11-15) — a drama page (`hongguoduanju.com/detail?series_id=…`): synopsis, tags, episodes, score and raters, likes, saves, heat, rank and the top viewer reviews. Episode players are answered with the browser-extension route, never fetched (robots.txt disallows them), not charged. What is winning: [English](https://linkdigest.dev/hongguo-short-drama-trends?ref=github-mcp) · [中文](https://linkdigest.dev/zh/hongguo-duanju-ticai?ref=github-mcp) |
-| Toutiao 今日头条 | Works (since 2026-11-20) — articles (`toutiao.com/article/<id>/`) and videos (`/video/<id>/`), read in a browser with no login: title, publisher, date, the full text and every image for an article; a timed transcript for a video. A `/group/` or `/item/` share link is read through its article address, since Toutiao's robots.txt disallows the share forms. 微头条 (`/w/`), columns and live pages are not read, not charged |
+| Toutiao 今日头条 | Works (since 2026-11-20) — articles (`toutiao.com/article/<id>/`) and videos (`/video/<id>/`), with no login: title, publisher, date, the full text and every image for an article; a timed transcript for a video. A `/group/` or `/item/` share link is read through its article address, since Toutiao's robots.txt disallows the share forms. 微头条 (`/w/`), columns and live pages are not read, not charged |
 | 小宇宙 / Apple Podcasts | Works (since 2026-10-29) — episode transcripts |
 | TikTok | Works — short links resolve. Rate-limits under load |
 | YouTube | Works — native captions where published, otherwise a watched transcript |
 | X | Works — posts with video or images |
-| Instagram | Works (since 2026-10-24) — reels, and photo posts through Instagram's embed page (a carousel reads its first slide) |
+| Instagram | Works (since 2026-10-24) — public reels and photo posts (a carousel reads its first slide) |
 | Web pages / articles | Works — readable article text, title, author, date |
 | Kuaishou 快手 | Works (since 2026-12-05) — videos (transcript, on-screen text, counts) and, since 2026-12-08, image posts (图集) |
 | **Zhihu** | **Not read yet** |

@@ -54,4 +54,4 @@ LinkDigest 在 Dify 插件市场上有现成插件，ID 是 **`jcaiagent7143-ui/
 - 链接读不了（422）：删帖、私密账号或需要登录，消息写明原因。
 - Key 无效（401）：去 <https://linkdigest.dev/signin?ref=github-dify-example&next=/app/keys> 重新创建。
 
-B站视频从 2026-10-24 起可读（走 B 站自己的嵌入播放器）。完整的平台列表见仓库首页的 [README.zh-CN.md](../../README.zh-CN.md#平台支持)。
+B站的公开视频从 2026-10-24 起可读，不用登录。完整的平台列表见仓库首页的 [README.zh-CN.md](../../README.zh-CN.md#平台支持)。

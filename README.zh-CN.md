@@ -422,7 +422,7 @@ clawhub install jackchew7143/linkdigest-xhs-note-ocr
 
 - `transcript` 是 `[{t, text}]`。平台自带字幕（YouTube 等）按句带时间；语音识别的逐字稿（抖音等）目前按段返回：170 秒以内的视频是一整段（`t` 为 0），更长的每 170 秒左右一段。想知道内容大概出现在第几秒，看 `on_screen`（画面文字，按关键帧标 ≈）和拆解里的节拍。
 - `transcript_source`：`native_captions`（平台自带字幕，准确）、`asr`（语音识别）、`gemini_video`（没有字幕的 YouTube 视频由 Gemini 看视频写出逐字稿和时间）或 `none`。拿 ASR 的结果去引用数字或人名时，最好说明来源。
-- `degraded`：哪里没读全，用一句话写明；也会记下这次是怎么读完整的（比如 read via oEmbed、read by Gemini watching the video directly），所以不为空不一定是没读全。
+- `degraded`：哪里没读全，用一句话写明。读完整的结果有时也带一条说明，所以不为空不一定是没读全，看那句话写了什么。
 
 ### 为什么不能自己抓
 

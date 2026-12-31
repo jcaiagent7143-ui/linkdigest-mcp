@@ -69,11 +69,11 @@ One Douyin creator in (profile link, one of their video links, or their Douyin n
 | YouTube | native captions where published, otherwise a watched transcript |
 | X | posts with video or images |
 | Web pages | article text and metadata |
-| Bilibili | videos and b23.tv short links, through Bilibili's own embed player (since 2026-10-24) |
-| Instagram | reels and video posts; photo posts read from Instagram's own embed page (a carousel gives its first slide) |
+| Bilibili | public videos and b23.tv short links, no login needed (since 2026-10-24) |
+| Instagram | public reels, video posts and photo posts (a carousel gives its first slide) |
 | Weibo | posts with their text, counts, the text in images, a video's speech and top comments |
 | Hongguo | drama pages (hongguoduanju.com/detail?series_id=…): synopsis, tags, episodes, rating, likes / saves / heat, rank label, filing number and top reviews. A player link (/player/<series_id>) reads as the drama; an episode's tracks are encrypted, so play one in a browser and read it with the extension |
-| Toutiao | articles and videos read in a browser with no login; a /group/ or /item/ share link is read through its article form, the only form Toutiao's robots.txt allows; its short-post form (/w/) is not read |
+| Toutiao | articles and videos, no login needed; a /group/ or /item/ share link is read through its article form, the only form Toutiao's robots.txt allows; its short-post form (/w/) is not read |
 | WeChat articles | mp.weixin.qq.com/s/… Official Account articles |
 | Podcasts | Xiaoyuzhou and Apple Podcasts episodes, transcribed |
 

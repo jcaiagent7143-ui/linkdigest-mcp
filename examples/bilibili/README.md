@@ -50,7 +50,7 @@ python3 bili2notes.py "https://www.bilibili.com/video/BV1JE411g7XF?p=2" --parts 
 - **不是离线工具**：读取发生在 LinkDigest 的服务器上，你的链接会发给 `linkdigest.dev`。
 - **大会员专享、付费、私密、已删除的视频读不了**：服务端会说明原因，不扣积分。
 - **不抓 UP 主主页或合集**：`--parts` 只读同一个视频自己的分 P。
-- 服务端打开 B站 播放器页面时会经过住宅网络出口，做法写在 [数据来源与合规](https://linkdigest.dev/zh/shuju-laiyuan)。
+- 只读公开的视频，不用登录，也不要你的 Cookie；哪些链接会读、内容保留多久，见 [数据来源与合规](https://linkdigest.dev/zh/shuju-laiyuan)。
 
 想完全在本机跑、不依赖任何服务：用 `yt-dlp` 取音频再用 Whisper / faster-whisper 转写，或者看开源项目 Bili2Text。代价是要自己装环境、等转写；好处是不花钱、不出本机。
 
@@ -90,7 +90,6 @@ points, 527 transcript lines, of which the sample keeps the first 12).
 - The outline exists for transcripts of 8 minutes or more; results cached before 2026-11-10 do not carry one.
 
 What it does not do: it does not download video; it is not offline (the link is sent to `linkdigest.dev`, which reads
-it — Bilibili's player page is opened through a residential exit, see
-[data sourcing](https://linkdigest.dev/data-sourcing)); member-only, paid, private or deleted videos are refused
-without charge; it never crawls an uploader's profile or a collection. For a fully local route, use `yt-dlp` with
+it, public videos only and with no login: [data sourcing](https://linkdigest.dev/data-sourcing)); member-only, paid,
+private or deleted videos are refused without charge; it never crawls an uploader's profile or a collection. For a fully local route, use `yt-dlp` with
 Whisper / faster-whisper, or the open-source Bili2Text.

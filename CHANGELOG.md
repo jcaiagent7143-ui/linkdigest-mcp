@@ -102,7 +102,7 @@ linkdigest.dev changes independently; its prices are in the README.
 - The hosted service has had device login since 2026-12-11 (RFC 8628 style): an agent with no key calls
   `POST /api/v1/device/code`, the person approves a 6-digit code at linkdigest.dev/device, and
   `POST /api/v1/device/token` hands the agent its key once. `llms-install.md`, both READMEs and the PyPI README say so.
-- Since 2026-12-15 a `not_served` answer (422: the platform declined that one post, e.g. Douyin's embed player)
+- Since 2026-12-15 a `not_served` answer (422: the platform declined that one post, e.g. a Douyin video that plays only in its own app)
   carries `sample_url`, a post of the same platform already read (0 credits), plus `sample_note` / `sample_note_zh`.
   In the week before, 8 accounts' agents had used one removed Douyin video as their first test link.
   `js/README.md` names `body.sample_url` on `UnreadableLinkError`.

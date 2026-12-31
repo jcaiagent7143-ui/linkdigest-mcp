@@ -1,7 +1,7 @@
 """`linkdigest capture <video-file>`: read a video you already have.
 
-Douyin's embed player serves most links again (2026-10-21), but a post it will
-not serve answers 503 `platform_refused`. A video saved from the app (分享 →
+Most public Douyin links are read from the link alone, but a post that Douyin does
+not show outside its app answers `not_served`. A video saved from the app (分享 →
 保存本地) can be read anywhere: this command extracts its sound and a few
 frames on THIS machine and sends only those to `POST /api/v1/capture`. The
 video itself is never uploaded.
