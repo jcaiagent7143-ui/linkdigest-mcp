@@ -3,6 +3,14 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-31 — skill x-daily-digest 1.0.1: in English too
+
+- `scripts/x_daily.py --lang en`: every heading, message and help line in English. The posts stay as they were written.
+- `skills/x-daily-digest/README.md`: what the skill does, how to set it up, its options, its rules and its cost, in English.
+- A key that reached its own monthly limit is named as that, and no longer as missing credits. A post that the list shows only in part is marked.
+- The first run is made with `--new` as well, so the next morning does not bring the same posts again (`SKILL.md`).
+- `tests/test_x_daily.py`: with `--lang en` no Chinese character is left in the file, in any message or in `--help`.
+
 ## 2026-12-31 — skill x-daily-digest: your own list of X accounts, read once a day
 
 - `skills/x-daily-digest`: a list of accounts goes in, one Markdown file comes out with every post of the last 24 hours in

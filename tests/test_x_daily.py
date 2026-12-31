@@ -7,6 +7,8 @@ import json
 import os
 import pathlib
 import ssl
+import subprocess
+import sys
 import tempfile
 import threading
 import unittest
@@ -303,6 +305,84 @@ class DailyDigest(unittest.TestCase):
         self.assertEqual(self.asked, [[x("alice")], [older]])  # asked for once, not again and again
         self.assertEqual(self.given(9), [1])
         self.assertIn("- @alice更早的帖子：积分不够，没读", self.text())
+
+    def test_everything_it_says_in_english(self):
+        """2026-12-31: English posts led to a page and a program that spoke Chinese only. With --lang en not one Chinese character is left."""
+        gap = {"degraded": ["Posts that start a thread of the account's own may be missing from this page; its other posts are all here."]}
+        both = "X showed us no posts for @nobody9: check it. You were not charged. X 没有给出 @nobody9 的帖子：请核对用户名。没有扣费。"
+        listed = self.home / "accounts.txt"
+        listed.write_text("alice, bob\ncarol # writes models\ndan\nnobody9\nerin\nfay\nwhat?\n", encoding="utf-8")
+        older = x("alice") + "?older=c1"
+        code = self.run_it({
+            x("alice"): page("alice", [post(9, 2, quoted="@bob: his words"), post(8, 3, by="carol"), post(7, 4, kind="images", images=2), post(6, 5, kind="video", views=1)], older),
+            x("bob"): page("bob", [post(5, 50, by="bob")]),
+            x("carol"): {**page("carol", [post(4, 2, by="carol"), post(3, 50, by="carol")]), **gap},
+            x("dan"): {**page("dan", [post(2, 50, by="dan")]), **gap},
+            x("nobody9"): {"error_code": "unreadable", "error": both},
+            x("erin"): {"error_code": "insufficient_credits", "error": "not enough"},
+            x("fay"): {"error_code": "unreadable", "error": ""},
+        }, "--file", str(listed), "--lang", "en", "--new", left=0)
+        self.assertEqual(code, 4)
+        said = self.text()
+        for line in ("The last 24 hours. 7 accounts, 2 with something new, 5 posts. Times are this computer's.", "## Alice (@alice), 4 posts, older ones not read yet",
+                     "## Carol (@carol), 1 post, one or two may be missing (the list came incomplete this time)", ">> quoting @bob: his words", "(2 pictures)",
+                     "12,000 likes, 0 replies, 3 reposts  <https://x.com/alice/status/9>", "12,000 likes, 0 replies, 3 reposts, 1 view  <https://x.com/alice/status/6>",
+                     "## Nothing new", "@bob", "@dan", "- @nobody9: X showed us no posts for @nobody9: check it. You were not charged.", "- @erin: not enough credits, not read", "- @fay: it was not read"):
+            self.assertIn(line, said.splitlines())
+        self.assertIn(", repost of @carol", said)
+        for line in ("reading 7 accounts…", 'skipped "what?": not an X account', "5 new posts, 4 credits used, 0 left.", "with --pages 3 gets them", "Top up: https://linkdigest.dev/pricing"):
+            self.assertIn(line, self.err)
+        words = [said, self.err]
+        self.run_it({x("alice"): page("alice", [post(9, 2)], older), older: page("alice", [post(1, 40)])}, "alice", "--lang", "en", "--new", "--pages", "2")
+        words += [self.text(), self.err]
+        self.assertIn("Since the last run. 1 account, 0 with something new, 0 posts.", self.text())
+        self.assertIn("reading older posts of 1 account…", self.err)
+        for arguments, more in ((("alice", "--pages", "0"), {}), ((), {}), (("--file", "none.txt"), {}), (("alice",), {"key": ""}), (("alice", "--timeout", "1"), {"slow": 1.1}),
+                                (("alice",), {"first": [(402, {"error": "no credits", "error_zh": "积分不够", "next": "open this", "next_zh": "打开这个链接"}, {})]})):
+            self.assertNotEqual(self.run_it({x("alice"): None}, *arguments, "--lang", "en", **more), 0)
+            words.append(self.err)
+        self.assertIn("no credits\nopen this", self.err)
+        (self.home / ".x-daily.json").write_text("{half", encoding="utf-8")
+        self.run_it({x("alice"): page("alice", [])}, "alice", "--new", "--lang", "en")
+        (self.home / ".x-daily.json.lock").touch()
+        words.append(self.err)
+        self.run_it({}, "alice", "--new", "--lang", "en")
+        words.append(self.err)
+        for told in words:
+            self.assertNotRegex(told, r"[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]")
+
+    def test_a_keys_own_limit_and_a_shortened_post(self):
+        """2026-12-31 (Codex 107): a key at its monthly cap was told to buy credits, which would not have helped; a post the list cuts was handed over as whole."""
+        cap = {"error_code": "quota_exceeded", "error": "this key's monthly cap of 50 credits is used up"}
+        self.assertEqual(self.run_it({x("alice"): page("alice", [post(9, 2)]), x("bob"): cap}, "alice", "bob"), 4)
+        self.assertIn("- @bob：这个 API Key 的每月上限用完了，没读", self.text())
+        self.assertIn("把上限改高，或换一个 Key", self.err)
+        self.assertNotIn("/pricing", self.err)
+        self.assertEqual(self.run_it({x("bob"): cap}, "bob", "--lang", "en"), 4)
+        self.assertIn("- @bob: this API key's own monthly limit is used up, not read", self.text())
+        self.assertIn("Raise the limit or use another key", self.err)
+        self.assertEqual(self.run_it({x("bob"): {**cap, "error": "the remaining allowance was shared among the links before this one"}}, "bob", "--lang", "en"), 4)
+        self.assertIn("- @bob: not enough credits, not read", self.text())
+        note = {"degraded": ['A post on this page that ends in "…" goes on: read that post\'s own link for all of it. 这一页里以「…」结尾的帖子后面还有内容，读那条帖子自己的链接就有全文。']}
+        cut = [{**post(9, 2), "text": "It begins like this…"}, post(8, 3)]
+        self.run_it({x("alice"): {**page("alice", cut), **note}}, "alice")
+        self.assertEqual(self.text().count("（后面还有，这一页只给了开头。读这条帖子自己的链接就有全文）"), 1)
+        self.run_it({x("alice"): {**page("alice", cut), **note}}, "alice", "--lang", "en")
+        self.assertIn("> It begins like this…\n\n(this is only its beginning: read this post's own link for the rest)\n", self.text())
+        self.run_it({x("alice"): page("alice", cut)}, "alice")
+        self.assertNotIn("后面还有", self.text())  # a writer's own three dots
+
+    def test_help_and_refusals_in_the_language_of_the_run(self):
+        def told(*arguments):
+            return subprocess.run([sys.executable, str(SCRIPT), *arguments], capture_output=True, text=True, encoding="utf-8", env={**os.environ, "COLUMNS": "200"})
+        self.assertNotRegex(told("--lang", "en", "--help").stdout, r"[\u3000-\u303f\u4e00-\u9fff\uff00-\uffef]")
+        self.assertIn("帖子原文不变", told("--help").stdout)
+        self.assertEqual(told("alice", "--lang").returncode, 2)
+        self.assertEqual(told("alice", "--lang", "fr").returncode, 2)
+        self.run_it({x("alice"): {"error_code": "unreadable", "error": "只有中文。"}}, "alice", "--lang", "en")
+        self.assertIn("- @alice: it was not read", self.text())
+        self.run_it({}, "alice", "--lang", "en", first=[(402, {"error_zh": "积分不够"}, {})])
+        self.assertEqual(self.err.splitlines()[-1], "HTTP 402")
 
     def test_refusals_and_waits(self):
         for status, code in ((401, 3), (402, 4)):
