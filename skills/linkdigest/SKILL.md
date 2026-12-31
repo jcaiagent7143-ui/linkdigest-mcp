@@ -12,8 +12,8 @@ rather than HTML, and the server answers with an app-download shell or a login
 wall. On Xiaohongshu that shell is an app page whose `<title>` is the site's
 slogan and which holds none of the note.
 
-This tool resolves the link, fetches the media with a warmed session, transcribes
-the audio, describes and OCRs every image, and hands back text.
+This tool opens the link, writes down what is said, reads the words on the picture,
+describes every image, and hands back text.
 
 ## When to use it
 
@@ -67,8 +67,8 @@ to two minutes; a YouTube video with captions about two and a half.
 
 ## What comes back
 
-`platform`, `author`, `title`, `posted_at`, `caption`, `transcript` (`{t, text}`;
-per line for platform captions, per ~170 s segment for speech recognition),
+`platform`, `author`, `title`, `posted_at`, `caption`, `transcript` (`{t, text, approx}`,
+one sentence each, `approx` true when the second is an estimate),
 `ocr_text`, `on_screen` (`{t, text}`, approximate times), `images`
 (`{description, ocr}` per image), `key_points`, `stats`, `tags`, `source_url`,
 `transcript_source`, `degraded` — plus `breakdown` and `translation` when asked for.

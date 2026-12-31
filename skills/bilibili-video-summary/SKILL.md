@@ -1,7 +1,7 @@
 ---
 name: bilibili-video-summary
 description: "B站视频总结 / Bilibili video summary. 用户发来 B 站视频（BV 号、bilibili.com/video 链接、b23.tv 短链或分享文字），想知道「这个视频讲了什么」「值不值得看」「结论是什么」时使用。先给一段话的总结和几条要点，每条要点附它依据的原话（口播的带时间，画面上的注明画面），可以核对，不是凭标题猜。不登录 B 站、不要 Cookie、不下载视频；读不了不扣费。1 分钟视频 2 积分，之后每分钟 1 积分。需要 LinkDigest API Key（注册送 5 积分，不用绑卡）。"
-version: 1.0.6
+version: 1.0.7
 homepage: https://linkdigest.dev/zh/bilibili-ai-zongjie?ref=skill-bilibili-video-summary
 metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/app/keys 创建"}]}}
 required_environment_variables:
@@ -33,7 +33,7 @@ An agent that is handed a Bilibili link usually can't open it (the site answers 
 ## What the read contains
 
 - Title, uploader, description and today's view, like and coin counts.
-- Transcript timed by segment: the uploader's subtitles when present, otherwise speech recognition.
+- Transcript timed sentence by sentence: the uploader's subtitles when present, otherwise speech recognition.
 - Text seen on screen (slides, captions, product names) from sampled frames.
 - Key points written from what was read, with `key_point_support`: for each point, the quote it rests on (from the transcript, the frames or the on-screen text) and `verified: true` when that quote was found word for word. Present an unverified quote as approximate, or leave it out.
 

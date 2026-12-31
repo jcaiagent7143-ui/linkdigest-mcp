@@ -121,11 +121,12 @@ reading engine is not open source.
 
 ## Recent updates
 
-- **2026-11-28 · Video reads are faster.** A step before speech recognition decoded the whole picture just to check for silence; the check now rides on the audio-extraction pass. The same 2:22 Douyin video, read on the live service: 107 s before, 27 to 40 s after (four reads). Our measured read times by platform and video length are on [this page](https://linkdigest.dev/zh/shipin-zhuanwenzi-tai-man?ref=github-mcp) (Chinese).
-- **2026-11-28 · Xiaohongshu creator profiles.** A profile link (`xiaohongshu.com/user/profile/…`) now reads as the profile: the creator's card (name, ID, bio, the follower and likes-and-saves figures as Xiaohongshu rounds them) and the notes on the page's first screen, each with its title, type, pinned flag and like, save and comment counts. 1 credit. Xiaohongshu gives a signed-out visitor no links to those notes, so none are listed; a note is still read from its own share link.
+- **2026-12-31 · X in full.** A post comes with the rest of its thread, its long text to the last word, the first replies and the post it quotes; an article comes whole; an account's address (`x.com/<name>`) gives its newest posts, each with its whole text and counts. Many accounts on one page a day: the [`x-daily-digest`](skills/x-daily-digest) skill.
+- **2026-12-31 · A plugin for DeepSeek Harness** that signs in with your browser, no key to paste: see [DeepSeek Harness](https://linkdigest.dev/zh/ai-agent/deepseek?ref=github-mcp) (Chinese).
+- **2026-12-28 · 100 links in one batch** once credits were bought, and a public Bilibili favourites folder or course as one batch.
+- **2026-12-26 · Every sentence with its second.** `transcript` comes one sentence per line; in a full read of a video that prints subtitles 88% of the lines are within one second and 98% within two. Names and terms are written the way the creator writes them on the picture.
+- **2026-12-26 · 20,000 credits for apps** ($109 / ¥780), with 180 new reads an hour.
 - **2026-11-28 · A warning before the credits run out.** A successful read carries `low_balance: true` and the pay links once what is left pays for fewer than three more reads of the same size, so an agent can tell its user before a run stops at a 402.
-- **2026-11-27 · Bilibili counts.** `stats.plays` is filled on Bilibili reads (it was fetched and dropped before), and `stats.coins` and `stats.danmaku` are new.
-- **2026-11-27 · A 750-credit pack** (¥108 / $15), between 250 and 2,000 at the same price per credit.
 
 ## Measured, not claimed
 
@@ -331,7 +332,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | --- | --- |
 | `bilibili-video-to-text` | B站视频总结 / 转文字: a Bilibili video (BV link or b23.tv) as a timed transcript, on-screen text and key points |
 | `kuaishou-video-to-text` | 快手视频转文字 / 文案提取: a Kuaishou video (v.kuaishou.com share link or short-video page) as a timed transcript, on-screen text, key points and likes / views / comments |
-| `bilibili-subtitle-text` | B站字幕提取: a Bilibili video's spoken words only (uploader subtitles or speech recognition), timed by segment, 1 credit per 2 minutes |
+| `bilibili-subtitle-text` | B站字幕提取: a Bilibili video's spoken words only (uploader subtitles or speech recognition), timed sentence by sentence, 1 credit per 2 minutes |
 | `bilibili-video-summary` | B站视频总结: a summary and key points of a Bilibili video, each point with the quote it rests on |
 | `bilibili-course-notes` ★ | B站网课笔记: a lecture or a whole 分P course as Markdown notes — timed outline, key points with quotes, `[mm:ss]` transcript, one file per part |
 | `video-to-mindmap` | 视频转思维导图: a long video's timed outline as markmap Markdown (branches with start–end times) |
@@ -341,7 +342,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | `douyin-video-to-text` ★ | 抖音视频转文字: a Douyin video's spoken words, on-screen text, chapters |
 | `douyin-creator-card` | 抖音博主主页信息: a Douyin creator's public profile from the app's profile share link (name, bio, follower / like / post counts, 抖音号, IP location) and the list of their posts, most liked first |
 | `douyin-video-summary` ★ | 抖音视频总结: what a Douyin video says, as a paragraph and key points, each with the line of speech (and its time) it rests on |
-| `douyin-subtitle-text` | 抖音字幕提取 / 口播文案: only the spoken words of a Douyin video, timed by segment; the cheapest read (speech only) |
+| `douyin-subtitle-text` | 抖音字幕提取 / 口播文案: only the spoken words of a Douyin video, timed sentence by sentence; the cheapest read (speech only) |
 | `video-to-notes` ★ | 视频转笔记: a knowledge video (Douyin, Bilibili, Xiaohongshu, YouTube, TikTok) as study notes — points with quotes and times, the figures and terms to check, the steps it gives; one creator's many videos into notes plus an index |
 | `douyin-search-to-text` | 抖音搜索转文字: search Douyin by topic, then read the videos you pick |
 | `bilibili-search-to-text` | B站搜索转文字: search Bilibili by topic, read the videos you pick as timed transcripts (speech only by default), and compare them on one page with checked quotes |
@@ -544,8 +545,6 @@ Two are worth knowing about:
 - **`degraded`** — what did not fully work, in plain words. A complete read can carry a
   note here too, so a non-empty list does not by itself mean that something is missing:
   read the line.
-  It exists because a digest once returned a well-formed, completely empty result
-  during a provider outage and was cached for thirty days.
 
 ## Platforms
 
@@ -558,12 +557,12 @@ Checked against real posts, not documentation.
 | Weibo 微博 | Works (since 2026-11-01) — text, photos, video, counts, top comments, with no login; posts only followers can see are refused, not charged |
 | WeChat 公众号 articles | Works — the full article, every image read |
 | Bilibili | Works (since 2026-10-24) — public videos and b23.tv short links, with no login; a video that cannot be read is not charged |
-| Hongguo 红果短剧 | Works (since 2026-11-15) — a drama page (`hongguoduanju.com/detail?series_id=…`): synopsis, tags, episodes, score and raters, likes, saves, heat, rank and the top viewer reviews. Episode players are answered with the browser-extension route, never fetched (robots.txt disallows them), not charged. What is winning: [English](https://linkdigest.dev/hongguo-short-drama-trends?ref=github-mcp) · [中文](https://linkdigest.dev/zh/hongguo-duanju-ticai?ref=github-mcp) |
-| Toutiao 今日头条 | Works (since 2026-11-20) — articles (`toutiao.com/article/<id>/`) and videos (`/video/<id>/`), with no login: title, publisher, date, the full text and every image for an article; a timed transcript for a video. A `/group/` or `/item/` share link is read through its article address, since Toutiao's robots.txt disallows the share forms. 微头条 (`/w/`), columns and live pages are not read, not charged |
+| Hongguo 红果短剧 | Works (since 2026-11-15) — a drama page (`hongguoduanju.com/detail?series_id=…`): synopsis, tags, episodes, score and raters, likes, saves, heat, rank and the top viewer reviews. Episode players are read with the browser extension in your own browser. What is winning: [English](https://linkdigest.dev/hongguo-short-drama-trends?ref=github-mcp) · [中文](https://linkdigest.dev/zh/hongguo-duanju-ticai?ref=github-mcp) |
+| Toutiao 今日头条 | Works (since 2026-11-20) — articles (`toutiao.com/article/<id>/`) and videos (`/video/<id>/`), with no login: title, publisher, date, the full text and every image for an article; a timed transcript for a video. `/group/` and `/item/` share links work too. 微头条 (`/w/`), columns and live pages are not read, not charged |
 | 小宇宙 / Apple Podcasts | Works (since 2026-10-29) — episode transcripts |
-| TikTok | Works — short links resolve. Rate-limits under load |
+| TikTok | Works — videos, short links too |
 | YouTube | Works — native captions where published, otherwise a watched transcript |
-| X | Works — posts with video or images |
+| X | Works — a post whole, with the rest of its thread and the first replies; articles whole; video posts in full. An account's address (`x.com/<name>`) gives its newest posts |
 | Instagram | Works (since 2026-10-24) — public reels and photo posts (a carousel reads its first slide) |
 | Web pages / articles | Works — readable article text, title, author, date |
 | Kuaishou 快手 | Works (since 2026-12-05) — videos (transcript, on-screen text, counts) and, since 2026-12-08, image posts (图集) |
@@ -579,18 +578,19 @@ Measured, not estimated:
 
 - Already-digested link: about **1 second** — anything anyone has run before is
   cached, and cached links are free
-- Xiaohongshu note with images: **1–2 minutes**
-- YouTube video with captions: about **2.5 minutes**
+- A new link, the middle one of real reads (30 days to 2026-12-25): Xiaohongshu **20 s**,
+  YouTube **22 s**, WeChat articles **25 s**, Bilibili **37 s**, Douyin **44 s**. Longer videos take longer
 
 ## Notes
 
-- Speech is transcribed with Qwen3-ASR. It was kept over whisper-large-v3-turbo
-  after a side-by-side on the same clips, where Whisper misheard Mandarin
-  (创业 → 创意, 900人 → 酒派人).
-- `transcript` is `[{t, text}]`. Platform captions are timed per line. Speech
-  recognition currently returns one segment per ~170 s of audio (a single
-  segment at `t: 0` for a shorter clip); `on_screen` carries approximate,
-  keyframe-level times.
+- Speech to text, measured letter by letter against the subtitles creators print on their own
+  videos: Douyin 96.3%, Xiaohongshu 96.6%, Bilibili 95.3% the same (2026-12-26;
+  [how it was measured](https://linkdigest.dev/zh/douyin-zhuanwenzi-zhunquelv?ref=github-mcp), in Chinese).
+- `transcript` is `[{t, text, approx}]`, one sentence each, `t` the second it starts. In a full
+  read of a video that prints subtitles 88% of the lines are within one second and 98% within two
+  (341 lines of open Douyin videos, 2026-12-26); `approx: true` marks an estimate. For an `.srt`
+  file a cue starts at its sentence's `t` and ends at the next one's. `on_screen` carries
+  approximate times.
 - Media is never stored or served. It is processed in a temporary directory
   deleted before the request returns; only the text digest is kept.
 - A blocked or removed post returns an error, not a description of the error page.

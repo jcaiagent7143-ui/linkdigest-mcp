@@ -77,8 +77,8 @@ dsh plugin --profile web add github:jcaiagent7143-ui/linkdigest-mcp
 | **B站** | `bilibili.com/video/BV…`（`?p=N` 读第 N P）、`b23.tv` | 带时间的逐字稿和画面文字，不依赖 CC 字幕；标题、UP 主、播放 / 点赞等数据 |
 | **公众号** | `mp.weixin.qq.com/s/…` | 正文（保留小标题、列表和链接的 Markdown）、公众号名、发布时间、每张配图的描述和文字 |
 | **微博** | 微博正文链接 | 正文、转评赞、配图和视频、话题、分享页显示的热评 |
-| **红果短剧** | `hongguoduanju.com/detail?series_id=…` 剧详情页 | 简介、标签、集数、评分和评分人数、点赞、收藏、热度、榜单名次、观众剧评（可做洞察和多部对比）；剧集播放页不由服务器读取，用浏览器插件在你自己的浏览器里读，不扣费。[红果短剧现在什么题材火](https://linkdigest.dev/zh/hongguo-duanju-ticai?ref=github-mcp) |
-| **今日头条** | `toutiao.com/article/<编号>/`、`/video/<编号>/`，以及 App 分享的 `/group/`、`/item/` 链接 | 文章：标题、作者、发布日期、正文全文、每张配图的描述和文字；视频：带时间的口播逐字稿和画面文字。分享链接只用来取编号，实际请求文章地址（头条的 robots.txt 不允许访问分享地址）。[今日头条文案提取](https://linkdigest.dev/zh/toutiao-wenan-tiqu?ref=github-mcp) |
+| **红果短剧** | `hongguoduanju.com/detail?series_id=…` 剧详情页 | 简介、标签、集数、评分和评分人数、点赞、收藏、热度、榜单名次、观众剧评（可做洞察和多部对比）；剧集播放页用浏览器插件在你自己的浏览器里读。[红果短剧现在什么题材火](https://linkdigest.dev/zh/hongguo-duanju-ticai?ref=github-mcp) |
+| **今日头条** | `toutiao.com/article/<编号>/`、`/video/<编号>/`，以及 App 分享的 `/group/`、`/item/` 链接 | 文章：标题、作者、发布日期、正文全文、每张配图的描述和文字；视频：带时间的口播逐字稿和画面文字。[今日头条文案提取](https://linkdigest.dev/zh/toutiao-wenan-tiqu?ref=github-mcp) |
 
 不带 Key 时，每个访问者可以读一条没人读过的新链接（预览）。请用 App 里复制的真实分享链接，不要自己编：编出来的编号会被拒绝，并返回一条可以试的 `sample_url`。AI 助手没有 Key 时也可以自己申请：`POST https://linkdigest.dev/api/v1/device/code`，把 6 位验证码给用户，用户在 [linkdigest.dev/device](https://linkdigest.dev/device) 登录并点「确认」，再轮询 `POST /api/v1/device/token` 拿到 Key（步骤和脚本见 [llms-install.md](llms-install.md)）。
 
@@ -287,10 +287,10 @@ gemini mcp add -s user --transport http \
 
 | 技能 | 做什么 |
 | --- | --- |
-| `bilibili-video-to-text` | B站视频总结 skill：BV 链接或 b23.tv 短链 → 分段带时间的逐字稿、画面上的字、要点 |
-| `kuaishou-video-to-text` | 快手视频转文字 / 文案提取：v.kuaishou.com 分享链接或 short-video 页面 → 分段带时间的逐字稿、画面上的字、要点，附点赞、播放、评论、分享数 |
-| `bilibili-search-to-text` | B站搜索转文字：按话题搜 B站视频，挑几条读成分段带时间的口播逐字稿（默认只读口播，最省），再写成一页对比，每个例子附核对过的原话 |
-| `bilibili-subtitle-text` | B站字幕提取：只读口播（有 UP 主字幕用字幕，没有就语音识别），分段带时间，每 2 分钟 1 积分 |
+| `bilibili-video-to-text` | B站视频总结 skill：BV 链接或 b23.tv 短链 → 逐句带时间的逐字稿、画面上的字、要点 |
+| `kuaishou-video-to-text` | 快手视频转文字 / 文案提取：v.kuaishou.com 分享链接或 short-video 页面 → 逐句带时间的逐字稿、画面上的字、要点，附点赞、播放、评论、分享数 |
+| `bilibili-search-to-text` | B站搜索转文字：按话题搜 B站视频，挑几条读成逐句带时间的口播逐字稿（默认只读口播，最省），再写成一页对比，每个例子附核对过的原话 |
+| `bilibili-subtitle-text` | B站字幕提取：只读口播（有 UP 主字幕用字幕，没有就语音识别），逐句带时间，每 2 分钟 1 积分 |
 | `bilibili-video-summary` | B站视频总结：一段话总结 + 几条要点，每条附它依据的原话 |
 | `bilibili-course-notes` ★ | B站网课笔记 skill：一节课或整套分P 课程 → Markdown 笔记（带时间的大纲、附原话的要点、`[mm:ss]` 逐字稿，每 P 一个文件） |
 | `video-to-mindmap` | 视频转思维导图 skill：长视频的带时间大纲 → markmap 能画的 Markdown（分支标起止时间） |
@@ -300,7 +300,7 @@ gemini mcp add -s user --transport http \
 | `douyin-video-to-text` ★ | 抖音文案提取 skill：口播逐字稿、画面字幕、章节、要点、点赞评论数 |
 | `douyin-creator-card` | 抖音博主主页信息：主页分享链接 → 粉丝数、获赞、作品数、简介、抖音号、IP 属地，加上 TA 的作品列表（按点赞排，带链接） |
 | `douyin-video-summary` ★ | 抖音视频总结：一段话总结 + 几条要点，每条附口播里对应的原话和时间 |
-| `douyin-subtitle-text` | 抖音字幕提取 / 口播文案：只读视频里说的话，分段带时间，只读口播所以最省 |
+| `douyin-subtitle-text` | 抖音字幕提取 / 口播文案：只读视频里说的话，逐句带时间，只读口播所以最省 |
 | `video-to-notes` ★ | 视频转笔记：知识类视频（抖音、B站、小红书、YouTube、TikTok）→ 学习笔记（要点附原话和时间、要核对的数字和名词、能照着做的步骤）；一位博主的很多条视频逐条成笔记再汇总目录 |
 | `linkdigest-video-transcript` ★ | 抖音 / 小红书 / TikTok / YouTube / B站视频转文字（口播逐字稿 + 画面文字） |
 | `linkdigest-youtube-summary` ★ | YouTube 视频总结和带时间戳的逐字稿，可译成中文 |
@@ -411,7 +411,7 @@ clawhub install jackchew7143/linkdigest-xhs-note-ocr
 |---|---|
 | **小红书图文** | 每张图的描述和**图上文字（OCR）**——很多笔记的正文是写在图里的；正文、话题标签、点赞 / 评论 / 收藏 / 分享 |
 | **小红书视频笔记** | 逐字稿、画面文字 |
-| **抖音视频** | **完整逐字稿**（Qwen3-ASR 转写）；**画面里的字带大致时间**（按关键帧取帧，标 ≈，误差几秒）；互动数据 |
+| **抖音视频** | **逐句带时间的完整逐字稿**；**画面里的字带大致时间**（标 ≈，误差几秒）；互动数据 |
 | **抖音图文** | 每张图的描述和图上文字 |
 | **爆款拆解**（`breakdown: true`，+1 积分） | 开头钩子（说的话、屏幕上的字都逐字引用）、带时间的结构节拍、标题公式、封面文字、行动号召、目标人群、4–8 步可复用模板、二创方向、这次看不到的信息 |
 | TikTok、YouTube、X、普通网页 | 逐字稿 / 字幕、画面文字、图片描述、正文 |
@@ -420,7 +420,7 @@ clawhub install jackchew7143/linkdigest-xhs-note-ocr
 
 几个值得留意的地方：
 
-- `transcript` 是 `[{t, text}]`。平台自带字幕（YouTube 等）按句带时间；语音识别的逐字稿（抖音等）目前按段返回：170 秒以内的视频是一整段（`t` 为 0），更长的每 170 秒左右一段。想知道内容大概出现在第几秒，看 `on_screen`（画面文字，按关键帧标 ≈）和拆解里的节拍。
+- `transcript` 是 `[{t, text, approx}]`，一句一行，`t` 是这句开始的秒数。完整读取带字幕的视频时，88% 的句子误差在 1 秒以内，98% 在 2 秒以内（2026-12-26 用 341 行字幕测）；`approx` 为 true 的是估算的。做 SRT：这一句的 `t` 是开始，下一句的 `t` 是结束。画面文字的大致时间在 `on_screen`（标 ≈）。
 - `transcript_source`：`native_captions`（平台自带字幕，准确）、`asr`（语音识别）、`gemini_video`（没有字幕的 YouTube 视频由 Gemini 看视频写出逐字稿和时间）或 `none`。拿 ASR 的结果去引用数字或人名时，最好说明来源。
 - `degraded`：哪里没读全，用一句话写明。读完整的结果有时也带一条说明，所以不为空不一定是没读全，看那句话写了什么。
 
@@ -603,7 +603,7 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 - **¥9.9 = 50 积分**，**支付宝**（也可以刷卡，$1.50），一次付清，不订阅，不过期
 - **Dev 月付 $9 = 每月 500 积分**，仅支持银行卡
 
-时长上限：声音和画面一起读的完整档，单条最长 10 分钟（Dev 30 分钟）；更长的视频自动换成长视频档（全程逐字稿加少量截帧），免费积分最长 60 分钟，买过积分包或 Dev 最长 2 小时。再长的会被拒绝且不扣积分，带 `partial_ok: true` 就先读开头。积分用完时，接口返回 402，里面有不用登录就能打开的付款链接。
+时长上限：声音和画面一起读的完整档，单条最长 10 分钟（Dev 30 分钟）；更长的视频自动换成长视频档（全程逐字稿加少量画面文字），免费积分最长 60 分钟，买过积分包或 Dev 最长 2 小时。再长的会被拒绝且不扣积分，带 `partial_ok: true` 就先读开头。积分用完时，接口返回 402，里面有不用登录就能打开的付款链接。
 
 ## 平台支持
 
@@ -613,12 +613,12 @@ resolve(text).post_id                 # '7680883233307342947'（只读了一次�
 |---|---|
 | 小红书 | 支持：图文笔记和视频笔记，不需要登录 |
 | 抖音 | 支持：视频和图文 |
-| TikTok | 支持：短链可直接用；高峰时平台会限流 |
+| TikTok | 支持：视频，短链可直接用 |
 | YouTube | 支持：有字幕用字幕，没有就由模型看视频转写 |
-| X | 支持：带视频或图片的帖子；长文（Articles）只能读到首图 |
+| X | 支持：整条推文、所在的整串和前几条回复；长文（Articles）全文；视频推文。账号主页（`x.com/<用户名>`）给最新的推文 |
 | B站（哔哩哔哩） | 支持：`bilibili.com/video/BV…`、`b23.tv` 短链；带时间的逐字稿和画面文字，不依赖 CC 字幕 |
 | 微博 | 支持：正文、转评赞、画面文字和分享页显示的热评 |
-| 红果短剧 | 支持（2026-11-15 起）：剧详情页；剧集播放页不读（robots.txt 不允许），给出浏览器插件的读法，不扣费 |
+| 红果短剧 | 支持（2026-11-15 起）：剧详情页；剧集播放页用浏览器插件在你自己的浏览器里读 |
 | 今日头条 | 支持（2026-11-20 起）：文章和视频，不用登录；微头条（`/w/`）、专栏、直播页不读，不扣费 |
 | 快手 | 支持（2026-12-05 起）：视频（逐字稿、画面文字、互动数据）；2026-12-08 起图集也能读 |
 | 公众号文章 | 支持：`mp.weixin.qq.com/s/…` 短链接（长链接 `?__biz=…` 常被微信要求验证） |

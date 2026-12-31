@@ -3,6 +3,11 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-31 — What a transcript is today
+
+- Both READMEs and 17 skills: a transcript comes one sentence per line with the second it starts (`{t, text, approx}`), and how to make an `.srt` from it.
+- README: the measured read times of the last 30 days, the accuracy of the speech text per platform, X posts whole with their thread, replies, articles and account pages, and what came in December.
+
 ## 2026-12-31 — skill x-daily-digest 1.0.2: a full key is said at once
 
 - `scripts/x_daily.py`: when the key has reached its own monthly limit before the run begins, the run ends at once with exit code 4 and says so. It used to ask again until its time was over.
