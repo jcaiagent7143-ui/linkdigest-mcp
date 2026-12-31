@@ -10,7 +10,7 @@ WeChat Official Account articles (公众号), Toutiao (今日头条), TikTok, Yo
 agent can use:** a timed transcript of the video (video to text, 视频转文字, 文案提取), the text inside every image
 and frame (OCR), the caption, top comments, metadata and key points with quotes checked against the post.
 No Chinese phone number, account or cookies. It is a hosted MCP server for Claude Code, Cursor, Codex, Gemini CLI
-and VS Code, a DeepSeek Harness (dsh) plugin, a REST API, a Python and a JavaScript SDK, and 52 agent skills.
+and VS Code, a DeepSeek Harness (dsh) plugin, a REST API, a Python and a JavaScript SDK, and 54 agent skills.
 
 *This repository is published and maintained by LinkDigest, which runs the hosted service. The SDK, CLI, skills and
 examples here are MIT; the reading engine behind the API is not open source, and reads are paid in credits (new
@@ -325,7 +325,7 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 
 ## Agent skills (OpenClaw, Hermes, Claude Code, Cursor and others)
 
-52 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
+54 ready-made skills live in [`skills/`](skills). Each is one job, a `SKILL.md` plus one script that uses only the Python standard library. The single-link readers (marked ★) work **without a key for a first look**: no `LINKDIGEST_API_KEY` gives a summary, up to 2 a day per address; with a key (5 free credits on sign-up, no card) they return the full transcript and per-image text.
 
 | Skill | Job |
 | --- | --- |
@@ -362,7 +362,8 @@ started minute; a viral breakdown or a translation adds one each. Then $5 once f
 | `instagram-to-text` | An Instagram reel or post as transcript, on-screen text and caption |
 | `weibo-to-text` ★ | 微博转文字: a Weibo post's text, image text, video transcript and top comments |
 | `toutiao-to-text` ★ | 今日头条转文字: a Toutiao article's full text and image text, or a video's timed transcript |
-| `twitter-to-text` ★ | 推特转文字: an X / Twitter post's text, the words in every photo, and a video post's timed transcript |
+| `twitter-to-text` ★ | 推特转文字: an X / Twitter post's whole text, its thread and replies, the words in every photo, a video post's timed transcript, X Articles in full, and an account's profile with its newest posts |
+| `x-daily-digest` | 推特日报: the X accounts on your own list, read once a day; every new post in full with its time, counts and link in one Markdown file, ready for your AI to write the digest from |
 | `video-to-article` ★ | 视频转文章: reads a video (transcript, on-screen text, checked key points), then writes a 公众号 / 小红书 / blog article from that only |
 | `video-transcript-translate` | 视频逐字稿翻译: a video's timed transcript plus a full translation (抖音 / 小红书 / B站 → English, YouTube / TikTok → 中文) |
 | `podcast-to-text` | 播客转文字: a 小宇宙 or Apple Podcasts episode as a timed transcript with show notes |

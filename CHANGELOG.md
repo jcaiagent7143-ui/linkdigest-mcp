@@ -3,6 +3,16 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-31 — skill x-daily-digest: your own list of X accounts, read once a day
+
+- `skills/x-daily-digest`: a list of accounts goes in, one Markdown file comes out with every post of the last 24 hours in
+  full, its time, counts and link; `--new` goes on where the last run ended, and what a run could not read is still owed.
+  `SKILL.md` says how to write the day's report from that file. One credit an account and run; an account that cannot be read costs nothing.
+- `skills/twitter-to-text` 1.1.0: says what an X link gives since today: the author's thread, replies, X Articles in full,
+  and an account's page. The script is unchanged.
+- `tests/test_x_daily.py`: the program against a small server on 127.0.0.1, no key and no network.
+- Both READMEs list it (54 skills). No server, tool, SDK or plugin code change; no new package version.
+
 ## 2026-12-31 — DeepSeek Harness plugin 1.1.0: sign in once, no key to copy
 
 - `github:jcaiagent7143-ui/linkdigest-mcp` in DeepSeek Harness (dsh) now registers LinkDigest with the app's own MCP
