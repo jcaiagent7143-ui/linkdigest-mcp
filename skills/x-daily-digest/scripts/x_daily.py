@@ -44,6 +44,8 @@ OVERLAP = dt.timedelta(minutes=10)
 # Every sentence stands in Chinese and in English; pick() says the one of this run.
 NO_CREDITS = ("积分不够，没读", "not enough credits, not read")
 KEY_LIMIT = ("这个 API Key 的每月上限用完了，没读", "this API key's own monthly limit is used up, not read")
+KEY_FULL = (f"这个 API Key 设了每月上限，已经用完，充值不会放开它。没读的没有扣费。把上限改高，或换一个 Key：{KEYS}",
+            f"This API key has a monthly limit of its own and it is used up; buying credits does not lift it. What was not read was not charged. Raise the limit or use another key: {KEYS}")
 NO_TIME = ("还没读完，过几分钟再跑一次", "not finished yet, run it again in a few minutes")
 LATE = ("时间到了，还有账号没读完。过几分钟再跑同一条命令：读好的不会再收积分。",
         "Time is up and some accounts are not finished. Run the same command again in a few minutes: what was read is not charged again.")
@@ -67,9 +69,11 @@ def count(n: int, what: str) -> str:
 
 
 class Stop(Exception):
-    def __init__(self, code: int, message: str | tuple[str, str]):
+    """The end of a run: the exit code, the words for the person, and why the accounts that are left were not read."""
+
+    def __init__(self, code: int, message: str | tuple[str, str], why: str | tuple[str, str] = ""):
         super().__init__(pick(message))
-        self.code = code
+        self.code, self.why = code, why or (NO_CREDITS if code == 4 else NO_TIME)
 
 
 def log(message: str | tuple[str, str]) -> None:
@@ -90,6 +94,8 @@ def ask(key: str, method: str, url: str, body: dict | None, until: float) -> tup
                 return answer.status, json.loads(answer.read())
         except urllib.error.HTTPError as error:
             raw, wait = error.read(), error.headers.get("Retry-After") or "10"
+            if error.code == 429 and b'"quota_exceeded"' in raw:
+                raise Stop(4, KEY_FULL, KEY_LIMIT) from None  # the key's own monthly limit: waiting does not lift it
             if error.code in (429, 503) and wait.isdigit() and int(wait) <= 120 and time.time() + int(wait) < until:
                 time.sleep(int(wait))
                 continue
@@ -254,7 +260,7 @@ def gather(key: str, accounts: list[Account], pages: int, until: float) -> tuple
                 if stop.code not in (4, 7):
                     raise
                 for link in links[i:]:
-                    asked[link].fail(NO_CREDITS if stop.code == 4 else NO_TIME)
+                    asked[link].fail(stop.why)
                 return spent, told, stop
             spent += told.get("credits_total") or 0
             digests, items = told.get("digests") or {}, {item.get("url"): item for item in told.get("items") or []}
@@ -392,8 +398,7 @@ def run(args: argparse.Namespace, key: str) -> int:
         log(str(stop))
         return stop.code
     if any(a.why == KEY_LIMIT for a in accounts):
-        log((f"这个 API Key 设了每月上限，已经用完，充值不会放开它。没读的没有扣费。把上限改高，或换一个 Key：{KEYS}",
-             f"This API key has a monthly limit of its own and it is used up; buying credits does not lift it. What was not read was not charged. Raise the limit or use another key: {KEYS}"))
+        log(KEY_FULL)
         return 4
     if any(a.why == NO_CREDITS for a in accounts):
         log((told.get("offer_zh") or f"积分不够，有账号没读，没有扣费。充值：{SITE}/pricing",

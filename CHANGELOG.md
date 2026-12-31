@@ -3,6 +3,10 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2026-12-31 — skill x-daily-digest 1.0.2: a full key is said at once
+
+- `scripts/x_daily.py`: when the key has reached its own monthly limit before the run begins, the run ends at once with exit code 4 and says so. It used to ask again until its time was over.
+
 ## 2026-12-31 — skill x-daily-digest 1.0.1: in English too
 
 - `scripts/x_daily.py --lang en`: every heading, message and help line in English. The posts stay as they were written.

@@ -1,7 +1,7 @@
 ---
 name: x-daily-digest
 description: "推特日报 / X 账号日报 / Twitter daily digest of your own accounts：每天读一遍你自己名单上的 X（推特）账号，把最近 24 小时的新帖整理成一份日报。名单你定，加一个人就写一行；每条帖子是全文（长推文不截断），带时间、点赞和原帖链接。不用 X 账号、X API Key 和 Cookie。用户说「每天总结我关注的推特账号」「这几个人最近发了什么」「做一份 AI 圈日报」「monitor these X accounts」「daily digest of X accounts」时使用。需要 LinkDigest API Key（注册送 5 积分，不用绑卡），一个账号读一次 1 积分。"
-version: 1.0.1
+version: 1.0.2
 homepage: https://linkdigest.dev/platforms/x?ref=skill-x-daily-digest
 metadata: {"openclaw":{"requires":{"anyBins":["python3"]},"primaryEnv":"LINKDIGEST_API_KEY","envVars":[{"name":"LINKDIGEST_API_KEY","required":true,"description":"LinkDigest API Key（ld_live_ 开头），在 https://linkdigest.dev/signin?ref=skill-x-daily-digest&next=/app/keys 创建，注册送 5 积分"}],"homepage":"https://linkdigest.dev/platforms/x?ref=skill-x-daily-digest"}}
 required_environment_variables:

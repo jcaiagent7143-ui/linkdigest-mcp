@@ -363,6 +363,20 @@ class DailyDigest(unittest.TestCase):
         self.assertIn("Raise the limit or use another key", self.err)
         self.assertEqual(self.run_it({x("bob"): {**cap, "error": "the remaining allowance was shared among the links before this one"}}, "bob", "--lang", "en"), 4)
         self.assertIn("- @bob: not enough credits, not read", self.text())
+        # The request itself is refused so when the key is full before it begins: 429 without Retry-After, which waiting does not lift.
+        full = (429, {"error": "this key's monthly cap of 50 credits is used up", "error_code": "quota_exceeded", "scope": "key"}, {})
+        for words, told in (((), "把上限改高，或换一个 Key"), (("--lang", "en"), "Raise the limit or use another key")):
+            self.assertEqual(self.run_it({}, "alice", *words, first=[full]), 4)
+            self.assertEqual(len(self.asked), 1)  # asked once
+            self.assertIn(told, self.err)
+            self.assertNotIn("/pricing", self.err)
+        many = [f"a{i}" for i in range(12)]
+        ten = (202, {"batch_id": "b0", "status": "running"}, {})
+        read = {x(n): page(n, [post(100 + i, 2, by=n)]) for i, n in enumerate(many[:10])}
+        done = (200, {"items": [{"url": u, "status": "done", "credits": 1} for u in read], "digests": read, "credits_total": 10, "credits_left": 0}, {})
+        self.assertEqual(self.run_it({}, *many, first=[ten, done, full]), 4)
+        self.assertIn("- @a11：这个 API Key 的每月上限用完了，没读", self.text())
+        self.assertIn("text 109", self.text())  # what was read before that stays
         note = {"degraded": ['A post on this page that ends in "…" goes on: read that post\'s own link for all of it. 这一页里以「…」结尾的帖子后面还有内容，读那条帖子自己的链接就有全文。']}
         cut = [{**post(9, 2), "text": "It begins like this…"}, post(8, 3)]
         self.run_it({x("alice"): {**page("alice", cut), **note}}, "alice")
