@@ -1,5 +1,6 @@
 ---
 name: linkdigest
+version: 0.0.4
 description: Read a social media link that returns nothing useful when fetched — Xiaohongshu (小红书), Douyin (抖音), TikTok, YouTube, X, or an ordinary web page. Returns the transcript, the on-screen text, a description of every image, the caption and the metadata. Use whenever a task involves a social link whose content you cannot otherwise see, including when the user pastes one without explaining it.
 allowed-tools: mcp__linkdigest__digest_url
 ---
