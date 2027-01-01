@@ -1,7 +1,7 @@
 # GPT-6 Luna: 60 refunds, one setting
 
 The small GPT-6 works out refunds for a little shop, sixty letters, at two settings: 41 right on low, 59 on medium. Low wrote every wrong answer without thinking first. And a small exam for your own work: ten questions, one command.
-The film: in the making, from the channel [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages. Looking at our answers needs no AI and no account.
+The film: [GPT-6 Luna Test: 60 Refunds, One Setting, 41 to 59 Right](https://youtu.be/8xlcTskOio8), 8 minutes, from the channel [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages. Looking at our answers needs no AI and no account.
 
 **The shop, the letters and the emails are made up.** One model, two days, one run for each letter and setting. It says nothing about writing or code.
 
