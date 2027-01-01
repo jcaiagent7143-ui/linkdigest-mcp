@@ -1,0 +1,18 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "linkdigest",
+  "version": "1.0.0",
+  "description": "Reads the link of a video or post as text: Douyin, Xiaohongshu (RedNote), Bilibili, WeChat articles, Kuaishou, Weibo, TikTok, YouTube, X and Instagram, through LinkDigest's hosted MCP server.",
+  "author": { "name": "LinkDigest", "url": "https://linkdigest.dev" },
+  "homepage": "https://linkdigest.dev/docs",
+  "repository": "https://github.com/jcaiagent7143-ui/linkdigest-mcp",
+  "license": "MIT",
+  "keywords": ["video transcript", "douyin", "xiaohongshu", "rednote", "bilibili", "wechat", "tiktok", "youtube transcript", "ocr", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "linkdigest": { "trust": "untrusted" }
+      }
+    }
+  }
+}

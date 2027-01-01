@@ -3,6 +3,11 @@
 Dates are when the change reached this repository. The hosted service at
 linkdigest.dev changes independently; its prices are in the README.
 
+## 2027-01-01 — Hermes Agent and FastGPT
+
+- `hermes/`: a portable plugin for Hermes Agent (Agent Plugins v1): the hosted MCP server with its sign-in, and one skill. Configuration and text only.
+- The plugin for FastGPT has its own repository: [fastgpt-plugin-linkdigest](https://github.com/jcaiagent7143-ui/fastgpt-plugin-linkdigest).
+
 ## 2026-12-31 — What a transcript is today
 
 - Both READMEs and 17 skills: a transcript comes one sentence per line with the second it starts (`{t, text, approx}`), and how to make an `.srt` from it.
