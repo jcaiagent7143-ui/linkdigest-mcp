@@ -1,0 +1,58 @@
+{
+ "UD-IQ1_M": {
+  "table": 11520258048,
+  "experts": 8959033344,
+  "the rest": 1720979968,
+  "helper": 486792192,
+  "word list": 286064640
+ },
+ "UD-IQ2_XXS": {
+  "table": 11520258048,
+  "experts": 9747562496,
+  "the rest": 1865191936,
+  "helper": 486792192,
+  "word list": 286064640
+ },
+ "UD-IQ2_M": {
+  "table": 11520258048,
+  "experts": 12465471488,
+  "the rest": 1843401216,
+  "helper": 486792192,
+  "word list": 286064640
+ },
+ "UD-IQ3_XXS": {
+  "the rest": 2093134336,
+  "experts": 14361296896,
+  "helper": 486792192,
+  "word list": 349634560,
+  "table": 11520258048
+ },
+ "UD-IQ4_XS": {
+  "table": 11520258048,
+  "experts": 17448304640,
+  "the rest": 2113450496,
+  "helper": 593886208,
+  "word list": 349634560
+ },
+ "UD-Q4_K_M": {
+  "table": 11520258048,
+  "experts": 20149436416,
+  "the rest": 2560365056,
+  "helper": 593886208,
+  "word list": 349634560
+ },
+ "UD-Q6_K": {
+  "table": 21760487424,
+  "experts": 25283264512,
+  "the rest": 2560365056,
+  "helper": 915168256,
+  "word list": 417177600
+ },
+ "UD-Q8_K_XL": {
+  "table": 21760487424,
+  "experts": 34225520640,
+  "the rest": 4679062016,
+  "helper": 1718373376,
+  "word list": 1017118720
+ }
+}

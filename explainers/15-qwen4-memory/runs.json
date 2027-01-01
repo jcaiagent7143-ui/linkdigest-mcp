@@ -1,0 +1,16 @@
+[
+ {"mac": 16, "file": "UD-IQ2_XXS", "chat": "8k", "real": "no", "who": "macduty.com"},
+ {"mac": 16, "file": "UD-IQ2_XXS", "chat": "32k", "real": "runs", "who": "kingy.ai"},
+ {"mac": 16, "file": "UD-IQ2_XXS", "chat": "64k", "real": "no", "who": "kingy.ai"},
+ {"mac": 16, "file": "UD-IQ2_XXS", "chat": "128k", "real": "no", "who": "kingy.ai"},
+ {"mac": 24, "file": "UD-IQ2_M", "chat": "8k", "real": "runs", "who": "kingy.ai"},
+ {"mac": 24, "file": "UD-IQ2_M", "chat": "32k", "real": "runs", "who": "kingy.ai"},
+ {"mac": 24, "file": "UD-IQ2_M", "chat": "128k", "real": "runs", "who": "kingy.ai"},
+ {"mac": 24, "file": "UD-IQ3_XXS", "chat": "16k", "real": "runs", "who": "macduty.com"},
+ {"mac": 24, "file": "UD-IQ3_XXS", "chat": "32k", "real": "runs", "who": "kingy.ai"},
+ {"mac": 24, "file": "UD-IQ3_XXS", "chat": "128k", "real": "no", "who": "kingy.ai"},
+ {"mac": 24, "file": "UD-IQ4_XS", "chat": "8k", "real": "no", "who": "kingy.ai"},
+ {"mac": 24, "file": "UD-IQ4_XS", "chat": "16k", "real": "no", "who": "macduty.com"},
+ {"mac": 24, "file": "UD-IQ4_XS", "chat": "16k", "real": "runs", "who": "macduty.com", "raised_to": 21.0},
+ {"mac": 24, "file": "UD-IQ3_XXS", "chat": "32k", "real": "runs", "who": "macduty.com", "raised_to": 21.0}
+]
