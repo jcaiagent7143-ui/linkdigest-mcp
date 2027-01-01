@@ -1,0 +1,52 @@
+Today is Monday, 4 January 2027. Read the emails. When do we meet, in my time?
+Write only the answer on the last line, like this: 6 January 14:30
+===
+Mia: Can we talk on Tuesday at 10:00?
+Me: Tuesday is full. Same time, one day later?
+Mia: Fine, but half an hour later, please.
+= 6 January 10:30
+---
+Tom: Thursday, 14:00, works for me.
+Me: Could we do it an hour earlier?
+Tom: I eat then. Let's leave it as it was.
+= 7 January 14:00
+---
+Ana: Friday at 9:00 my time? My clock is one hour ahead of yours.
+Me: Good, I'll be there.
+= 8 January 8:00
+---
+Ben: Wednesday, 16:30?
+Me: I can only do mornings this week.
+Ben: Then Thursday at 9:15, or Friday at the same time. You choose.
+Me: The later one, please.
+= 8 January 9:15
+---
+Lea: Tomorrow at 11:00, and I bring Paul.
+Me: Paul is away. He is back in the office on Thursday.
+Lea: Then on his first day back, same time.
+= 7 January 11:00
+---
+Kim: Our call tomorrow at 15:00 is off, I am ill.
+Me: Get well! The same slot next week?
+Kim: Make it two days after that, to be safe.
+= 14 January 15:00
+---
+Omar: Can you do the 12th at 13:00?
+Me: Yes.
+Omar: Sorry, wrong line in my calendar. I meant the day before. The time stays.
+= 11 January 13:00
+---
+Sara: Thursday at 10:00?
+Me: I am at the dentist until 10:30 and need 45 minutes to get back.
+Sara: Then we start the moment you are back.
+= 7 January 11:15
+---
+Nick: Wednesday at 14:00 or Thursday at 11:00?
+Me: Wednesday.
+Nick: Oh no, somebody just took that hour. The other one then, but half an hour later.
+= 7 January 11:30
+---
+Eva: You said 9:00, I said 12:00. Friday, right in the middle?
+Me: Deal. But I am travelling on Friday. The Monday after?
+Eva: Yes, and the time we just agreed.
+= 11 January 10:30

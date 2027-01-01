@@ -1,0 +1,142 @@
+{
+ "1 low": {
+  "said": "6 January 10:30",
+  "tin": 132,
+  "tout": 10,
+  "think": 0,
+  "seconds": 3.9
+ },
+ "1 medium": {
+  "said": "6 January 10:30",
+  "tin": 132,
+  "tout": 77,
+  "think": 65,
+  "seconds": 4.1
+ },
+ "2 low": {
+  "said": "7 January 14:00",
+  "tin": 128,
+  "tout": 73,
+  "think": 61,
+  "seconds": 4.2
+ },
+ "2 medium": {
+  "said": "7 January 14:00",
+  "tin": 128,
+  "tout": 85,
+  "think": 73,
+  "seconds": 4.1
+ },
+ "3 low": {
+  "said": "8 January 8:00",
+  "tin": 120,
+  "tout": 10,
+  "think": 0,
+  "seconds": 3.0
+ },
+ "3 medium": {
+  "said": "8 January 08:00",
+  "tin": 120,
+  "tout": 53,
+  "think": 41,
+  "seconds": 4.0
+ },
+ "4 low": {
+  "said": "8 January 09:15",
+  "tin": 139,
+  "tout": 73,
+  "think": 61,
+  "seconds": 3.9
+ },
+ "4 medium": {
+  "said": "8 January 09:15",
+  "tin": 139,
+  "tout": 66,
+  "think": 54,
+  "seconds": 3.7
+ },
+ "5 low": {
+  "said": "7 January 11:00",
+  "tin": 135,
+  "tout": 10,
+  "think": 0,
+  "seconds": 3.1
+ },
+ "5 medium": {
+  "said": "7 January 11:00",
+  "tin": 135,
+  "tout": 97,
+  "think": 85,
+  "seconds": 4.3
+ },
+ "6 low": {
+  "said": "13 January 15:00",
+  "tin": 133,
+  "tout": 10,
+  "think": 0,
+  "seconds": 3.1
+ },
+ "6 medium": {
+  "said": "14 January 15:00",
+  "tin": 133,
+  "tout": 102,
+  "think": 90,
+  "seconds": 4.5
+ },
+ "7 low": {
+  "said": "11 January 13:00",
+  "tin": 133,
+  "tout": 97,
+  "think": 85,
+  "seconds": 4.4
+ },
+ "7 medium": {
+  "said": "11 January 13:00",
+  "tin": 133,
+  "tout": 68,
+  "think": 56,
+  "seconds": 3.7
+ },
+ "8 low": {
+  "said": "7 January 11:15",
+  "tin": 133,
+  "tout": 47,
+  "think": 35,
+  "seconds": 4.0
+ },
+ "8 medium": {
+  "said": "7 January 11:15",
+  "tin": 133,
+  "tout": 61,
+  "think": 49,
+  "seconds": 3.8
+ },
+ "9 low": {
+  "said": "6 January 14:30",
+  "tin": 134,
+  "tout": 62,
+  "think": 50,
+  "seconds": 3.7
+ },
+ "9 medium": {
+  "said": "7 January 11:30",
+  "tin": 134,
+  "tout": 90,
+  "think": 78,
+  "seconds": 4.9
+ },
+ "10 low": {
+  "said": "11 January 10:30",
+  "tin": 141,
+  "tout": 10,
+  "think": 0,
+  "seconds": 3.0
+ },
+ "10 medium": {
+  "said": "11 January 10:30",
+  "tin": 141,
+  "tout": 83,
+  "think": 71,
+  "seconds": 7.3
+ }
+}
