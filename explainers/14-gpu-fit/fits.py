@@ -14,8 +14,8 @@ ODD = ("kv_lora_rank", "compress_ratios", "index_topk", "indexer_budget", "engra
 
 
 def get(path):
-    r = subprocess.run(["curl", "-sfL", "--retry", "4", "https://huggingface.co/" + path], capture_output=True, text=True)
-    if r.returncode: sys.exit(f"Can't read {path}\nIs the name right? Some models want you to sign in first.")
+    r = subprocess.run(["curl", "-sSfL", "--retry", "4", "https://huggingface.co/" + path], capture_output=True, text=True)
+    if r.returncode: sys.exit(f"Can't read {path}\n{r.stderr.strip()}\nIs the name right? Some models want you to sign in first. Or try again in a minute.")
     return json.loads(r.stdout)
 
 
