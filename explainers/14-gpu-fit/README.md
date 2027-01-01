@@ -1,7 +1,7 @@
 # How much VRAM does an LLM need?
 
 One rule, three numbers from a small public text file, and a program of 58 lines that does the sum for you. It never downloads the model.
-From the channel [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages. It uses `curl`, which every Mac, Windows 10 and later, and most Linux machines have.
+The film: [How Much VRAM Does an LLM Need? 1 User Fits, 10 Don't](https://youtu.be/r-bpJzPr-5U), 6 minutes, from the channel [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages. It uses `curl`, which every Mac, Windows 10 and later, and most Linux machines have.
 
 ## Run it
 
