@@ -1,6 +1,7 @@
 # How much memory does Qwen 4 need?
 
-An answer before the 30 GB download: 60 lines that say which file of Qwen4-35B-A3B should run on your Mac or your graphics card with llama.cpp, and how long your chat may get. Python 3.9 or newer, no packages, no model.
+An answer before the 30 GB download: 60 lines that say which file of Qwen4-35B-A3B should run on your Mac or your graphics card with llama.cpp, and how long your chat may get.
+The film: [How Much Memory Does Qwen 4 Need? 8 to 64 GB](https://youtu.be/SllKZHPBwmA), 6 minutes, from the channel [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages, no model.
 
 **We calculated this and did not run the model.** The sum is held against 14 tries that other people made on real Macs: 12 right, 2 wrong, and both times it said no and the model ran.
 
