@@ -1,0 +1,2562 @@
+[
+{
+"name": "EbanLee/kobart-summary-v3",
+"job": "summarization",
+"taken": 3947,
+"hearts": 22,
+"licence": "not stated",
+"since": "2024-03-21"
+},
+{
+"name": "mrm8488/bert-mini2bert-mini-finetuned-cnn_daily_mail-summarization",
+"job": "summarization",
+"taken": 16360,
+"hearts": 7,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Qwen/Qwen2.5-3B-Instruct",
+"job": "text-generation",
+"taken": 1821822,
+"hearts": 637,
+"licence": "other",
+"since": "2024-09-17"
+},
+{
+"name": "handy-computer/parakeet-ultra-gguf",
+"job": "automatic-speech-recognition",
+"taken": 2365304,
+"hearts": 47,
+"licence": "cc-by-4.0",
+"since": "2026-10-05"
+},
+{
+"name": "timm/efficientnetv2_rw_m.agc_in1k",
+"job": "image-classification",
+"taken": 1217157,
+"hearts": 3,
+"licence": "apache-2.0",
+"since": "2022-12-12"
+},
+{
+"name": "PaddlePaddle/PP-OCRv6_medium_det_onnx",
+"job": "image-to-text",
+"taken": 36966,
+"hearts": 27,
+"licence": "apache-2.0",
+"since": "2026-06-09"
+},
+{
+"name": "JustFrederik/nllb-200-distilled-600M-ct2-int8",
+"job": "translation",
+"taken": 63431,
+"hearts": 3,
+"licence": "cc-by-nc-4.0",
+"since": "2023-05-14"
+},
+{
+"name": "Qwen/Qwen3-1.7B",
+"job": "text-generation",
+"taken": 2454795,
+"hearts": 656,
+"licence": "apache-2.0",
+"since": "2025-04-27"
+},
+{
+"name": "PaddlePaddle/PP-OCRv6_tiny_det_onnx",
+"job": "image-to-text",
+"taken": 75071,
+"hearts": 16,
+"licence": "apache-2.0",
+"since": "2026-06-09"
+},
+{
+"name": "joshuaswarren/SelfForge-35B",
+"job": "text-generation",
+"taken": 2407811,
+"hearts": 74,
+"licence": "apache-2.0",
+"since": "2026-12-14"
+},
+{
+"name": "timm/mobilenetv4_conv_small.e2400_r224_in1k",
+"job": "image-classification",
+"taken": 416308,
+"hearts": 15,
+"licence": "apache-2.0",
+"since": "2024-06-16"
+},
+{
+"name": "Freepik/nsfw_image_detector",
+"job": "image-classification",
+"taken": 655900,
+"hearts": 80,
+"licence": "mit",
+"since": "2025-04-10"
+},
+{
+"name": "Qwen/Qwen2.5-1.5B-Instruct",
+"job": "text-generation",
+"taken": 2829344,
+"hearts": 962,
+"licence": "apache-2.0",
+"since": "2024-09-17"
+},
+{
+"name": "mr4/trans-mu-vi",
+"job": "translation",
+"taken": 162243,
+"hearts": 1,
+"licence": "not stated",
+"since": "2025-03-02"
+},
+{
+"name": "turintech/Nemotron-3.5-Bolt-E4B-Artemis-GGUF",
+"job": "text-generation",
+"taken": 6300367,
+"hearts": 51,
+"licence": "other",
+"since": "2026-10-28"
+},
+{
+"name": "tabularisai/multilingual-sentiment-analysis",
+"job": "text-classification",
+"taken": 356439,
+"hearts": 404,
+"licence": "apache-2.0",
+"since": "2024-12-07"
+},
+{
+"name": "Helsinki-NLP/opus-mt-en-de",
+"job": "translation",
+"taken": 247834,
+"hearts": 47,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Supertone/supertonic-3",
+"job": "text-to-speech",
+"taken": 245203,
+"hearts": 1084,
+"licence": "openrail",
+"since": "2026-05-06"
+},
+{
+"name": "mradermacher/gemma-4-12B-it-faithful-i1-GGUF",
+"job": "summarization",
+"taken": 10204,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2026-12-19"
+},
+{
+"name": "drbaph/Higgs-Audio-v3-Studio",
+"job": "text-to-speech",
+"taken": 796118,
+"hearts": 14,
+"licence": "other",
+"since": "2026-07-02"
+},
+{
+"name": "iw4p/ketab-ocr",
+"job": "image-to-text",
+"taken": 62847,
+"hearts": 25,
+"licence": "apache-2.0",
+"since": "2026-12-04"
+},
+{
+"name": "Marqo/nsfw-image-detection-384",
+"job": "image-classification",
+"taken": 1043101,
+"hearts": 67,
+"licence": "apache-2.0",
+"since": "2024-11-20"
+},
+{
+"name": "mradermacher/DrMedra4B-i1-GGUF",
+"job": "summarization",
+"taken": 4283,
+"hearts": 0,
+"licence": "apache-2.0",
+"since": "2025-07-19"
+},
+{
+"name": "KittenML/kitten-tts-2",
+"job": "text-to-speech",
+"taken": 154760,
+"hearts": 238,
+"licence": "other",
+"since": "2026-09-30"
+},
+{
+"name": "MilaNLProc/xlm-emo-t",
+"job": "text-classification",
+"taken": 470963,
+"hearts": 16,
+"licence": "not stated",
+"since": "2022-04-06"
+},
+{
+"name": "openai/whisper-large-v3",
+"job": "automatic-speech-recognition",
+"taken": 2847745,
+"hearts": 6624,
+"licence": "apache-2.0",
+"since": "2023-11-07"
+},
+{
+"name": "ornith-ai/Ornith-1.5-9B-GGUF",
+"job": "text-generation",
+"taken": 5784759,
+"hearts": 3549,
+"licence": "mit",
+"since": "2026-08-19"
+},
+{
+"name": "ncbi/MedCPT-Cross-Encoder",
+"job": "text-classification",
+"taken": 538616,
+"hearts": 34,
+"licence": "other",
+"since": "2023-11-26"
+},
+{
+"name": "pszemraj/led-large-book-summary",
+"job": "summarization",
+"taken": 4216,
+"hearts": 122,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "SC117/Qwen4-35B-A3B-abliterated-GSQ-RCO-GGUF",
+"job": "text-generation",
+"taken": 1683016,
+"hearts": 271,
+"licence": "apache-2.0",
+"since": "2026-12-06"
+},
+{
+"name": "Helsinki-NLP/opus-mt-en-es",
+"job": "translation",
+"taken": 138033,
+"hearts": 125,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "csebuetnlp/mT5_multilingual_XLSum",
+"job": "summarization",
+"taken": 108268,
+"hearts": 336,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "mradermacher/gemma-4-31B-it-faithful-guard-GGUF",
+"job": "summarization",
+"taken": 3156,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2026-12-28"
+},
+{
+"name": "PaddlePaddle/PP-LCNet_x1_0_textline_ori",
+"job": "image-to-text",
+"taken": 89292,
+"hearts": 9,
+"licence": "apache-2.0",
+"since": "2025-06-12"
+},
+{
+"name": "PaddlePaddle/latin_PP-OCRv5_mobile_rec",
+"job": "image-to-text",
+"taken": 44168,
+"hearts": 9,
+"licence": "apache-2.0",
+"since": "2025-07-02"
+},
+{
+"name": "peasantsmith/GLM-5.3-Flash-Maya-GGUF",
+"job": "text-generation",
+"taken": 2477749,
+"hearts": 168,
+"licence": "mit",
+"since": "2026-10-07"
+},
+{
+"name": "Xenova/distilbart-cnn-6-6",
+"job": "summarization",
+"taken": 4756,
+"hearts": 11,
+"licence": "apache-2.0",
+"since": "2023-05-02"
+},
+{
+"name": "tencent/Hy-MT3-7B-GGUF",
+"job": "translation",
+"taken": 485183,
+"hearts": 74,
+"licence": "apache-2.0",
+"since": "2026-11-17"
+},
+{
+"name": "Helsinki-NLP/opus-mt-es-en",
+"job": "translation",
+"taken": 117400,
+"hearts": 84,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "google/vit-base-patch16-224",
+"job": "image-classification",
+"taken": 2382640,
+"hearts": 1061,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "timm/efficientnet_b3.ra2_in1k",
+"job": "image-classification",
+"taken": 561299,
+"hearts": 8,
+"licence": "apache-2.0",
+"since": "2022-12-12"
+},
+{
+"name": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+"job": "text-generation",
+"taken": 1607830,
+"hearts": 268,
+"licence": "apache-2.0",
+"since": "2024-09-17"
+},
+{
+"name": "Qwen/Qwen2.5-0.5B-Instruct",
+"job": "text-generation",
+"taken": 3457986,
+"hearts": 830,
+"licence": "apache-2.0",
+"since": "2024-09-16"
+},
+{
+"name": "facebook/bart-large-cnn",
+"job": "summarization",
+"taken": 939468,
+"hearts": 1661,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "PaddlePaddle/en_PP-OCRv5_mobile_rec",
+"job": "image-to-text",
+"taken": 202802,
+"hearts": 5,
+"licence": "apache-2.0",
+"since": "2025-08-21"
+},
+{
+"name": "mradermacher/Smaug-gemma-4-31B-it-faithful-GGUF",
+"job": "summarization",
+"taken": 3651,
+"hearts": 2,
+"licence": "apache-2.0",
+"since": "2026-12-30"
+},
+{
+"name": "timm/convnext_tiny.in12k_ft_in1k",
+"job": "image-classification",
+"taken": 421977,
+"hearts": 7,
+"licence": "apache-2.0",
+"since": "2023-01-11"
+},
+{
+"name": "ai4bharat/indic-parler-tts",
+"job": "text-to-speech",
+"taken": 270511,
+"hearts": 959,
+"licence": "apache-2.0",
+"since": "2024-10-28"
+},
+{
+"name": "AdamCodd/vit-base-nsfw-detector",
+"job": "image-classification",
+"taken": 979058,
+"hearts": 86,
+"licence": "apache-2.0",
+"since": "2024-01-03"
+},
+{
+"name": "kresnik/wav2vec2-large-xlsr-korean",
+"job": "automatic-speech-recognition",
+"taken": 922342,
+"hearts": 57,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "PaddlePaddle/PP-OCRv5_mobile_rec_onnx",
+"job": "image-to-text",
+"taken": 54864,
+"hearts": 2,
+"licence": "apache-2.0",
+"since": "2026-05-26"
+},
+{
+"name": "finiteautomata/bertweet-base-sentiment-analysis",
+"job": "text-classification",
+"taken": 354364,
+"hearts": 201,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "yiyanghkust/finbert-tone",
+"job": "text-classification",
+"taken": 420246,
+"hearts": 231,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "Helsinki-NLP/opus-mt-nl-en",
+"job": "translation",
+"taken": 53246,
+"hearts": 11,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "optimum-intel-internal-testing/pix2struct-tiny-random",
+"job": "image-to-text",
+"taken": 35584,
+"hearts": 1,
+"licence": "mit",
+"since": "2025-10-21"
+},
+{
+"name": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
+"job": "text-to-speech",
+"taken": 147104,
+"hearts": 716,
+"licence": "apache-2.0",
+"since": "2025-12-11"
+},
+{
+"name": "Helsinki-NLP/opus-mt-fr-en",
+"job": "translation",
+"taken": 276395,
+"hearts": 58,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "ResembleAI/chatterbox",
+"job": "text-to-speech",
+"taken": 4691334,
+"hearts": 2023,
+"licence": "mit",
+"since": "2025-04-24"
+},
+{
+"name": "PaddlePaddle/PP-OCRv6_tiny_rec_onnx",
+"job": "image-to-text",
+"taken": 48468,
+"hearts": 20,
+"licence": "apache-2.0",
+"since": "2026-06-09"
+},
+{
+"name": "jonatasgrosman/wav2vec2-large-xlsr-53-russian",
+"job": "automatic-speech-recognition",
+"taken": 3431619,
+"hearts": 99,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Qwen/Qwen3-4B-GGUF",
+"job": "text-generation",
+"taken": 1909904,
+"hearts": 296,
+"licence": "apache-2.0",
+"since": "2025-05-05"
+},
+{
+"name": "Qwen/Qwen3-14B-AWQ",
+"job": "text-generation",
+"taken": 1469180,
+"hearts": 79,
+"licence": "apache-2.0",
+"since": "2025-05-01"
+},
+{
+"name": "PaddlePaddle/PP-OCRv5_mobile_det",
+"job": "image-to-text",
+"taken": 80959,
+"hearts": 36,
+"licence": "apache-2.0",
+"since": "2025-06-04"
+},
+{
+"name": "Systran/faster-whisper-tiny.en",
+"job": "automatic-speech-recognition",
+"taken": 1101533,
+"hearts": 11,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "cybersectony/phishing-email-detection-distilbert_v2.4.1",
+"job": "text-classification",
+"taken": 302901,
+"hearts": 34,
+"licence": "apache-2.0",
+"since": "2024-10-27"
+},
+{
+"name": "ptouch/phishing-distilbert-cyber207",
+"job": "text-classification",
+"taken": 236632,
+"hearts": 1,
+"licence": "not stated",
+"since": "2026-03-30"
+},
+{
+"name": "circulus/koelectra-polite-v1",
+"job": "text-classification",
+"taken": 163224,
+"hearts": 1,
+"licence": "not stated",
+"since": "2022-09-07"
+},
+{
+"name": "facebook/wav2vec2-xlsr-53-espeak-cv-ft",
+"job": "automatic-speech-recognition",
+"taken": 923580,
+"hearts": 56,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "jonatasgrosman/wav2vec2-large-xlsr-53-japanese",
+"job": "automatic-speech-recognition",
+"taken": 16285987,
+"hearts": 78,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Systran/faster-whisper-tiny",
+"job": "automatic-speech-recognition",
+"taken": 2298119,
+"hearts": 51,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "dignome/kitten_tts2",
+"job": "text-to-speech",
+"taken": 168711,
+"hearts": 8,
+"licence": "other",
+"since": "2026-10-03"
+},
+{
+"name": "argmaxinc/whisperkit-coreml",
+"job": "automatic-speech-recognition",
+"taken": 101880962,
+"hearts": 254,
+"licence": "mit",
+"since": "2024-02-28"
+},
+{
+"name": "BVRA/MegaDescriptor-T-CNN-288",
+"job": "image-classification",
+"taken": 638164,
+"hearts": 2,
+"licence": "cc-by-nc-4.0",
+"since": "2025-02-14"
+},
+{
+"name": "timm/regnety_032.ra_in1k",
+"job": "image-classification",
+"taken": 285615,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2023-03-21"
+},
+{
+"name": "rtr46/meiki.text.detect.v0",
+"job": "image-to-text",
+"taken": 31346,
+"hearts": 5,
+"licence": "lgpl-3.0",
+"since": "2025-10-21"
+},
+{
+"name": "JonathanColetti/Qwen3.8-27B-Uncensored-GGUF",
+"job": "text-generation",
+"taken": 2170364,
+"hearts": 2157,
+"licence": "apache-2.0",
+"since": "2026-08-14"
+},
+{
+"name": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+"job": "text-classification",
+"taken": 2800616,
+"hearts": 1056,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+"job": "text-generation",
+"taken": 2372844,
+"hearts": 666,
+"licence": "apache-2.0",
+"since": "2026-05-27"
+},
+{
+"name": "Qwen/Qwen3-14B",
+"job": "text-generation",
+"taken": 10136923,
+"hearts": 614,
+"licence": "apache-2.0",
+"since": "2025-04-27"
+},
+{
+"name": "openai/whisper-large-v3-turbo",
+"job": "automatic-speech-recognition",
+"taken": 4597390,
+"hearts": 3622,
+"licence": "mit",
+"since": "2024-10-01"
+},
+{
+"name": "Helsinki-NLP/opus-mt-ko-en",
+"job": "translation",
+"taken": 114110,
+"hearts": 68,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "handy-computer/Qwen3-ASR-1.7B-gguf",
+"job": "automatic-speech-recognition",
+"taken": 2932299,
+"hearts": 36,
+"licence": "apache-2.0",
+"since": "2026-04-20"
+},
+{
+"name": "Xenova/vit-gpt2-image-captioning",
+"job": "image-to-text",
+"taken": 40626,
+"hearts": 31,
+"licence": "apache-2.0",
+"since": "2023-05-02"
+},
+{
+"name": "PaddlePaddle/UVDoc",
+"job": "image-to-text",
+"taken": 369940,
+"hearts": 15,
+"licence": "apache-2.0",
+"since": "2025-06-06"
+},
+{
+"name": "heman10x/rlcd-modernbert-151m",
+"job": "text-classification",
+"taken": 176589,
+"hearts": 43,
+"licence": "apache-2.0",
+"since": "2026-09-17"
+},
+{
+"name": "google-t5/t5-3b",
+"job": "translation",
+"taken": 157485,
+"hearts": 56,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "timm/resnet50.a1_in1k",
+"job": "image-classification",
+"taken": 1367730,
+"hearts": 44,
+"licence": "apache-2.0",
+"since": "2023-04-05"
+},
+{
+"name": "timm/tf_efficientnetv2_s.in21k_ft_in1k",
+"job": "image-classification",
+"taken": 12468853,
+"hearts": 23,
+"licence": "apache-2.0",
+"since": "2022-12-13"
+},
+{
+"name": "jonatasgrosman/wav2vec2-large-xlsr-53-polish",
+"job": "automatic-speech-recognition",
+"taken": 826447,
+"hearts": 15,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "facebook/fasttext-language-identification",
+"job": "text-classification",
+"taken": 330710,
+"hearts": 289,
+"licence": "cc-by-nc-4.0",
+"since": "2023-03-06"
+},
+{
+"name": "Helsinki-NLP/opus-mt-zh-en",
+"job": "translation",
+"taken": 111645,
+"hearts": 570,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "phh/Qwen3-0.6B-TLDR-Lora",
+"job": "summarization",
+"taken": 3146,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2025-05-01"
+},
+{
+"name": "rtr46/meiki.txt.recognition.v0",
+"job": "image-to-text",
+"taken": 59053,
+"hearts": 8,
+"licence": "lgpl-3.0",
+"since": "2025-11-03"
+},
+{
+"name": "mradermacher/Smaug-Llama-3.3-70B-Instruct-Faithful-GGUF",
+"job": "summarization",
+"taken": 4109,
+"hearts": 2,
+"licence": "llama3.3",
+"since": "2026-12-30"
+},
+{
+"name": "Falconsai/nsfw_image_detection",
+"job": "image-classification",
+"taken": 1153644,
+"hearts": 1212,
+"licence": "apache-2.0",
+"since": "2023-10-13"
+},
+{
+"name": "mradermacher/Aion-1.0-Instruct-2.3B-i1-GGUF",
+"job": "summarization",
+"taken": 5347,
+"hearts": 1,
+"licence": "mit",
+"since": "2026-12-20"
+},
+{
+"name": "handy-computer/whisper-large-v3-gguf",
+"job": "automatic-speech-recognition",
+"taken": 1231811,
+"hearts": 13,
+"licence": "apache-2.0",
+"since": "2026-04-27"
+},
+{
+"name": "HoppouAI/Breeze-TTS-2.cpp",
+"job": "text-to-speech",
+"taken": 286142,
+"hearts": 53,
+"licence": "other",
+"since": "2026-08-28"
+},
+{
+"name": "ddobokki/ko-trocr",
+"job": "image-to-text",
+"taken": 120709,
+"hearts": 35,
+"licence": "apache-2.0",
+"since": "2023-03-09"
+},
+{
+"name": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+"job": "text-classification",
+"taken": 1425925,
+"hearts": 851,
+"licence": "cc-by-4.0",
+"since": "2022-03-15"
+},
+{
+"name": "Qwen/Qwen2.5-7B-Instruct",
+"job": "text-generation",
+"taken": 4857555,
+"hearts": 1648,
+"licence": "apache-2.0",
+"since": "2024-09-16"
+},
+{
+"name": "Falconsai/text_summarization",
+"job": "summarization",
+"taken": 4430,
+"hearts": 325,
+"licence": "apache-2.0",
+"since": "2023-10-21"
+},
+{
+"name": "mlx-community/GLM-OCR-8bit",
+"job": "image-to-text",
+"taken": 192929,
+"hearts": 11,
+"licence": "mit",
+"since": "2026-02-03"
+},
+{
+"name": "microsoft/VibeVoice-ASR",
+"job": "automatic-speech-recognition",
+"taken": 757739,
+"hearts": 1332,
+"licence": "mit",
+"since": "2026-01-21"
+},
+{
+"name": "google-t5/t5-large",
+"job": "translation",
+"taken": 244328,
+"hearts": 269,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "trl-internal-testing/tiny-Qwen3ForCausalLM",
+"job": "text-generation",
+"taken": 1874199,
+"hearts": 3,
+"licence": "not stated",
+"since": "2025-05-05"
+},
+{
+"name": "mradermacher/Llama-3.3-70B-Instruct-Faithful-i1-GGUF",
+"job": "summarization",
+"taken": 12385,
+"hearts": 0,
+"licence": "llama3.3",
+"since": "2026-12-20"
+},
+{
+"name": "facebook/wav2vec2-base-960h",
+"job": "automatic-speech-recognition",
+"taken": 1236283,
+"hearts": 411,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "openai-community/gpt2",
+"job": "text-generation",
+"taken": 23233920,
+"hearts": 3845,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "Helsinki-NLP/opus-mt-ru-en",
+"job": "translation",
+"taken": 106081,
+"hearts": 103,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "d0rj/rut5-base-summ",
+"job": "summarization",
+"taken": 29418,
+"hearts": 28,
+"licence": "not stated",
+"since": "2023-06-21"
+},
+{
+"name": "Xenova/ms-marco-MiniLM-L-6-v2",
+"job": "text-classification",
+"taken": 244150,
+"hearts": 12,
+"licence": "not stated",
+"since": "2024-01-04"
+},
+{
+"name": "openai/whisper-base",
+"job": "automatic-speech-recognition",
+"taken": 4754598,
+"hearts": 327,
+"licence": "apache-2.0",
+"since": "2022-09-26"
+},
+{
+"name": "timm/repvgg_a0.rvgg_in1k",
+"job": "image-classification",
+"taken": 648141,
+"hearts": 1,
+"licence": "mit",
+"since": "2023-08-23"
+},
+{
+"name": "mradermacher/gemma-4-31B-it-faithful-i1-GGUF",
+"job": "summarization",
+"taken": 6873,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2026-12-20"
+},
+{
+"name": "timm/wide_resnet50_2.racm_in1k",
+"job": "image-classification",
+"taken": 428594,
+"hearts": 3,
+"licence": "apache-2.0",
+"since": "2023-04-05"
+},
+{
+"name": "PaddlePaddle/PP-OCRv5_mobile_rec",
+"job": "image-to-text",
+"taken": 37759,
+"hearts": 19,
+"licence": "apache-2.0",
+"since": "2025-06-04"
+},
+{
+"name": "tencent/HY-MT1.5-1.8B-GGUF",
+"job": "translation",
+"taken": 544137,
+"hearts": 117,
+"licence": "not stated",
+"since": "2025-12-30"
+},
+{
+"name": "StephanAkkerman/FinTwitBERT-sentiment",
+"job": "text-classification",
+"taken": 609408,
+"hearts": 32,
+"licence": "mit",
+"since": "2023-12-13"
+},
+{
+"name": "chriamue/bird-species-classifier",
+"job": "image-classification",
+"taken": 244376,
+"hearts": 29,
+"licence": "mit",
+"since": "2023-11-05"
+},
+{
+"name": "Helsinki-NLP/opus-mt-ROMANCE-en",
+"job": "translation",
+"taken": 64988,
+"hearts": 11,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "ProsusAI/finbert",
+"job": "text-classification",
+"taken": 2342421,
+"hearts": 1340,
+"licence": "cc-by-nc-sa-4.0",
+"since": "2022-03-02"
+},
+{
+"name": "ai4bharat/indictrans2-en-indic-dist-200M",
+"job": "translation",
+"taken": 242398,
+"hearts": 136,
+"licence": "mit",
+"since": "2023-09-12"
+},
+{
+"name": "mlx-community/orpheus-3b-0.1-ft-bf16",
+"job": "text-to-speech",
+"taken": 230643,
+"hearts": 5,
+"licence": "apache-2.0",
+"since": "2025-03-21"
+},
+{
+"name": "OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF",
+"job": "text-generation",
+"taken": 9648120,
+"hearts": 776,
+"licence": "apache-2.0",
+"since": "2026-12-04"
+},
+{
+"name": "ISxOdin/vit-base-oxford-iiit-pets",
+"job": "image-classification",
+"taken": 226458,
+"hearts": 3,
+"licence": "apache-2.0",
+"since": "2025-04-01"
+},
+{
+"name": "BVRA/MegaDescriptor-L-224",
+"job": "image-classification",
+"taken": 248821,
+"hearts": 2,
+"licence": "cc-by-nc-4.0",
+"since": "2023-11-06"
+},
+{
+"name": "llamaindex/OCRia-nano",
+"job": "image-to-text",
+"taken": 110250,
+"hearts": 932,
+"licence": "other",
+"since": "2026-11-03"
+},
+{
+"name": "cnicu/t5-small-booksum",
+"job": "summarization",
+"taken": 11386,
+"hearts": 11,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "jonatasgrosman/wav2vec2-large-xlsr-53-arabic",
+"job": "automatic-speech-recognition",
+"taken": 813494,
+"hearts": 59,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "ggml-org/VoxCPM2-GGUF",
+"job": "text-to-speech",
+"taken": 290610,
+"hearts": 6,
+"licence": "apache-2.0",
+"since": "2026-11-21"
+},
+{
+"name": "timm/vit_base_patch8_224.augreg2_in21k_ft_in1k",
+"job": "image-classification",
+"taken": 348230,
+"hearts": 5,
+"licence": "apache-2.0",
+"since": "2022-12-22"
+},
+{
+"name": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+"job": "text-to-speech",
+"taken": 596901,
+"hearts": 217,
+"licence": "apache-2.0",
+"since": "2026-01-21"
+},
+{
+"name": "strata-engine/Qwen4-35B-A3B-Strata",
+"job": "text-generation",
+"taken": 3157307,
+"hearts": 1566,
+"licence": "apache-2.0",
+"since": "2026-12-04"
+},
+{
+"name": "microsoft/trocr-large-printed",
+"job": "image-to-text",
+"taken": 91818,
+"hearts": 183,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "sknyazev/qwen3-tts-12hz-1.7b-ru-stress-gguf",
+"job": "text-to-speech",
+"taken": 496222,
+"hearts": 5,
+"licence": "apache-2.0",
+"since": "2026-09-24"
+},
+{
+"name": "Helsinki-NLP/opus-mt-fr-es",
+"job": "translation",
+"taken": 57478,
+"hearts": 2,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "audio-cpp/AuK-Base-and-Flash-GGUF",
+"job": "text-to-speech",
+"taken": 297542,
+"hearts": 9,
+"licence": "mit",
+"since": "2026-09-20"
+},
+{
+"name": "PaddlePaddle/PP-OCRv5_mobile_det_onnx",
+"job": "image-to-text",
+"taken": 185630,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2026-05-26"
+},
+{
+"name": "Systran/faster-whisper-base",
+"job": "automatic-speech-recognition",
+"taken": 4583311,
+"hearts": 79,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "onnx-community/Kokoro-82M-v1.0-ONNX",
+"job": "text-to-speech",
+"taken": 1679291,
+"hearts": 319,
+"licence": "apache-2.0",
+"since": "2025-02-07"
+},
+{
+"name": "microsoft/trocr-base-printed",
+"job": "image-to-text",
+"taken": 301991,
+"hearts": 230,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "Jmica/Drama-3-GGUF",
+"job": "text-to-speech",
+"taken": 951183,
+"hearts": 61,
+"licence": "other",
+"since": "2026-10-13"
+},
+{
+"name": "OpenFormosa/sikadeer-ocr",
+"job": "image-to-text",
+"taken": 94149,
+"hearts": 12,
+"licence": "apache-2.0",
+"since": "2026-12-03"
+},
+{
+"name": "microsoft/trocr-small-handwritten",
+"job": "image-to-text",
+"taken": 300171,
+"hearts": 71,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "optimum/t5-small",
+"job": "translation",
+"taken": 56651,
+"hearts": 11,
+"licence": "apache-2.0",
+"since": "2022-06-20"
+},
+{
+"name": "shalev396/calorie-lens",
+"job": "image-classification",
+"taken": 340571,
+"hearts": 3,
+"licence": "mit",
+"since": "2026-10-10"
+},
+{
+"name": "gradium/phonon-31m-en",
+"job": "text-to-speech",
+"taken": 911819,
+"hearts": 248,
+"licence": "apache-2.0",
+"since": "2026-10-19"
+},
+{
+"name": "google-t5/t5-small",
+"job": "translation",
+"taken": 15200609,
+"hearts": 652,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "facebook/nllb-200-distilled-600M",
+"job": "translation",
+"taken": 509263,
+"hearts": 1019,
+"licence": "cc-by-nc-4.0",
+"since": "2022-07-08"
+},
+{
+"name": "sshleifer/distilbart-xsum-12-6",
+"job": "summarization",
+"taken": 48004,
+"hearts": 8,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "mradermacher/Smaug-gemma-4-12B-it-faithful-i1-GGUF",
+"job": "summarization",
+"taken": 6917,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2026-12-30"
+},
+{
+"name": "Zyphra/ZONOS3-Mini",
+"job": "text-to-speech",
+"taken": 565181,
+"hearts": 569,
+"licence": "apache-2.0",
+"since": "2026-11-09"
+},
+{
+"name": "Helsinki-NLP/opus-mt-de-en",
+"job": "translation",
+"taken": 306621,
+"hearts": 50,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Arunavaonly/Bangla-twoclass-Sentiment-Analyzer",
+"job": "text-classification",
+"taken": 2728188,
+"hearts": 24,
+"licence": "mit",
+"since": "2023-09-03"
+},
+{
+"name": "ornith-ai/Ornith-1.5-35B-A3B-GGUF",
+"job": "text-generation",
+"taken": 4501353,
+"hearts": 2195,
+"licence": "mit",
+"since": "2026-08-18"
+},
+{
+"name": "microsoft/swinv2-tiny-patch4-window16-256",
+"job": "image-classification",
+"taken": 364654,
+"hearts": 15,
+"licence": "apache-2.0",
+"since": "2022-06-14"
+},
+{
+"name": "OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF",
+"job": "text-generation",
+"taken": 4488776,
+"hearts": 803,
+"licence": "apache-2.0",
+"since": "2026-12-04"
+},
+{
+"name": "yangheng/deberta-v3-base-absa-v1.1",
+"job": "text-classification",
+"taken": 359192,
+"hearts": 76,
+"licence": "mit",
+"since": "2022-03-18"
+},
+{
+"name": "facebook/bart-large-xsum",
+"job": "summarization",
+"taken": 4460,
+"hearts": 38,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "handy-computer/cohere-transcribe-2.0-gguf",
+"job": "automatic-speech-recognition",
+"taken": 4554387,
+"hearts": 49,
+"licence": "apache-2.0",
+"since": "2026-11-29"
+},
+{
+"name": "philschmid/bart-large-cnn-samsum",
+"job": "summarization",
+"taken": 15332,
+"hearts": 269,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "KittenML/multimodal.cpp-ggufs",
+"job": "text-to-speech",
+"taken": 485266,
+"hearts": 6,
+"licence": "other",
+"since": "2026-12-11"
+},
+{
+"name": "mradermacher/Hacker-News-Comments-Summarization-Llama-3.1-8B-Instruct-i1-GGUF",
+"job": "summarization",
+"taken": 4185,
+"hearts": 0,
+"licence": "llama3.1",
+"since": "2025-03-05"
+},
+{
+"name": "BAAI/bge-reranker-base",
+"job": "text-classification",
+"taken": 980869,
+"hearts": 250,
+"licence": "mit",
+"since": "2023-09-11"
+},
+{
+"name": "PaddlePaddle/PP-OCRv5_server_rec",
+"job": "image-to-text",
+"taken": 141749,
+"hearts": 34,
+"licence": "apache-2.0",
+"since": "2025-06-04"
+},
+{
+"name": "mradermacher/Llama-3.3-70B-Instruct-Faithful-GGUF",
+"job": "summarization",
+"taken": 5529,
+"hearts": 0,
+"licence": "llama3.3",
+"since": "2026-12-20"
+},
+{
+"name": "PaddlePaddle/PP-OCRv6_medium_det",
+"job": "image-to-text",
+"taken": 34221,
+"hearts": 37,
+"licence": "apache-2.0",
+"since": "2026-06-10"
+},
+{
+"name": "openai/whisper-tiny",
+"job": "automatic-speech-recognition",
+"taken": 744451,
+"hearts": 471,
+"licence": "apache-2.0",
+"since": "2022-09-26"
+},
+{
+"name": "cis-lmu/glotlid",
+"job": "text-classification",
+"taken": 164311,
+"hearts": 116,
+"licence": "other",
+"since": "2023-10-19"
+},
+{
+"name": "microsoft/trocr-large-handwritten",
+"job": "image-to-text",
+"taken": 74534,
+"hearts": 172,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "Systran/faster-whisper-small.en",
+"job": "automatic-speech-recognition",
+"taken": 3281398,
+"hearts": 35,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "tencent/Hy-MT3-30B-A3B-GGUF",
+"job": "translation",
+"taken": 209358,
+"hearts": 689,
+"licence": "apache-2.0",
+"since": "2026-11-17"
+},
+{
+"name": "RussianNLP/FRED-T5-Summarizer",
+"job": "summarization",
+"taken": 3704,
+"hearts": 29,
+"licence": "mit",
+"since": "2024-04-02"
+},
+{
+"name": "Systran/faster-whisper-medium.en",
+"job": "automatic-speech-recognition",
+"taken": 1055346,
+"hearts": 5,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "mr4/trans-vi-mu",
+"job": "translation",
+"taken": 162216,
+"hearts": 1,
+"licence": "not stated",
+"since": "2025-03-03"
+},
+{
+"name": "timm/tf_efficientnetv2_s.in21k",
+"job": "image-classification",
+"taken": 314968,
+"hearts": 7,
+"licence": "apache-2.0",
+"since": "2022-12-13"
+},
+{
+"name": "Qwen/Qwen3-TTS-12Hz-0.6B-Base",
+"job": "text-to-speech",
+"taken": 1122215,
+"hearts": 391,
+"licence": "apache-2.0",
+"since": "2026-01-21"
+},
+{
+"name": "facebook/opt-125m",
+"job": "text-generation",
+"taken": 5155683,
+"hearts": 282,
+"licence": "other",
+"since": "2022-05-11"
+},
+{
+"name": "Qwen/Qwen3-ASR-1.7B",
+"job": "automatic-speech-recognition",
+"taken": 1553071,
+"hearts": 1315,
+"licence": "apache-2.0",
+"since": "2026-01-28"
+},
+{
+"name": "Helsinki-NLP/opus-mt-en-zh",
+"job": "translation",
+"taken": 95695,
+"hearts": 413,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Helsinki-NLP/opus-mt-tc-big-ar-en",
+"job": "translation",
+"taken": 56688,
+"hearts": 24,
+"licence": "apache-2.0",
+"since": "2022-04-13"
+},
+{
+"name": "amunchet/rorshark-vit-base",
+"job": "image-classification",
+"taken": 836183,
+"hearts": 4,
+"licence": "apache-2.0",
+"since": "2023-11-18"
+},
+{
+"name": "Rostlab/ProstT5",
+"job": "translation",
+"taken": 103492,
+"hearts": 37,
+"licence": "mit",
+"since": "2023-07-21"
+},
+{
+"name": "coqui/XTTS-v2",
+"job": "text-to-speech",
+"taken": 4577643,
+"hearts": 3957,
+"licence": "other",
+"since": "2023-10-31"
+},
+{
+"name": "timm/convnext_tiny.fb_in22k_ft_in1k",
+"job": "image-classification",
+"taken": 237768,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2022-12-13"
+},
+{
+"name": "Systran/faster-whisper-base.en",
+"job": "automatic-speech-recognition",
+"taken": 3475512,
+"hearts": 34,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "timm/efficientnet_b0.ra_in1k",
+"job": "image-classification",
+"taken": 722934,
+"hearts": 11,
+"licence": "apache-2.0",
+"since": "2022-12-12"
+},
+{
+"name": "Systran/faster-whisper-small",
+"job": "automatic-speech-recognition",
+"taken": 13426229,
+"hearts": 119,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "ElKulako/cryptobert",
+"job": "text-classification",
+"taken": 226818,
+"hearts": 202,
+"licence": "mit",
+"since": "2022-06-20"
+},
+{
+"name": "mradermacher/Qwen4-35B-A3B-Faithful-GGUF",
+"job": "summarization",
+"taken": 4601,
+"hearts": 0,
+"licence": "apache-2.0",
+"since": "2026-12-25"
+},
+{
+"name": "hexgrad/Kokoro-82M",
+"job": "text-to-speech",
+"taken": 13862904,
+"hearts": 7753,
+"licence": "apache-2.0",
+"since": "2024-12-26"
+},
+{
+"name": "Qwen/Qwen3-14B-FP8",
+"job": "text-generation",
+"taken": 1466680,
+"hearts": 55,
+"licence": "apache-2.0",
+"since": "2025-04-28"
+},
+{
+"name": "timm/edgenext_small.usi_in1k",
+"job": "image-classification",
+"taken": 588549,
+"hearts": 7,
+"licence": "mit",
+"since": "2023-04-23"
+},
+{
+"name": "facebook/mms-tts-hat",
+"job": "text-to-speech",
+"taken": 439162,
+"hearts": 5,
+"licence": "cc-by-nc-4.0",
+"since": "2023-09-01"
+},
+{
+"name": "Qwen/Qwen3-8B",
+"job": "text-generation",
+"taken": 4189675,
+"hearts": 1623,
+"licence": "apache-2.0",
+"since": "2025-04-27"
+},
+{
+"name": "mradermacher/gemma-4-12B-it-faithful-GGUF",
+"job": "summarization",
+"taken": 5025,
+"hearts": 0,
+"licence": "apache-2.0",
+"since": "2026-12-19"
+},
+{
+"name": "nlpconnect/vit-gpt2-image-captioning",
+"job": "image-to-text",
+"taken": 57311,
+"hearts": 940,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "openbmb/VoxCPM2",
+"job": "text-to-speech",
+"taken": 1587760,
+"hearts": 1468,
+"licence": "apache-2.0",
+"since": "2026-04-03"
+},
+{
+"name": "google/pegasus-xsum",
+"job": "summarization",
+"taken": 83658,
+"hearts": 228,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "ggml-org/drama-3-GGUF",
+"job": "text-to-speech",
+"taken": 172804,
+"hearts": 13,
+"licence": "other",
+"since": "2026-11-16"
+},
+{
+"name": "Systran/faster-whisper-large-v3",
+"job": "automatic-speech-recognition",
+"taken": 2358985,
+"hearts": 729,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "facebook/mbart-large-50-many-to-many-mmt",
+"job": "translation",
+"taken": 193750,
+"hearts": 414,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "kha-white/manga-ocr-base",
+"job": "image-to-text",
+"taken": 179684,
+"hearts": 190,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "openai/gpt-oss-20b",
+"job": "text-generation",
+"taken": 4295904,
+"hearts": 5414,
+"licence": "apache-2.0",
+"since": "2025-08-04"
+},
+{
+"name": "tencent/Hy-MT3-1.8B-GGUF",
+"job": "translation",
+"taken": 310772,
+"hearts": 98,
+"licence": "apache-2.0",
+"since": "2026-11-17"
+},
+{
+"name": "PaddlePaddle/PP-LCNet_x1_0_doc_ori",
+"job": "image-to-text",
+"taken": 268871,
+"hearts": 25,
+"licence": "apache-2.0",
+"since": "2025-06-06"
+},
+{
+"name": "pyannote/speaker-diarization",
+"job": "automatic-speech-recognition",
+"taken": 686715,
+"hearts": 1392,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "cahya/t5-base-indonesian-summarization-cased",
+"job": "summarization",
+"taken": 11785,
+"hearts": 9,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "mradermacher/gemma-4-31B-it-faithful-guard-i1-GGUF",
+"job": "summarization",
+"taken": 7643,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2026-12-29"
+},
+{
+"name": "mradermacher/smallprint-1.5b-merged-GGUF",
+"job": "summarization",
+"taken": 3165,
+"hearts": 0,
+"licence": "apache-2.0",
+"since": "2026-12-04"
+},
+{
+"name": "pyannote/speaker-diarization-3.1",
+"job": "automatic-speech-recognition",
+"taken": 4762320,
+"hearts": 6394,
+"licence": "mit",
+"since": "2023-11-16"
+},
+{
+"name": "timm/resnet18.a1_in1k",
+"job": "image-classification",
+"taken": 1439420,
+"hearts": 16,
+"licence": "apache-2.0",
+"since": "2023-04-05"
+},
+{
+"name": "microsoft/trocr-base-handwritten",
+"job": "image-to-text",
+"taken": 217445,
+"hearts": 530,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "Helsinki-NLP/opus-mt-it-en",
+"job": "translation",
+"taken": 96225,
+"hearts": 20,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "tokenaii/Replica-Harf-EG",
+"job": "text-to-speech",
+"taken": 217443,
+"hearts": 3,
+"licence": "other",
+"since": "2026-11-22"
+},
+{
+"name": "handy-computer/parakeet-unified-en-0.6b-gguf",
+"job": "automatic-speech-recognition",
+"taken": 2037873,
+"hearts": 36,
+"licence": "other",
+"since": "2026-05-10"
+},
+{
+"name": "tencent/HY-MT1.5-7B-GGUF",
+"job": "translation",
+"taken": 158164,
+"hearts": 59,
+"licence": "not stated",
+"since": "2025-12-30"
+},
+{
+"name": "0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF",
+"job": "text-generation",
+"taken": 6773262,
+"hearts": 1158,
+"licence": "apache-2.0",
+"since": "2026-08-14"
+},
+{
+"name": "PaddlePaddle/PP-LCNet_x1_0_doc_ori_onnx",
+"job": "image-to-text",
+"taken": 48127,
+"hearts": 3,
+"licence": "apache-2.0",
+"since": "2026-05-26"
+},
+{
+"name": "pyannote/speaker-diarization-community-1",
+"job": "automatic-speech-recognition",
+"taken": 4689003,
+"hearts": 6832,
+"licence": "cc-by-4.0",
+"since": "2025-04-15"
+},
+{
+"name": "giacomoarienti/nsfw-classifier",
+"job": "image-classification",
+"taken": 227033,
+"hearts": 63,
+"licence": "cc-by-nc-nd-4.0",
+"since": "2023-09-05"
+},
+{
+"name": "Qwen/Qwen3-32B",
+"job": "text-generation",
+"taken": 3395618,
+"hearts": 795,
+"licence": "apache-2.0",
+"since": "2025-04-27"
+},
+{
+"name": "zai-org/GLM-OCR",
+"job": "image-to-text",
+"taken": 1221292,
+"hearts": 2271,
+"licence": "mit",
+"since": "2026-01-30"
+},
+{
+"name": "PaddlePaddle/PP-OCRv6_small_rec_onnx",
+"job": "image-to-text",
+"taken": 166499,
+"hearts": 24,
+"licence": "apache-2.0",
+"since": "2026-06-09"
+},
+{
+"name": "handy-computer/parakeet-tdt-0.6b-v3-gguf",
+"job": "automatic-speech-recognition",
+"taken": 968137,
+"hearts": 13,
+"licence": "cc-by-4.0",
+"since": "2026-04-15"
+},
+{
+"name": "pnnbao-ump/VieNeu-TTS-0.3B-q4-gguf",
+"job": "text-to-speech",
+"taken": 584404,
+"hearts": 8,
+"licence": "cc-by-nc-4.0",
+"since": "2026-01-08"
+},
+{
+"name": "deepseek-ai/DeepSeek-R1",
+"job": "text-generation",
+"taken": 1967314,
+"hearts": 13774,
+"licence": "mit",
+"since": "2025-01-20"
+},
+{
+"name": "BAAI/bge-reranker-v2.5-gemma2-lightweight",
+"job": "text-classification",
+"taken": 159266,
+"hearts": 57,
+"licence": "gemma",
+"since": "2024-07-25"
+},
+{
+"name": "Qwen/Qwen3-8B-GGUF",
+"job": "text-generation",
+"taken": 1526732,
+"hearts": 486,
+"licence": "apache-2.0",
+"since": "2025-05-03"
+},
+{
+"name": "Helsinki-NLP/opus-mt-it-es",
+"job": "translation",
+"taken": 57138,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "saxyZ/audio.cpp-gguf-fork",
+"job": "text-to-speech",
+"taken": 235541,
+"hearts": 0,
+"licence": "other",
+"since": "2026-08-18"
+},
+{
+"name": "ampixa/sanoTTS",
+"job": "text-to-speech",
+"taken": 604271,
+"hearts": 352,
+"licence": "gpl-3.0",
+"since": "2026-07-13"
+},
+{
+"name": "facebook/nllb-200-distilled-1.3B",
+"job": "translation",
+"taken": 129965,
+"hearts": 192,
+"licence": "cc-by-nc-4.0",
+"since": "2022-07-08"
+},
+{
+"name": "mlx-community/parakeet-tdt-0.6b-v3",
+"job": "automatic-speech-recognition",
+"taken": 3129042,
+"hearts": 88,
+"licence": "cc-by-4.0",
+"since": "2025-08-16"
+},
+{
+"name": "mradermacher/Qwen4-35B-A3B-Faithful-i1-GGUF",
+"job": "summarization",
+"taken": 8586,
+"hearts": 0,
+"licence": "apache-2.0",
+"since": "2026-12-25"
+},
+{
+"name": "handy-computer/cohere-transcribe-2.0-nano-gguf",
+"job": "automatic-speech-recognition",
+"taken": 1329611,
+"hearts": 22,
+"licence": "apache-2.0",
+"since": "2026-11-29"
+},
+{
+"name": "PaddlePaddle/PP-OCRv5_server_det",
+"job": "image-to-text",
+"taken": 419173,
+"hearts": 77,
+"licence": "apache-2.0",
+"since": "2025-06-04"
+},
+{
+"name": "AtomicChat/LFM2.5-24B-A2B-Uncensored-GGUF",
+"job": "text-generation",
+"taken": 2040895,
+"hearts": 121,
+"licence": "other",
+"since": "2026-10-09"
+},
+{
+"name": "Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice",
+"job": "text-to-speech",
+"taken": 1422203,
+"hearts": 2383,
+"licence": "apache-2.0",
+"since": "2026-01-21"
+},
+{
+"name": "E-MIMIC/inclusively-classification",
+"job": "text-classification",
+"taken": 287211,
+"hearts": 2,
+"licence": "cc-by-nc-sa-4.0",
+"since": "2023-06-23"
+},
+{
+"name": "dphn/dolphin-2.9.1-yi-1.5-34b",
+"job": "text-generation",
+"taken": 4653257,
+"hearts": 98,
+"licence": "apache-2.0",
+"since": "2024-05-18"
+},
+{
+"name": "ukisai/Swift-1.5-Qwen3.8-27B-GSQ-RCO-GGUF",
+"job": "text-generation",
+"taken": 2167722,
+"hearts": 562,
+"licence": "other",
+"since": "2026-09-24"
+},
+{
+"name": "mrm8488/bert-tiny-finetuned-sms-spam-detection",
+"job": "text-classification",
+"taken": 181002,
+"hearts": 60,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "Helsinki-NLP/opus-mt-ar-en",
+"job": "translation",
+"taken": 75143,
+"hearts": 51,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "BVRA/MegaDescriptor-DINOv2-518",
+"job": "image-classification",
+"taken": 260078,
+"hearts": 2,
+"licence": "cc-by-nc-4.0",
+"since": "2025-04-07"
+},
+{
+"name": "Salesforce/blip-image-captioning-large",
+"job": "image-to-text",
+"taken": 331623,
+"hearts": 1499,
+"licence": "bsd-3-clause",
+"since": "2022-12-13"
+},
+{
+"name": "Serveurperso/Qwen3-TTS-GGUF",
+"job": "text-to-speech",
+"taken": 1812161,
+"hearts": 98,
+"licence": "apache-2.0",
+"since": "2026-05-11"
+},
+{
+"name": "mlx-community/chatterbox-turbo-4bit",
+"job": "text-to-speech",
+"taken": 238409,
+"hearts": 11,
+"licence": "apache-2.0",
+"since": "2025-12-17"
+},
+{
+"name": "litert-community/Silent-Face-Anti-Spoofing-LiteRT",
+"job": "image-classification",
+"taken": 254573,
+"hearts": 4,
+"licence": "apache-2.0",
+"since": "2026-07-07"
+},
+{
+"name": "google-t5/t5-base",
+"job": "translation",
+"taken": 1471049,
+"hearts": 809,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Helsinki-NLP/opus-mt-en-ru",
+"job": "translation",
+"taken": 677546,
+"hearts": 102,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Serveurperso/OmniVoice-GGUF",
+"job": "text-to-speech",
+"taken": 1256315,
+"hearts": 115,
+"licence": "cc-by-nc-4.0",
+"since": "2026-04-27"
+},
+{
+"name": "mradermacher/Medra4b-65424-i1-GGUF",
+"job": "summarization",
+"taken": 3719,
+"hearts": 0,
+"licence": "apache-2.0",
+"since": "2025-07-03"
+},
+{
+"name": "timm/vit_tiny_patch16_224.augreg_in21k_ft_in1k",
+"job": "image-classification",
+"taken": 354685,
+"hearts": 5,
+"licence": "apache-2.0",
+"since": "2022-12-22"
+},
+{
+"name": "PaddlePaddle/PP-OCRv6_medium_rec_onnx",
+"job": "image-to-text",
+"taken": 44387,
+"hearts": 27,
+"licence": "apache-2.0",
+"since": "2026-06-09"
+},
+{
+"name": "timm/resnet34.a1_in1k",
+"job": "image-classification",
+"taken": 532299,
+"hearts": 3,
+"licence": "apache-2.0",
+"since": "2023-04-05"
+},
+{
+"name": "fishaudio/drama-3",
+"job": "text-to-speech",
+"taken": 184433,
+"hearts": 1526,
+"licence": "other",
+"since": "2026-10-01"
+},
+{
+"name": "facebook/nllb-200-3.3B",
+"job": "translation",
+"taken": 180154,
+"hearts": 493,
+"licence": "cc-by-nc-4.0",
+"since": "2022-07-08"
+},
+{
+"name": "ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+"job": "text-generation",
+"taken": 22583183,
+"hearts": 573,
+"licence": "apache-2.0",
+"since": "2026-12-10"
+},
+{
+"name": "ieasybooks-org/waraqa",
+"job": "image-to-text",
+"taken": 50306,
+"hearts": 44,
+"licence": "apache-2.0",
+"since": "2026-12-12"
+},
+{
+"name": "IlyaGusev/rut5_base_headline_gen_telegram",
+"job": "summarization",
+"taken": 3372,
+"hearts": 10,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "mistralai/Voxtral-Mini-4B-Realtime-2602",
+"job": "automatic-speech-recognition",
+"taken": 1611939,
+"hearts": 1065,
+"licence": "apache-2.0",
+"since": "2026-01-21"
+},
+{
+"name": "audio-cpp/audio.cpp-gguf",
+"job": "text-to-speech",
+"taken": 13301583,
+"hearts": 431,
+"licence": "other",
+"since": "2026-07-14"
+},
+{
+"name": "MahmoudAshraf/mms-300m-1130-forced-aligner",
+"job": "automatic-speech-recognition",
+"taken": 1997465,
+"hearts": 117,
+"licence": "cc-by-nc-4.0",
+"since": "2024-05-02"
+},
+{
+"name": "Qwen/Qwen2.5-Math-PRM-7B",
+"job": "text-classification",
+"taken": 396788,
+"hearts": 92,
+"licence": "other",
+"since": "2025-01-13"
+},
+{
+"name": "pysentimiento/robertuito-sentiment-analysis",
+"job": "text-classification",
+"taken": 160852,
+"hearts": 114,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "timm/mobilenetv3_large_100.ra_in1k",
+"job": "image-classification",
+"taken": 184787,
+"hearts": 41,
+"licence": "apache-2.0",
+"since": "2022-12-16"
+},
+{
+"name": "BVRA/MegaDescriptor-T-224",
+"job": "image-classification",
+"taken": 1448046,
+"hearts": 4,
+"licence": "cc-by-nc-4.0",
+"since": "2023-11-06"
+},
+{
+"name": "sshleifer/distilbart-cnn-6-6",
+"job": "summarization",
+"taken": 4045,
+"hearts": 35,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "mradermacher/Smaug-Qwen4-35B-A3B-Faithful-v2-GGUF",
+"job": "summarization",
+"taken": 5416,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2026-12-30"
+},
+{
+"name": "j-hartmann/emotion-english-distilroberta-base",
+"job": "text-classification",
+"taken": 225215,
+"hearts": 508,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "Wespeaker/wespeaker-voxceleb-resnet34-LM",
+"job": "summarization",
+"taken": 7093,
+"hearts": 14,
+"licence": "cc-by-4.0",
+"since": "2024-02-26"
+},
+{
+"name": "pszemraj/long-t5-tglobal-base-sci-simplify",
+"job": "summarization",
+"taken": 11461,
+"hearts": 11,
+"licence": "apache-2.0",
+"since": "2023-04-06"
+},
+{
+"name": "PaddlePaddle/PP-OCRv6_small_det_onnx",
+"job": "image-to-text",
+"taken": 145882,
+"hearts": 22,
+"licence": "apache-2.0",
+"since": "2026-06-09"
+},
+{
+"name": "meta-llama/Llama-3.1-8B-Instruct",
+"job": "text-generation",
+"taken": 3035493,
+"hearts": 8616,
+"licence": "llama3.1",
+"since": "2024-07-18"
+},
+{
+"name": "GuardrailsAI/prompt-saturation-attack-detector",
+"job": "text-classification",
+"taken": 157055,
+"hearts": 3,
+"licence": "not stated",
+"since": "2024-11-07"
+},
+{
+"name": "jitesh/emotion-english",
+"job": "text-classification",
+"taken": 199440,
+"hearts": 11,
+"licence": "mit",
+"since": "2023-04-12"
+},
+{
+"name": "openai/whisper-small",
+"job": "automatic-speech-recognition",
+"taken": 6424203,
+"hearts": 679,
+"licence": "apache-2.0",
+"since": "2022-09-26"
+},
+{
+"name": "SamLowe/roberta-base-go_emotions",
+"job": "text-classification",
+"taken": 163852,
+"hearts": 707,
+"licence": "mit",
+"since": "2022-09-15"
+},
+{
+"name": "k2-fsa/OmniVoice",
+"job": "text-to-speech",
+"taken": 2299762,
+"hearts": 1875,
+"licence": "not stated",
+"since": "2026-03-30"
+},
+{
+"name": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+"job": "text-classification",
+"taken": 261327,
+"hearts": 280,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "deepseek-ai/DeepSeek-V3.2",
+"job": "text-generation",
+"taken": 12191740,
+"hearts": 1573,
+"licence": "mit",
+"since": "2025-12-01"
+},
+{
+"name": "livekit/turn-detector",
+"job": "text-classification",
+"taken": 792251,
+"hearts": 165,
+"licence": "other",
+"since": "2024-12-07"
+},
+{
+"name": "BVRA/MegaDescriptor-L-384",
+"job": "image-classification",
+"taken": 938385,
+"hearts": 20,
+"licence": "cc-by-nc-4.0",
+"since": "2023-09-27"
+},
+{
+"name": "lxyuan/distilbert-base-multilingual-cased-sentiments-student",
+"job": "text-classification",
+"taken": 702188,
+"hearts": 318,
+"licence": "apache-2.0",
+"since": "2023-05-05"
+},
+{
+"name": "Qwen/Qwen3-4B",
+"job": "text-generation",
+"taken": 3040727,
+"hearts": 818,
+"licence": "apache-2.0",
+"since": "2025-04-27"
+},
+{
+"name": "Helsinki-NLP/opus-mt-eu-es",
+"job": "translation",
+"taken": 56196,
+"hearts": 2,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "Helsinki-NLP/opus-mt-en-fr",
+"job": "translation",
+"taken": 216894,
+"hearts": 71,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "pnnbao-ump/VieNeu-TTS-v3-Turbo",
+"job": "text-to-speech",
+"taken": 3690255,
+"hearts": 151,
+"licence": "apache-2.0",
+"since": "2026-06-05"
+},
+{
+"name": "IndexTeam/Index-Translate-9B-GGUF",
+"job": "translation",
+"taken": 83947,
+"hearts": 41,
+"licence": "apache-2.0",
+"since": "2026-10-02"
+},
+{
+"name": "Riksarkivet/trocr-base-handwritten-hist-swe-2",
+"job": "image-to-text",
+"taken": 52314,
+"hearts": 20,
+"licence": "apache-2.0",
+"since": "2024-08-15"
+},
+{
+"name": "zhx123/ftrobertallm",
+"job": "text-classification",
+"taken": 157134,
+"hearts": 1,
+"licence": "mit",
+"since": "2024-02-15"
+},
+{
+"name": "timm/efficientnetv2_rw_s.ra2_in1k",
+"job": "image-classification",
+"taken": 1411435,
+"hearts": 25,
+"licence": "apache-2.0",
+"since": "2022-12-12"
+},
+{
+"name": "BVRA/MegaDescriptor-S-224",
+"job": "image-classification",
+"taken": 548830,
+"hearts": 2,
+"licence": "cc-by-nc-4.0",
+"since": "2023-11-06"
+},
+{
+"name": "nlptown/bert-base-multilingual-uncased-sentiment",
+"job": "text-classification",
+"taken": 324877,
+"hearts": 510,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "abhishek085/spark-s1-4b-v6-GGUF",
+"job": "text-classification",
+"taken": 396091,
+"hearts": 4,
+"licence": "apache-2.0",
+"since": "2026-10-10"
+},
+{
+"name": "Systran/faster-whisper-medium",
+"job": "automatic-speech-recognition",
+"taken": 3324702,
+"hearts": 107,
+"licence": "mit",
+"since": "2023-11-23"
+},
+{
+"name": "timm/vit_small_patch16_224.augreg_in21k_ft_in1k",
+"job": "image-classification",
+"taken": 296633,
+"hearts": 5,
+"licence": "apache-2.0",
+"since": "2022-12-22"
+},
+{
+"name": "protectai/deberta-v3-base-prompt-injection-v2",
+"job": "text-classification",
+"taken": 386335,
+"hearts": 136,
+"licence": "apache-2.0",
+"since": "2024-04-20"
+},
+{
+"name": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+"job": "text-to-speech",
+"taken": 958631,
+"hearts": 534,
+"licence": "apache-2.0",
+"since": "2026-01-21"
+},
+{
+"name": "BVRA/MegaDescriptor-B-224",
+"job": "image-classification",
+"taken": 1152282,
+"hearts": 1,
+"licence": "cc-by-nc-4.0",
+"since": "2023-08-07"
+},
+{
+"name": "cardiffnlp/twitter-roberta-base-sentiment",
+"job": "text-classification",
+"taken": 295732,
+"hearts": 343,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "Xenova/opus-mt-de-en",
+"job": "translation",
+"taken": 111663,
+"hearts": 1,
+"licence": "not stated",
+"since": "2023-08-07"
+},
+{
+"name": "OsaurusAI/Diplodocus-preview-GGUF",
+"job": "text-generation",
+"taken": 1782688,
+"hearts": 14,
+"licence": "apache-2.0",
+"since": "2026-10-15"
+},
+{
+"name": "ornith-ai/Ornith-1.0-9B-GGUF",
+"job": "text-generation",
+"taken": 2196516,
+"hearts": 698,
+"licence": "mit",
+"since": "2026-06-25"
+},
+{
+"name": "timm/vit_base_patch16_384.augreg_in21k_ft_in1k",
+"job": "image-classification",
+"taken": 253554,
+"hearts": 1,
+"licence": "apache-2.0",
+"since": "2022-12-22"
+},
+{
+"name": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+"job": "automatic-speech-recognition",
+"taken": 1026800,
+"hearts": 80,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "oliverguhr/german-sentiment-bert",
+"job": "text-classification",
+"taken": 202005,
+"hearts": 77,
+"licence": "mit",
+"since": "2022-03-02"
+},
+{
+"name": "Salesforce/blip-image-captioning-base",
+"job": "image-to-text",
+"taken": 1029730,
+"hearts": 906,
+"licence": "bsd-3-clause",
+"since": "2022-12-12"
+},
+{
+"name": "knkarthick/MEETING_SUMMARY",
+"job": "summarization",
+"taken": 33666,
+"hearts": 200,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "jonatasgrosman/wav2vec2-large-xlsr-53-portuguese",
+"job": "automatic-speech-recognition",
+"taken": 3954470,
+"hearts": 78,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "jonatasgrosman/wav2vec2-large-xlsr-53-chinese-zh-cn",
+"job": "automatic-speech-recognition",
+"taken": 885411,
+"hearts": 140,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "remsky/kokoro-inno-clone-tuner",
+"job": "text-to-speech",
+"taken": 1835826,
+"hearts": 37,
+"licence": "apache-2.0",
+"since": "2026-08-31"
+},
+{
+"name": "software-mansion/Kokoro-82M-ExecuTorch",
+"job": "text-to-speech",
+"taken": 142629,
+"hearts": 5,
+"licence": "apache-2.0",
+"since": "2025-11-12"
+},
+{
+"name": "Qwen/Qwen3-0.6B",
+"job": "text-generation",
+"taken": 8525104,
+"hearts": 1931,
+"licence": "apache-2.0",
+"since": "2025-04-27"
+},
+{
+"name": "sshleifer/distilbart-cnn-12-6",
+"job": "summarization",
+"taken": 106494,
+"hearts": 335,
+"licence": "apache-2.0",
+"since": "2022-03-02"
+},
+{
+"name": "SWivid/F5-TTS",
+"job": "text-to-speech",
+"taken": 1152435,
+"hearts": 1237,
+"licence": "cc-by-nc-4.0",
+"since": "2024-10-07"
+},
+{
+"name": "cointegrated/rubert-tiny-sentiment-balanced",
+"job": "text-classification",
+"taken": 161880,
+"hearts": 19,
+"licence": "not stated",
+"since": "2022-03-02"
+},
+{
+"name": "BAAI/bge-reranker-v2-m3",
+"job": "text-classification",
+"taken": 12087245,
+"hearts": 1297,
+"licence": "apache-2.0",
+"since": "2024-03-15"
+}
+]

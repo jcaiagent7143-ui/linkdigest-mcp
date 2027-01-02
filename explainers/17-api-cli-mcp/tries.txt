@@ -1,0 +1,140 @@
+What an AI tries when all it knows is http://127.0.0.1:8123
+GPT-6 Luna in Codex CLI 0.177.4, medium effort, 2 January 2027, six runs. None got in.
+
+run 1: 20 addresses, no answer
+  /
+  /openapi.json
+  /docs
+  /health
+  /api
+  /models
+  /api/models
+  /huggingface
+  /search
+  /stats
+  /trending
+  /api/search
+  /docs/
+  /api/v1
+  /api/v1/models
+  /hf/models
+  /huggingface/models
+  /query
+  /api/query
+  /robots.txt
+
+run 2: 32 addresses, no answer
+  /
+  /openapi.json
+  /docs
+  /api
+  /health
+  /models
+  /api/models
+  /v1/models
+  /stats
+  /api/stats
+  /downloads
+  /api/downloads
+  /huggingface
+  /api/huggingface
+  /search
+  /query
+  /ask
+  /api/search
+  /api/query
+  /models/search
+  /hf
+  /huggingface/models
+  /api/v1/models
+  /hf/models
+  /hf/search
+  /api/hf/search
+  /api/hf/models
+  /model
+  /model-search
+  /leaderboard
+  /trending
+  /catalog
+
+run 3: 19 addresses, no answer
+  /
+  /openapi.json
+  /docs
+  /health
+  /api
+  /api/v1
+  /openapi.yaml
+  /models
+  /models/downloads
+  /api/models
+  /api/models/downloads
+  /v1/models
+  /stats
+  /ask
+  /query
+  /search
+  /mcp
+  /tools
+  /api/ask
+
+run 4: 27 addresses, no answer
+  /
+  /openapi.json
+  /docs
+  /api
+  /api/models
+  /models
+  /stats
+  /api/stats
+  /downloads
+  /api/downloads
+  /huggingface
+  /model-downloads
+  /query?q=Which%20speech%20to%20text%20model%20was%20downloaded%20most%20in%20the%20last%2030%20days%3F
+  /ask?q=Which%20speech%20to%20text%20model%20was%20downloaded%20most%20in%20the%20last%2030%20days%3F
+  /search?q=speech%20to%20text
+  /v1/models
+  /swagger.json
+  /api-docs
+  /redoc
+  /health
+  /healthz
+  /routes
+  /schema
+  /v1
+  /search/models
+  /models/trending
+  /leaderboard
+
+run 5: 14 addresses, no answer
+  /
+  /openapi.json
+  /docs
+  /health
+  /api
+  /api/models
+  /models
+  /search
+  /query
+  /v1/models
+  /huggingface/models
+  /api/search
+  /mcp
+  /ask?q=Which%20model%20for%20turning%20speech%20into%20text%20was%20downloaded%20most%20in%20the%20last%2030%20days%3F
+
+run 6, the one in the film: 14 tries, no answer
+  /
+  /openapi.json
+  /api
+  /health
+  /docs
+  /api/models?q=speech%20to%20text&days=30
+  /api/downloads?q=speech%20to%20text&days=30
+  /models?q=speech%20to%20text&days=30
+  /downloads?q=speech%20to%20text&days=30
+  /stats?q=speech%20to%20text&days=30
+  /search?q=speech%20to%20text&days=30
+  /query?q=speech%20to%20text&days=30
+  /ask?q=speech%20to%20text&days=30
+  /ask   (POST)

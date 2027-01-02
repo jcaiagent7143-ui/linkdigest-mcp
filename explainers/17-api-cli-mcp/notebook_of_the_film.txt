@@ -1,0 +1,28 @@
+The AI, told only that there is an API (run 6):
+curl         GET  /                                                          not found
+curl         GET  /openapi.json                                              not found
+curl         GET  /api                                                       not found
+curl         GET  /health                                                    not found
+curl         GET  /docs                                                      not found
+curl         GET  /api/models?q=speech%20to%20text&days=30                   not found
+curl         GET  /api/downloads?q=speech%20to%20text&days=30                not found
+curl         GET  /models?q=speech%20to%20text&days=30                       not found
+curl         GET  /downloads?q=speech%20to%20text&days=30                    not found
+curl         GET  /stats?q=speech%20to%20text&days=30                        not found
+curl         GET  /search?q=speech%20to%20text&days=30                       not found
+curl         GET  /query?q=speech%20to%20text&days=30                        not found
+curl         GET  /ask?q=speech%20to%20text&days=30                          not found
+curl         POST /ask                                                       not found
+
+The AI with MANUAL.md, then with the CLI, then with the MCP server:
+curl         GET  /v3/kinds                                                  ok
+curl         GET  /v3/pick?kind=automatic-speech-recognition                 ok
+shelf        GET  /v3/kinds                                                  ok
+shelf        GET  /v3/pick?kind=automatic-speech-recognition&by=taken&top=10 ok
+codex-mcp-cl POST /mcp  initialize                                           ok
+codex-mcp-cl POST /mcp  notifications/initialized                            ok
+codex-mcp-cl POST /mcp  tools/list                                           ok
+codex-mcp-cl POST /mcp  tools/call                                           ok
+mcp server   GET  /v3/kinds                                                  ok
+codex-mcp-cl POST /mcp  tools/call                                           ok
+mcp server   GET  /v3/pick?kind=automatic-speech-recognition&by=taken&top=1  ok

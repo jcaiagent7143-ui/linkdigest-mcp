@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""THE CLI. It asks the same API; it only saves you the address."""
+import argparse, json, sys, urllib.error, urllib.parse, urllib.request
+API = "http://127.0.0.1:8123"
+p = argparse.ArgumentParser(prog="shelf", description="Look at the shelf of AI models.", epilog="example: shelf pick translation --by hearts --top 3"); s = p.add_subparsers(dest="what", required=True, metavar="COMMAND")
+a = s.add_parser("pick", help="the most wanted models for one kind of job"); a.add_argument("kind", help="the kind of job, see: shelf kinds"); a.add_argument("--by", choices=["taken", "hearts"], default="taken", help="taken = downloads in the last 30 days, hearts = likes"); a.add_argument("--top", type=int, default=10, help="how many (10)")
+s.add_parser("kinds", help="which kinds of jobs there are")
+o = p.parse_args(); path = "/v3/kinds" if o.what == "kinds" else "/v3/pick?" + urllib.parse.urlencode(dict(kind=o.kind, by=o.by, top=o.top))
+try: r = json.load(urllib.request.urlopen(urllib.request.Request(API + path, headers={"User-Agent": "shelf"})))
+except urllib.error.HTTPError as e: sys.exit(f"shelf: no such kind '{o.kind}', see: shelf kinds" if e.code == 404 else str(e))
+if o.what == "kinds": print(*r, sep="\n")
+else:
+    for m in r: print(f"{m['taken']:>12,}  {m['hearts']:>6,}  {m['licence']:14} {m['name']}")
