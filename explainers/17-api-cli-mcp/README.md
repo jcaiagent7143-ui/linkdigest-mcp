@@ -1,7 +1,7 @@
 # API, CLI, MCP: who brings the manual?
 
 One question, three ways for an AI to ask it. The answer sits on my own little shelf of 320 AI models. Before this page its addresses were nowhere on the web, so no AI could know them by heart.
-It belongs to a film of 6½ minutes on the channel [Jack Explains AI](https://www.youtube.com/channel/UCTPPN08qXRrEJ6aFoFvxo1w). Python 3.9 or newer, no packages, no key. Everything runs on your own computer.
+It belongs to the film [MCP vs CLI vs API: My AI Knocked 14 Times and Gave Up](https://youtu.be/76NAuJsaYSM) (6½ minutes). Python 3.9 or newer, no packages, no key. Everything runs on your own computer.
 
 ```
 git clone https://github.com/jcaiagent7143-ui/linkdigest-mcp
